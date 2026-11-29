@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 12:57:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:54:32 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -60,6 +60,14 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00599</guid>
       <category>eclipse</category>
+    </item>
+    <item>
+      <title>Ministero della Cultura</title>
+      <link>https://ransomnews.github.io/RedACT/press.html</link>
+      <description>ID: #00038 | Tipo: RansomNews Press | Data: 24/11/2026 | Provincia: Roma | Regione: Lazio | Zona: Centro | Nota: Confermato: SI | Attribuito a: —</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/press.html##00038</guid>
+      <category>press</category>
     </item>
     <item>
       <title>Agenzia Agorà Società Cooperativa Sociale</title>
@@ -164,14 +172,6 @@
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00587</guid>
       <category>shiba</category>
-    </item>
-    <item>
-      <title>PC Express Multimedia Informatica di Davini Roberto &amp; C.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00585 | Gruppo: pixeleaks | Data: 05/11/2026 | Provincia: Lucca | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 10,40 | Nota: Completa di Unnamed (Target senza nome) | del 03/11/2026</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00585</guid>
-      <category>pixeleaks</category>
     </item>
   </channel>
 </rss>

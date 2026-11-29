@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-11-28T12:57:09.654385+00:00",
-  "total": 37,
+  "generated": "2026-11-29T14:54:32.875119+00:00",
+  "total": 38,
   "records": [
     {
       "id": "#00001",
@@ -371,6 +371,16 @@
       "provincia": "Trento",
       "regione": "Trentino-Alto Adige",
       "fonte": "https://www.trentotoday.it/cronaca/attacco-hacker-rsa-rovereto.html",
+      "note": "Confermato: SI | Attribuito a: —"
+    },
+    {
+      "id": "#00038",
+      "data": "24/11/2026",
+      "vittima": "Ministero della Cultura",
+      "link": "cultura.gov.it",
+      "provincia": "Roma",
+      "regione": "Lazio",
+      "fonte": "https://cultura.gov.it/comunicato/avviso-agli-interessati-comunicazione-di-una-violazione-dei-dati-personali-data-breach-incidente-del-24-novembre-2026-ai-sensi-dellart-34-del-regolamento-ue-2016679-gdpr",
       "note": "Confermato: SI | Attribuito a: —"
     }
   ]
