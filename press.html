@@ -4132,9 +4132,26 @@ function openCardModal(r){
     + '<span class="modal-note">◦ Confermato: ' + esc(np['Confermato']||'—') + '</span>'
     + '<span class="modal-note">◦ Attribuito a: ' + esc(np['Attribuito a']||'—') + '</span>'
     + '</div><div class="modal-dati"><span class="dl">Fonte:</span><a class="dv ps-fonte-link" href="' + esc(r.FONTE) + '" target="_blank" rel="noopener">' + esc(fonteDom(r.FONTE)) + '</a></div></div>';
+  // Copia link (come nella dashboard): indirizzo della pagina + # + numero, es. press.html#00038
+  var seq = String(r.ID).replace('#',''), url = location.origin + location.pathname + '#' + seq;
+  var b = document.createElement('button'); b.type = 'button'; b.className = 'lv-copylink';
+  var txt = '🔗 Copia link a questo incidente'; b.textContent = txt;
+  b.onclick = function(){
+    var ok = function(){ b.textContent = '✓ Link copiato'; setTimeout(function(){ b.textContent = txt; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(ok, function(){ prompt('Copia il link:', url); });
+    else prompt('Copia il link:', url);
+  };
+  document.getElementById('card-modal-content').appendChild(b);
   document.getElementById('card-modal-overlay').classList.add('open');
   document.body.style.overflow = 'hidden';
 }
+// link diretto: press.html#00038 apre la scheda dell'incidente
+function psApriDaHash(){
+  var m = String(location.hash||'').match(/^#?(\d{1,5})$/); if (!m) return;
+  var id = '#' + m[1].padStart(5,'0'), r = ALL.find(function(x){ return x.ID === id; });
+  if (r) openCardModal(r);
+}
+window.addEventListener('hashchange', psApriDaHash);
 function closeModal(){ document.getElementById('card-modal-overlay').classList.remove('open'); document.body.style.overflow = ''; }
 document.addEventListener('click', function(e){
   var b = e.target.closest('.rcard-expand-btn');
@@ -4191,6 +4208,7 @@ function toggleTheme(){ var l = document.documentElement.classList.toggle('light
 })();
 
 render();
+psApriDaHash();
 
 </script>
 </body>
