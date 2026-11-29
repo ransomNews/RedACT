@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-11-29T15:03:21.767567+00:00",
+  "generated": "2026-11-29T19:51:03.687230+00:00",
   "totali": {
-    "rivendicazioni": 925,
+    "rivendicazioni": 926,
     "gruppi_a_catalogo": 138,
     "dati_gb": 86356.92
   },
@@ -38,7 +38,7 @@
       "gruppi_attivi": 51
     },
     "2026": {
-      "rivendicazioni": 284,
+      "rivendicazioni": 285,
       "dati_gb": 29474.6,
       "gruppi_attivi": 52
     }

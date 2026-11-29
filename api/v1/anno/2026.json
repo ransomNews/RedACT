@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-11-29T15:03:21.767567+00:00",
+  "generated": "2026-11-29T19:51:03.687230+00:00",
   "anno": 2026,
-  "total": 284,
+  "total": 285,
   "records": [
     {
       "id": "00317",
@@ -3125,6 +3125,17 @@
       "link": "gaiagroup.it",
       "provincia": "Firenze",
       "regione": "Toscana",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00605",
+      "data": "29/11/2026",
+      "vittima": "Unknown - Italy (Target senza nome)",
+      "gruppo": "vexy",
+      "link": "",
+      "provincia": "Sconosciuta",
+      "regione": "Sconosciuta",
       "dati_gb": 0.0,
       "note": ""
     }
