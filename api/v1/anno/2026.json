@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-11-30T08:08:33.480931+00:00",
+  "generated": "2026-11-30T12:30:26.010729+00:00",
   "anno": 2026,
-  "total": 285,
+  "total": 286,
   "records": [
     {
       "id": "00317",
@@ -3136,6 +3136,17 @@
       "link": "",
       "provincia": "Sconosciuta",
       "regione": "Sconosciuta",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00606",
+      "data": "30/11/2026",
+      "vittima": "Serena S.R.L.",
+      "gruppo": "thegentlemen",
+      "link": "serenaservizi.it",
+      "provincia": "Caserta",
+      "regione": "Campania",
       "dati_gb": 0.0,
       "note": ""
     }
