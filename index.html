@@ -6222,8 +6222,9 @@ function buildTrendChart() {
     if (commonMonths.has(m)) {
       const nLatest = monthsLatest[m] || 0;
       const barHLatest = maxVal > 0 ? Math.max(2, Math.round((nLatest / maxVal) * H)) : 2;
-      const pct = nPrev > 0 ? Math.round(((nLatest - nPrev) / nPrev) * 100) : null;
-      const pctStr = pct === null ? '\u2014' : (pct > 0 ? `+${pct}%` : `${pct}%`);
+      const pct = nPrev > 0 ? ((nLatest - nPrev) / nPrev) * 100 : null;
+      const pctFmt = pct === null ? '' : pct.toFixed(2).replace('.', ',');
+      const pctStr = pct === null ? '\u2014' : (pct > 0 ? `+${pctFmt}%` : `${pctFmt}%`);
       const pctColor = pct === null ? 'var(--text-muted)' : (pct > 0 ? '#ff0000' : '#4caf82');
 
       bars += `<div class="trend-compare-group" style="flex:1;min-width:80px">
