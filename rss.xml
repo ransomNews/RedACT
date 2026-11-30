@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 08:04:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:08:33 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -160,7 +160,7 @@
     <item>
       <title>Terme di Salsomaggiore e di Tabiano S.R.L. (TST)</title>
       <link>https://ransomnews.github.io/RedACT/press.html</link>
-      <description>ID: #00038 | Tipo: RansomNews Press | Data: 09/11/2026 | Provincia: Piacenza | Regione: Emilia-Romagna | Zona: Nord-Est | Nota: Confermato: SI | Attribuito a: —</description>
+      <description>ID: #00038 | Tipo: RansomNews Press | Data: 09/11/2026 | Provincia: Parma | Regione: Emilia-Romagna | Zona: Nord-Est | Nota: Confermato: SI | Attribuito a: —</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/press.html##00038</guid>
       <category>press</category>
