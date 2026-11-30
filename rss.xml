@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 20:23:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:04:29 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -72,9 +72,9 @@
     <item>
       <title>Ministero della Cultura</title>
       <link>https://ransomnews.github.io/RedACT/press.html</link>
-      <description>ID: #00038 | Tipo: RansomNews Press | Data: 24/11/2026 | Provincia: Roma | Regione: Lazio | Zona: Centro | Nota: Confermato: SI | Attribuito a: —</description>
+      <description>ID: #00039 | Tipo: RansomNews Press | Data: 24/11/2026 | Provincia: Roma | Regione: Lazio | Zona: Centro | Nota: Confermato: SI | Attribuito a: —</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/press.html##00038</guid>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/press.html##00039</guid>
       <category>press</category>
     </item>
     <item>
@@ -158,20 +158,20 @@
       <category>settra</category>
     </item>
     <item>
+      <title>Terme di Salsomaggiore e di Tabiano S.R.L. (TST)</title>
+      <link>https://ransomnews.github.io/RedACT/press.html</link>
+      <description>ID: #00038 | Tipo: RansomNews Press | Data: 09/11/2026 | Provincia: Piacenza | Regione: Emilia-Romagna | Zona: Nord-Est | Nota: Confermato: SI | Attribuito a: —</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/press.html##00038</guid>
+      <category>press</category>
+    </item>
+    <item>
       <title>I.M.D. International Medical Devices S.P.A.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
       <description>ID: 00588 | Gruppo: nightspire | Data: 07/11/2026 | Provincia: Bergamo | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00588</guid>
       <category>nightspire</category>
-    </item>
-    <item>
-      <title>Dompé Farmaceutici S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00586 | Gruppo: n0n | Data: 06/11/2026 | Provincia: Milano | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0 | Nota: Completa di Company #126 | del 03/11/2026</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00586</guid>
-      <category>n0n</category>
     </item>
   </channel>
 </rss>

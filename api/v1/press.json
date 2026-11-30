@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-11-29T20:23:23.632331+00:00",
-  "total": 38,
+  "generated": "2026-11-30T08:04:29.115709+00:00",
+  "total": 39,
   "records": [
     {
       "id": "#00001",
@@ -375,6 +375,16 @@
     },
     {
       "id": "#00038",
+      "data": "09/11/2026",
+      "vittima": "Terme di Salsomaggiore e di Tabiano S.R.L. (TST)",
+      "link": "termest.it",
+      "provincia": "Piacenza",
+      "regione": "Emilia-Romagna",
+      "fonte": "https://www.gazzettadiparma.it/home/2026/11/14/news/terme-tst-attacco-hacker-manda-in-tilt-il-sistema-informatico-981277/",
+      "note": "Confermato: SI | Attribuito a: —"
+    },
+    {
+      "id": "#00039",
       "data": "24/11/2026",
       "vittima": "Ministero della Cultura",
       "link": "cultura.gov.it",
