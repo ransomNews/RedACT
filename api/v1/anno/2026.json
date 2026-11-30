@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-11-30T12:30:26.010729+00:00",
+  "generated": "2026-11-30T14:46:54.392379+00:00",
   "anno": 2026,
-  "total": 286,
+  "total": 287,
   "records": [
     {
       "id": "00317",
@@ -3147,6 +3147,17 @@
       "link": "serenaservizi.it",
       "provincia": "Caserta",
       "regione": "Campania",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00607",
+      "data": "30/11/2026",
+      "vittima": "Terme di Salsomaggiore e di Tabiano S.R.L.",
+      "gruppo": "akira",
+      "link": "termest.it",
+      "provincia": "Parma",
+      "regione": "Emilia Romagna",
       "dati_gb": 0.0,
       "note": ""
     }
