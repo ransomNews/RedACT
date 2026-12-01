@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-11-30T21:12:36.598852+00:00",
+  "generated": "2026-12-01T12:48:11.263364+00:00",
   "anno": 2026,
-  "total": 287,
+  "total": 288,
   "records": [
     {
       "id": "00317",
@@ -3158,6 +3158,17 @@
       "link": "termest.it",
       "provincia": "Parma",
       "regione": "Emilia Romagna",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00608",
+      "data": "01/12/2026",
+      "vittima": "S.I.CO.MA. S.R.L.",
+      "gruppo": "akira",
+      "link": "themixingsolution.com",
+      "provincia": "Perugia",
+      "regione": "Umbria",
       "dati_gb": 0.0,
       "note": ""
     }
