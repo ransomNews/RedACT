@@ -6,13 +6,21 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 10:35:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:49:26 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
       <title>ransomNews</title>
       <link>https://ransomnews.github.io/RedACT/</link>
     </image>
+    <item>
+      <title>Comune di Rosignano Marittimo</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00601 | Gruppo: n0n | Data: 02/12/2026 | Provincia: Livorno | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 0 | Nota: Completa di Company #282 | del 25/11/2026</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00601</guid>
+      <category>n0n</category>
+    </item>
     <item>
       <title>Proteko S.P.A.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
@@ -84,14 +92,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00600</guid>
       <category>thegentlemen</category>
-    </item>
-    <item>
-      <title>Company #282</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00601 | Gruppo: n0n | Data: 25/11/2026 | Provincia: Sconosciuta | Regione: Sconosciuta | Zona: --- | Dati pubblicati: GB 0</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00601</guid>
-      <category>n0n</category>
     </item>
     <item>
       <title>Tessil Opera S.R.L.</title>
