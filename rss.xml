@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 11:49:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:51:07 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -36,6 +36,22 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00610</guid>
       <category>thegentlemen</category>
+    </item>
+    <item>
+      <title>Tessival S.R.L.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00611 | Gruppo: qilin | Data: 02/12/2026 | Provincia: Bergamo | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00611</guid>
+      <category>qilin</category>
+    </item>
+    <item>
+      <title>Granzotto S.R.L.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00612 | Gruppo: akira | Data: 02/12/2026 | Provincia: Treviso | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00612</guid>
+      <category>akira</category>
     </item>
     <item>
       <title>S.I.CO.MA. S.R.L.</title>
@@ -156,22 +172,6 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00593</guid>
       <category>incransom</category>
-    </item>
-    <item>
-      <title>Trawell Co S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00594 | Gruppo: aur0ra | Data: 20/11/2026 | Provincia: Varese | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 491,00</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00594</guid>
-      <category>aur0ra</category>
-    </item>
-    <item>
-      <title>Sice Previt S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00592 | Gruppo: aur0ra | Data: 17/11/2026 | Provincia: Milano | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 886,00</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00592</guid>
-      <category>aur0ra</category>
     </item>
   </channel>
 </rss>

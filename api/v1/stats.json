@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-02T11:49:26.232942+00:00",
+  "generated": "2026-12-02T13:51:07.191992+00:00",
   "totali": {
-    "rivendicazioni": 931,
+    "rivendicazioni": 933,
     "gruppi_a_catalogo": 138,
     "dati_gb": 86847.92
   },
@@ -38,7 +38,7 @@
       "gruppi_attivi": 51
     },
     "2026": {
-      "rivendicazioni": 290,
+      "rivendicazioni": 292,
       "dati_gb": 29965.6,
       "gruppi_attivi": 52
     }
@@ -46,7 +46,7 @@
   "top5_gruppi_per_rivendicazioni": [
     {
       "gruppo": "qilin",
-      "rivendicazioni": 76
+      "rivendicazioni": 77
     },
     {
       "gruppo": "lockbit3",
@@ -62,7 +62,7 @@
     },
     {
       "gruppo": "akira",
-      "rivendicazioni": 43
+      "rivendicazioni": 44
     }
   ],
   "top5_gruppi_per_gb": [
@@ -90,7 +90,7 @@
   "top5_regioni": [
     {
       "regione": "Lombardia",
-      "rivendicazioni": 275
+      "rivendicazioni": 276
     },
     {
       "regione": "Emilia Romagna",
@@ -98,7 +98,7 @@
     },
     {
       "regione": "Veneto",
-      "rivendicazioni": 96
+      "rivendicazioni": 97
     },
     {
       "regione": "Lazio",

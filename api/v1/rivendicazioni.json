@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-02T11:49:26.232942+00:00",
-  "total": 931,
+  "generated": "2026-12-02T13:51:07.191992+00:00",
+  "total": 933,
   "records": [
     {
       "id": "00001",
@@ -11171,6 +11171,30 @@
       "gruppo": "thegentlemen",
       "link": "sareni.it",
       "provincia": "Padova",
+      "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00611",
+      "data": "02/12/2026",
+      "anno": 2026,
+      "vittima": "Tessival S.R.L.",
+      "gruppo": "qilin",
+      "link": "tessival.com",
+      "provincia": "Bergamo",
+      "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00612",
+      "data": "02/12/2026",
+      "anno": 2026,
+      "vittima": "Granzotto S.R.L.",
+      "gruppo": "akira",
+      "link": "granzotto.it",
+      "provincia": "Treviso",
       "regione": "Veneto",
       "dati_gb": 0.0,
       "note": ""
