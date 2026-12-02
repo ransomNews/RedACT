@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-01T12:48:11.263364+00:00",
+  "generated": "2026-12-02T07:01:05.290104+00:00",
   "totali": {
-    "rivendicazioni": 929,
+    "rivendicazioni": 931,
     "gruppi_a_catalogo": 138,
     "dati_gb": 86356.92
   },
@@ -38,7 +38,7 @@
       "gruppi_attivi": 51
     },
     "2026": {
-      "rivendicazioni": 288,
+      "rivendicazioni": 290,
       "dati_gb": 29474.6,
       "gruppi_attivi": 52
     }
@@ -98,7 +98,7 @@
     },
     {
       "regione": "Veneto",
-      "rivendicazioni": 94
+      "rivendicazioni": 96
     },
     {
       "regione": "Lazio",

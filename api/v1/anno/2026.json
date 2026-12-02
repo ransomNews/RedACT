@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-01T12:48:11.263364+00:00",
+  "generated": "2026-12-02T07:01:05.290104+00:00",
   "anno": 2026,
-  "total": 288,
+  "total": 290,
   "records": [
     {
       "id": "00317",
@@ -3169,6 +3169,28 @@
       "link": "themixingsolution.com",
       "provincia": "Perugia",
       "regione": "Umbria",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00609",
+      "data": "02/12/2026",
+      "vittima": "Proteko S.P.A.",
+      "gruppo": "thegentlemen",
+      "link": "proteko.it",
+      "provincia": "Vicenza",
+      "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00610",
+      "data": "02/12/2026",
+      "vittima": "Sareni S.P.A.",
+      "gruppo": "thegentlemen",
+      "link": "sareni.it",
+      "provincia": "Padova",
+      "regione": "Veneto",
       "dati_gb": 0.0,
       "note": ""
     }

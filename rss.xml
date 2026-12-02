@@ -6,13 +6,29 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 12:48:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:01:05 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
       <title>ransomNews</title>
       <link>https://ransomnews.github.io/RedACT/</link>
     </image>
+    <item>
+      <title>Proteko S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00609 | Gruppo: thegentlemen | Data: 02/12/2026 | Provincia: Vicenza | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00609</guid>
+      <category>thegentlemen</category>
+    </item>
+    <item>
+      <title>Sareni S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00610 | Gruppo: thegentlemen | Data: 02/12/2026 | Provincia: Padova | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00610</guid>
+      <category>thegentlemen</category>
+    </item>
     <item>
       <title>S.I.CO.MA. S.R.L.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
@@ -156,22 +172,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00592</guid>
       <category>aur0ra</category>
-    </item>
-    <item>
-      <title>Chiesi Farmaceutici S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00590 | Gruppo: n0n | Data: 16/11/2026 | Provincia: Parma | Regione: Emilia Romagna | Zona: --- | Dati pubblicati: GB 0 | Nota: Completa di Company #201 | del 14/11/2026</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00590</guid>
-      <category>n0n</category>
-    </item>
-    <item>
-      <title>Arrigoni S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00591 | Gruppo: qilin | Data: 16/11/2026 | Provincia: Como | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00591</guid>
-      <category>qilin</category>
     </item>
   </channel>
 </rss>
