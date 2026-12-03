@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-03T12:33:53.659270+00:00",
-  "total": 933,
+  "generated": "2026-12-03T16:51:05.578558+00:00",
+  "total": 934,
   "records": [
     {
       "id": "00001",
@@ -11196,6 +11196,18 @@
       "link": "granzotto.it",
       "provincia": "Treviso",
       "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00613",
+      "data": "03/12/2026",
+      "anno": 2026,
+      "vittima": "Cobo Group S.P.A.",
+      "gruppo": "everest",
+      "link": "cobogroup.net",
+      "provincia": "Brescia",
+      "regione": "Lombardia",
       "dati_gb": 0.0,
       "note": ""
     }
