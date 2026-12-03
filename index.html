@@ -6634,7 +6634,7 @@ const LV_SAGOME = {"Piemonte": "M27.0 49.3L26.2 47.3L28.4 44.1L25.9 41.9L26.9 39
   const range = (from,to) => recs.filter(x=> x.d > new Date(now-from*DAY) && x.d <= new Date(now-to*DAY)).map(x=>x.r);
   const uniq = (arr,k) => new Set(arr.map(r=>r[k]).filter(v=>v && v!=='Sconosciuta')).size;
   const chg = (a,b) => {
-    if (!b) return a ? '<span class="lv-new">NUOVO</span>' : '<span class="lv-chg eq">=</span>';
+    if (!b) return a ? '<span class="lv-chg up" title="nessuna rivendicazione nel periodo precedente">da 0</span>' : '<span class="lv-chg eq">=</span>';
     const p = Math.round((a-b)/b*100);
     return `<span class="lv-chg ${p>0?'up':p<0?'dn':'eq'}">${p>0?'+':''}${p}%</span>`;
   };
@@ -6738,7 +6738,8 @@ window.lvMesePrec = function(){ const n = new Date(); const da = new Date(n.getF
   Object.entries(LV_MAPPA.p).forEach(([n,d])=>{ const p=document.createElementNS(NS,'path'); p.setAttribute('d',d); p.dataset.r=n; svg.appendChild(p); });
   const pd = s => { const p=(s||'').split('/'); return p.length===3 ? new Date(+p[2],+p[1]-1,+p[0]) : null; };
   const DAY=864e5, now = new Date(); now.setHours(0,0,0,0);
-  const chg = (a,b) => { if (!b) return a ? '<span class="lv-new">NUOVO</span>' : '';
+  // DS_STABILE_646: "da 0" al posto di NUOVO (periodo precedente senza rivendicazioni)
+  const chg = (a,b) => { if (!b) return a ? '<span class="lv-chg up" title="nessuna rivendicazione nel periodo precedente">da 0</span>' : '';
     const p=Math.round((a-b)/b*100); return `<span class="lv-chg ${p>0?'up':p<0?'dn':'eq'}">${p>0?'+':''}${p}%</span>`; };
   function count(test){ const c={}; let unk=0; all.forEach(r=>{ const d=pd(r.DATA); if(!d||!test(d)) return;
       if(!r.REGIONE||r.REGIONE==='Sconosciuta'){unk++;return;} c[r.REGIONE]=(c[r.REGIONE]||0)+1; }); return [c,unk]; }
