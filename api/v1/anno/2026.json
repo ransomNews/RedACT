@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-04T20:47:36.398602+00:00",
+  "generated": "2026-12-04T20:51:33.990334+00:00",
   "anno": 2026,
   "total": 295,
   "records": [
@@ -3243,7 +3243,7 @@
       "data": "04/12/2026",
       "vittima": "Mooney S.P.A.",
       "gruppo": "h4x0r laab",
-      "link": "www.mooney.it",
+      "link": "mooney.it",
       "provincia": "Milano",
       "regione": "Lombardia",
       "dati_gb": 0.0,
