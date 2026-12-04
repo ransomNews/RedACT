@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-03T17:54:38.407641+00:00",
+  "generated": "2026-12-04T06:56:54.111788+00:00",
   "anno": 2026,
-  "total": 293,
+  "total": 294,
   "records": [
     {
       "id": "00317",
@@ -3224,6 +3224,17 @@
       "link": "cobogroup.net",
       "provincia": "Brescia",
       "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00614",
+      "data": "04/12/2026",
+      "vittima": "Dominio di persona fisica creato il 07/09/2000",
+      "gruppo": "m3rx",
+      "link": "lax.it",
+      "provincia": "Bologna",
+      "regione": "Emilia Romagna",
       "dati_gb": 0.0,
       "note": ""
     }
