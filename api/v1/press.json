@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-04T06:56:54.111788+00:00",
-  "total": 38,
+  "generated": "2026-12-04T15:17:42.343979+00:00",
+  "total": 39,
   "records": [
     {
       "id": "#00001",
@@ -375,6 +375,16 @@
     },
     {
       "id": "#00038",
+      "data": "11/11/2026",
+      "vittima": "Yuxme S.R.L.",
+      "link": "yuxme.it",
+      "provincia": "Milano",
+      "regione": "Lombardia",
+      "fonte": "Comunicazione Yuxme S.r.l. ai sensi dell'art. 34 GDPR del 04/12/2026",
+      "note": "Confermato: SI | Attribuito a: —"
+    },
+    {
+      "id": "#00039",
       "data": "24/11/2026",
       "vittima": "Ministero della Cultura",
       "link": "cultura.gov.it",
