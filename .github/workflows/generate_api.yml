@@ -65,7 +65,8 @@ jobs:
               except: return 0.0
 
           # rivendicazioni.json
-          records_out = [{"id":r.get("ID",""),"data":r.get("DATA",""),"anno":r["_YEAR"],
+          # "id" riparte da 00001 ogni anno: "uid" (anno-id) è univoco su tutto il dataset
+          records_out = [{"id":r.get("ID",""),"uid":f'{r["_YEAR"]}-{r.get("ID","")}',"data":r.get("DATA",""),"anno":r["_YEAR"],
               "vittima":r.get("VITTIMA",""),"gruppo":r.get("GRUPPO",""),"link":r.get("LINK",""),
               "provincia":r.get("PROVINCIA",""),"regione":r.get("REGIONE",""),
               "dati_gb":parse_gb(r.get("DATI",0)),"note":r.get("NOTE","")} for r in all_records]
@@ -112,7 +113,7 @@ jobs:
 
           # anno/YYYY.json
           for y, recs in sorted(by_year.items()):
-              recs_out = [{"id":r.get("ID",""),"data":r.get("DATA",""),"vittima":r.get("VITTIMA",""),
+              recs_out = [{"id":r.get("ID",""),"uid":f'{y}-{r.get("ID","")}',"data":r.get("DATA",""),"vittima":r.get("VITTIMA",""),
                   "gruppo":r.get("GRUPPO",""),"link":r.get("LINK",""),"provincia":r.get("PROVINCIA",""),
                   "regione":r.get("REGIONE",""),"dati_gb":parse_gb(r.get("DATI",0)),"note":r.get("NOTE","")}
                   for r in recs]
@@ -170,6 +171,13 @@ jobs:
               "Sicilia":"Isole","Sardegna":"Isole"
           }
 
+          # i dati usano sia "Emilia Romagna" sia "Emilia-Romagna": confronto senza trattini/spazi/maiuscole
+          def _norm_reg(s):
+              return re.sub(r"[\s\-]+", " ", str(s)).strip().lower()
+          nuts_norm = {_norm_reg(k): v for k, v in nuts_map.items()}
+          def zona_di(regione):
+              return nuts_norm.get(_norm_reg(regione), "---")
+
           base_url = "https://ransomnews.github.io/RedACT"
 
           unified = []
@@ -188,7 +196,7 @@ jobs:
               vittima  = escape_xml(r.get("VITTIMA",""))
               prov     = escape_xml(r.get("PROVINCIA","---"))
               reg      = escape_xml(r.get("REGIONE","---"))
-              zona     = escape_xml(nuts_map.get(r.get("REGIONE",""), "---"))
+              zona     = escape_xml(zona_di(r.get("REGIONE","")))
               date_rfc = parse_date_rfc822(r.get("DATA",""))
               note     = escape_xml(r.get("NOTE",""))
 
