@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 20:51:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:40:29 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -96,7 +96,7 @@
     <item>
       <title>Terme di Salsomaggiore e di Tabiano S.R.L.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00607 | Gruppo: akira | Data: 30/11/2026 | Provincia: Parma | Regione: Emilia Romagna | Zona: --- | Dati pubblicati: GB 0</description>
+      <description>ID: 00607 | Gruppo: akira | Data: 30/11/2026 | Provincia: Parma | Regione: Emilia Romagna | Zona: --- | Dati pubblicati: GB 10,00</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00607</guid>
       <category>akira</category>
