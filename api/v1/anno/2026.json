@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-07T09:00:30.750343+00:00",
+  "generated": "2026-12-07T16:21:21.399126+00:00",
   "anno": 2026,
-  "total": 296,
+  "total": 297,
   "records": [
     {
       "id": "00317",
@@ -3259,6 +3259,17 @@
       "regione": "Lombardia",
       "dati_gb": 0.0,
       "note": "Vedi anche 00846 del 20/08/2026, di titan"
+    },
+    {
+      "id": "00617",
+      "data": "07/12/2026",
+      "vittima": "Primadonna Collection S.P.A.",
+      "gruppo": "incransom",
+      "link": "primadonnacollection.com",
+      "provincia": "Bari",
+      "regione": "Puglia",
+      "dati_gb": 0.0,
+      "note": ""
     }
   ]
 }
