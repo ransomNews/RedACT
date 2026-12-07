@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-06T07:40:29.285713+00:00",
-  "total": 936,
+  "generated": "2026-12-07T09:00:30.750343+00:00",
+  "total": 937,
   "records": [
     {
       "id": "00001",
@@ -11234,6 +11234,18 @@
       "regione": "Lombardia",
       "dati_gb": 0.0,
       "note": ""
+    },
+    {
+      "id": "00616",
+      "data": "07/12/2026",
+      "anno": 2026,
+      "vittima": "Termotecnica Industriale S.R.L.",
+      "gruppo": "thegentlemen",
+      "link": "termotecnica.it",
+      "provincia": "Milano",
+      "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": "Vedi anche 00846 del 20/08/2026, di titan"
     }
   ]
 }
