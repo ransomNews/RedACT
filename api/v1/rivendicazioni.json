@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-07T16:21:21.399126+00:00",
-  "total": 938,
+  "generated": "2026-12-08T06:22:21.832573+00:00",
+  "total": 939,
   "records": [
     {
       "id": "00001",
@@ -11256,6 +11256,18 @@
       "link": "primadonnacollection.com",
       "provincia": "Bari",
       "regione": "Puglia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00618",
+      "data": "08/12/2026",
+      "anno": 2026,
+      "vittima": "Skynet Italia S.R.L.",
+      "gruppo": "emperador",
+      "link": "skynetitalia.com",
+      "provincia": "Caserta",
+      "regione": "Campania",
       "dati_gb": 0.0,
       "note": ""
     }
