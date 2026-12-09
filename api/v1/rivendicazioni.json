@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T12:28:15.994201+00:00",
-  "total": 941,
+  "generated": "2026-12-09T13:34:47.770581+00:00",
+  "total": 942,
   "records": [
     {
       "id": "00001",
@@ -11292,6 +11292,18 @@
       "link": "supertosano.com",
       "provincia": "Verona",
       "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00621",
+      "data": "09/12/2026",
+      "anno": 2026,
+      "vittima": "ASL 2 Area sociosanitaria locale n. 2",
+      "gruppo": "rhysida",
+      "link": "asl2.liguria.it",
+      "provincia": "Savona",
+      "regione": "Liguria",
       "dati_gb": 0.0,
       "note": ""
     }
