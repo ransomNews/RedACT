@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T09:03:57.760447+00:00",
+  "generated": "2026-12-09T11:27:13.744260+00:00",
   "anno": 2026,
-  "total": 298,
+  "total": 299,
   "records": [
     {
       "id": "00317",
@@ -3279,6 +3279,17 @@
       "link": "skynetitalia.com",
       "provincia": "Caserta",
       "regione": "Campania",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00619",
+      "data": "10/12/2026",
+      "vittima": "Casa Vinicola Zonin S.P.A. (Zonin1821)",
+      "gruppo": "qilin",
+      "link": "zonin.com",
+      "provincia": "Vicenza",
+      "regione": "Veneto",
       "dati_gb": 0.0,
       "note": ""
     }
