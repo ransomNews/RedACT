@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T15:55:17.525817+00:00",
-  "total": 942,
+  "generated": "2026-12-09T16:40:05.089569+00:00",
+  "total": 943,
   "records": [
     {
       "id": "00001",
@@ -11304,6 +11304,18 @@
       "link": "asl2.liguria.it",
       "provincia": "Savona",
       "regione": "Liguria",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00622",
+      "data": "09/12/2026",
+      "anno": 2026,
+      "vittima": "Authos S.P.A.",
+      "gruppo": "aur0ra",
+      "link": "authos.it",
+      "provincia": "Torino",
+      "regione": "Piemonte",
       "dati_gb": 0.0,
       "note": ""
     }

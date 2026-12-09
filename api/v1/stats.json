@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T15:55:17.525817+00:00",
+  "generated": "2026-12-09T16:40:05.089569+00:00",
   "totali": {
-    "rivendicazioni": 942,
+    "rivendicazioni": 943,
     "gruppi_a_catalogo": 139,
     "dati_gb": 88516.87
   },
@@ -38,7 +38,7 @@
       "gruppi_attivi": 51
     },
     "2026": {
-      "rivendicazioni": 301,
+      "rivendicazioni": 302,
       "dati_gb": 31634.55,
       "gruppi_attivi": 53
     }
@@ -106,7 +106,7 @@
     },
     {
       "regione": "Piemonte",
-      "rivendicazioni": 74
+      "rivendicazioni": 75
     }
   ]
 }
