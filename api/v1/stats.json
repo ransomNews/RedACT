@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T11:32:51.746181+00:00",
+  "generated": "2026-12-09T12:28:15.994201+00:00",
   "totali": {
-    "rivendicazioni": 940,
+    "rivendicazioni": 941,
     "gruppi_a_catalogo": 139,
     "dati_gb": 88295.62
   },
@@ -38,7 +38,7 @@
       "gruppi_attivi": 51
     },
     "2026": {
-      "rivendicazioni": 299,
+      "rivendicazioni": 300,
       "dati_gb": 31413.3,
       "gruppi_attivi": 53
     }
@@ -46,7 +46,7 @@
   "top5_gruppi_per_rivendicazioni": [
     {
       "gruppo": "qilin",
-      "rivendicazioni": 78
+      "rivendicazioni": 79
     },
     {
       "gruppo": "lockbit3",
@@ -98,7 +98,7 @@
     },
     {
       "regione": "Veneto",
-      "rivendicazioni": 98
+      "rivendicazioni": 99
     },
     {
       "regione": "Lazio",

@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T11:32:51.746181+00:00",
+  "generated": "2026-12-09T12:28:15.994201+00:00",
   "anno": 2026,
-  "total": 299,
+  "total": 300,
   "records": [
     {
       "id": "00317",
@@ -3289,6 +3289,17 @@
       "gruppo": "qilin",
       "link": "zonin.com",
       "provincia": "Vicenza",
+      "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00620",
+      "data": "09/12/2026",
+      "vittima": "Supermercati Tosano Cerea S.R.L.",
+      "gruppo": "qilin",
+      "link": "supertosano.com",
+      "provincia": "Verona",
       "regione": "Veneto",
       "dati_gb": 0.0,
       "note": ""
