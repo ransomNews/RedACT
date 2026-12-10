@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-10T07:12:50.758409+00:00",
-  "total": 943,
+  "generated": "2026-12-10T10:11:48.021368+00:00",
+  "total": 944,
   "records": [
     {
       "id": "00001",
@@ -12259,6 +12259,19 @@
       "link": "authos.it",
       "provincia": "Torino",
       "regione": "Piemonte",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00623",
+      "uid": "2026-00623",
+      "data": "10/12/2026",
+      "anno": 2026,
+      "vittima": "Cartiera di Galliera S.R.L.",
+      "gruppo": "thegentlemen",
+      "link": "cartieragalliera.it",
+      "provincia": "Padova",
+      "regione": "Veneto",
       "dati_gb": 0.0,
       "note": ""
     }
