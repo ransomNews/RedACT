@@ -1,11 +1,12 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T16:40:05.089569+00:00",
+  "generated": "2026-12-10T07:02:04.167344+00:00",
   "anno": 2024,
   "total": 144,
   "records": [
     {
       "id": "00001",
+      "uid": "2024-00001",
       "data": "12/01/2024",
       "vittima": "Former S.P.A.",
       "gruppo": "8base",
@@ -17,6 +18,7 @@
     },
     {
       "id": "00002",
+      "uid": "2024-00002",
       "data": "17/01/2024",
       "vittima": "SIVAM Coatings S.R.L.",
       "gruppo": "8base",
@@ -28,6 +30,7 @@
     },
     {
       "id": "00003",
+      "uid": "2024-00003",
       "data": "22/01/2024",
       "vittima": "Pozzi Leopoldo S.R.L.",
       "gruppo": "medusa",
@@ -39,6 +42,7 @@
     },
     {
       "id": "00004",
+      "uid": "2024-00004",
       "data": "25/01/2024",
       "vittima": "Cloudfire S.R.L.",
       "gruppo": "medusa",
@@ -50,6 +54,7 @@
     },
     {
       "id": "00005",
+      "uid": "2024-00005",
       "data": "25/01/2024",
       "vittima": "Neafidi Soc. Coop.",
       "gruppo": "qilin",
@@ -61,6 +66,7 @@
     },
     {
       "id": "00006",
+      "uid": "2024-00006",
       "data": "31/01/2024",
       "vittima": "Sefin S.P.A.",
       "gruppo": "akira",
@@ -72,6 +78,7 @@
     },
     {
       "id": "00007",
+      "uid": "2024-00007",
       "data": "31/01/2024",
       "vittima": "V.V.D. Elettrotecnica S.R.L.",
       "gruppo": "8base",
@@ -83,6 +90,7 @@
     },
     {
       "id": "00008",
+      "uid": "2024-00008",
       "data": "05/02/2024",
       "vittima": "Philogen S.P.A.",
       "gruppo": "lockbit3",
@@ -94,6 +102,7 @@
     },
     {
       "id": "00009",
+      "uid": "2024-00009",
       "data": "05/02/2024",
       "vittima": "Logtainer S.R.L.",
       "gruppo": "lockbit3",
@@ -105,6 +114,7 @@
     },
     {
       "id": "00010",
+      "uid": "2024-00010",
       "data": "12/02/2024",
       "vittima": "TE.CA. Termica Caronte S.R.L.",
       "gruppo": "lockbit3",
@@ -116,6 +126,7 @@
     },
     {
       "id": "00011",
+      "uid": "2024-00011",
       "data": "12/02/2024",
       "vittima": "Disaronno S.P.A.",
       "gruppo": "meow",
@@ -127,6 +138,7 @@
     },
     {
       "id": "00012",
+      "uid": "2024-00012",
       "data": "12/02/2024",
       "vittima": "Gruppo Camarotto",
       "gruppo": "lockbit3",
@@ -138,6 +150,7 @@
     },
     {
       "id": "00013",
+      "uid": "2024-00013",
       "data": "13/02/2024",
       "vittima": "Patrizia Pepe S.R.L.",
       "gruppo": "blackbasta",
@@ -149,6 +162,7 @@
     },
     {
       "id": "00014",
+      "uid": "2024-00014",
       "data": "14/02/2024",
       "vittima": "Studio Galbusera",
       "gruppo": "lockbit3",
@@ -160,6 +174,7 @@
     },
     {
       "id": "00015",
+      "uid": "2024-00015",
       "data": "15/02/2024",
       "vittima": "ASP Basilicata - ASM Matera - IRCCS Crob",
       "gruppo": "rhysida",
@@ -171,6 +186,7 @@
     },
     {
       "id": "00016",
+      "uid": "2024-00016",
       "data": "19/02/2024",
       "vittima": "Loran S.R.L.",
       "gruppo": "qilin",
@@ -182,6 +198,7 @@
     },
     {
       "id": "00017",
+      "uid": "2024-00017",
       "data": "19/02/2024",
       "vittima": "A.I.V.I. Associazione Italiana Veterinari Igienisti",
       "gruppo": "trisec",
@@ -193,6 +210,7 @@
     },
     {
       "id": "00018",
+      "uid": "2024-00018",
       "data": "28/02/2024",
       "vittima": "Dinamic Oil S.P.A.",
       "gruppo": "trigona",
@@ -204,6 +222,7 @@
     },
     {
       "id": "00019",
+      "uid": "2024-00019",
       "data": "28/02/2024",
       "vittima": "Bertani Trasporti S.P.A.",
       "gruppo": "8base",
@@ -215,6 +234,7 @@
     },
     {
       "id": "00020",
+      "uid": "2024-00020",
       "data": "28/02/2024",
       "vittima": "Acies S.R.L.",
       "gruppo": "8base",
@@ -226,6 +246,7 @@
     },
     {
       "id": "00021",
+      "uid": "2024-00021",
       "data": "08/03/2024",
       "vittima": "Elsap S.P.A.",
       "gruppo": "donex",
@@ -237,6 +258,7 @@
     },
     {
       "id": "00022",
+      "uid": "2024-00022",
       "data": "09/03/2024",
       "vittima": "Consorzio Innova",
       "gruppo": "mydata",
@@ -248,6 +270,7 @@
     },
     {
       "id": "00023",
+      "uid": "2024-00023",
       "data": "12/03/2024",
       "vittima": "Federchimica Confindustria",
       "gruppo": "8base",
@@ -259,6 +282,7 @@
     },
     {
       "id": "00024",
+      "uid": "2024-00024",
       "data": "14/03/2024",
       "vittima": "Iam Design S.R.L.",
       "gruppo": "abyss",
@@ -270,6 +294,7 @@
     },
     {
       "id": "00025",
+      "uid": "2024-00025",
       "data": "16/03/2024",
       "vittima": "Bergmeister S.R.L.",
       "gruppo": "lockbit3",
@@ -281,6 +306,7 @@
     },
     {
       "id": "00026",
+      "uid": "2024-00026",
       "data": "17/03/2024",
       "vittima": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale",
       "gruppo": "medusa",
@@ -292,6 +318,7 @@
     },
     {
       "id": "00027",
+      "uid": "2024-00027",
       "data": "18/03/2024",
       "vittima": "PagineSI S.P.A.",
       "gruppo": "stormous",
@@ -303,6 +330,7 @@
     },
     {
       "id": "00028",
+      "uid": "2024-00028",
       "data": "19/03/2024",
       "vittima": "Panzeri e Cattaneo Notai Associati",
       "gruppo": "hunters",
@@ -314,6 +342,7 @@
     },
     {
       "id": "00029",
+      "uid": "2024-00029",
       "data": "03/04/2024",
       "vittima": "Olimpias Group S.R.L.",
       "gruppo": "hunters",
@@ -325,6 +354,7 @@
     },
     {
       "id": "00030",
+      "uid": "2024-00030",
       "data": "06/04/2024",
       "vittima": "Carrozzeria Aretusa S.R.L.",
       "gruppo": "ransomhub",
@@ -336,6 +366,7 @@
     },
     {
       "id": "00031",
+      "uid": "2024-00031",
       "data": "06/04/2024",
       "vittima": "Termoplastic S.R.L.",
       "gruppo": "ciphbit",
@@ -347,6 +378,7 @@
     },
     {
       "id": "00032",
+      "uid": "2024-00032",
       "data": "08/04/2024",
       "vittima": "Farmacia Ettore Florio S.N.C.",
       "gruppo": "ransomhub",
@@ -358,6 +390,7 @@
     },
     {
       "id": "00033",
+      "uid": "2024-00033",
       "data": "09/04/2024",
       "vittima": "New Production Concept S.R.L.",
       "gruppo": "dragonforce",
@@ -369,6 +402,7 @@
     },
     {
       "id": "00034",
+      "uid": "2024-00034",
       "data": "09/04/2024",
       "vittima": "MACUZ S.R.L.",
       "gruppo": "ciphbit",
@@ -380,6 +414,7 @@
     },
     {
       "id": "00035",
+      "uid": "2024-00035",
       "data": "09/04/2024",
       "vittima": "Maccarinelli Luciano & F.lli  S.R.L.",
       "gruppo": "qilin",
@@ -391,6 +426,7 @@
     },
     {
       "id": "00036",
+      "uid": "2024-00036",
       "data": "16/04/2024",
       "vittima": "Studio LAMBDA S.R.L.",
       "gruppo": "akira",
@@ -402,6 +438,7 @@
     },
     {
       "id": "00037",
+      "uid": "2024-00037",
       "data": "18/04/2024",
       "vittima": "Mercatino S.R.L.",
       "gruppo": "ransomhub",
@@ -413,6 +450,7 @@
     },
     {
       "id": "00038",
+      "uid": "2024-00038",
       "data": "22/04/2024",
       "vittima": "Feb31ST",
       "gruppo": "8base",
@@ -424,6 +462,7 @@
     },
     {
       "id": "00039",
+      "uid": "2024-00039",
       "data": "25/04/2024",
       "vittima": "CDS Hotels S.P.A.",
       "gruppo": "rhysida",
@@ -435,6 +474,7 @@
     },
     {
       "id": "00040",
+      "uid": "2024-00040",
       "data": "04/05/2024",
       "vittima": "Tea S.P.A.",
       "gruppo": "blackbasta",
@@ -446,6 +486,7 @@
     },
     {
       "id": "00041",
+      "uid": "2024-00041",
       "data": "04/05/2024",
       "vittima": "Synlab Italia",
       "gruppo": "blackbasta",
@@ -457,6 +498,7 @@
     },
     {
       "id": "00042",
+      "uid": "2024-00042",
       "data": "04/05/2024",
       "vittima": "Gai Macchine S.P.A.",
       "gruppo": "blackbasta",
@@ -468,6 +510,7 @@
     },
     {
       "id": "00043",
+      "uid": "2024-00043",
       "data": "09/05/2024",
       "vittima": "Interfashion S.P.A.",
       "gruppo": "lockbit3",
@@ -479,6 +522,7 @@
     },
     {
       "id": "00044",
+      "uid": "2024-00044",
       "data": "09/05/2024",
       "vittima": "Agencavi Systems S.R.L.",
       "gruppo": "lockbit3",
@@ -490,6 +534,7 @@
     },
     {
       "id": "00045",
+      "uid": "2024-00045",
       "data": "09/05/2024",
       "vittima": "Giovanni Randi S.P.A.",
       "gruppo": "lockbit3",
@@ -501,6 +546,7 @@
     },
     {
       "id": "00046",
+      "uid": "2024-00046",
       "data": "09/05/2024",
       "vittima": "Orsini Group Divisione Imballaggi S.R.L.",
       "gruppo": "lockbit3",
@@ -512,6 +558,7 @@
     },
     {
       "id": "00047",
+      "uid": "2024-00047",
       "data": "13/05/2024",
       "vittima": "Costa Edutainment S.P.A.",
       "gruppo": "8base",
@@ -523,6 +570,7 @@
     },
     {
       "id": "00048",
+      "uid": "2024-00048",
       "data": "13/05/2024",
       "vittima": "Brovedani Group S.P.A.",
       "gruppo": "8base",
@@ -534,6 +582,7 @@
     },
     {
       "id": "00049",
+      "uid": "2024-00049",
       "data": "14/05/2024",
       "vittima": "Bruno S.R.L.",
       "gruppo": "akira",
@@ -545,6 +594,7 @@
     },
     {
       "id": "00050",
+      "uid": "2024-00050",
       "data": "15/05/2024",
       "vittima": "Fiab S.P.A.",
       "gruppo": "qilin",
@@ -556,6 +606,7 @@
     },
     {
       "id": "00051",
+      "uid": "2024-00051",
       "data": "18/05/2024",
       "vittima": "Università degli Studi Di Siena",
       "gruppo": "lockbit3",
@@ -567,6 +618,7 @@
     },
     {
       "id": "00052",
+      "uid": "2024-00052",
       "data": "21/05/2024",
       "vittima": "MF Group S.R.L.",
       "gruppo": "blackbasta",
@@ -578,6 +630,7 @@
     },
     {
       "id": "00053",
+      "uid": "2024-00053",
       "data": "25/05/2024",
       "vittima": "Assist Informatica S.R.L.",
       "gruppo": "mallox",
@@ -589,6 +642,7 @@
     },
     {
       "id": "00054",
+      "uid": "2024-00054",
       "data": "27/05/2024",
       "vittima": "Siaed S.P.A.",
       "gruppo": "ransomhub",
@@ -600,6 +654,7 @@
     },
     {
       "id": "00055",
+      "uid": "2024-00055",
       "data": "30/05/2024",
       "vittima": "Magicland S.P.A.",
       "gruppo": "akira",
@@ -611,6 +666,7 @@
     },
     {
       "id": "00056",
+      "uid": "2024-00056",
       "data": "31/05/2024",
       "vittima": "Dollmar S.P.A.",
       "gruppo": "cactus",
@@ -622,6 +678,7 @@
     },
     {
       "id": "00057",
+      "uid": "2024-00057",
       "data": "04/06/2024",
       "vittima": "Vimer IS.R.L.",
       "gruppo": "sensayq",
@@ -633,6 +690,7 @@
     },
     {
       "id": "00058",
+      "uid": "2024-00058",
       "data": "06/06/2024",
       "vittima": "Istituto di Istruzione Superiore Giulio Natta",
       "gruppo": "eldorado",
@@ -644,6 +702,7 @@
     },
     {
       "id": "00059",
+      "uid": "2024-00059",
       "data": "06/06/2024",
       "vittima": "Lindostar",
       "gruppo": "eldorado",
@@ -655,6 +714,7 @@
     },
     {
       "id": "00060",
+      "uid": "2024-00060",
       "data": "12/06/2024",
       "vittima": "Novabit S.R.L.",
       "gruppo": "ransomhub",
@@ -666,6 +726,7 @@
     },
     {
       "id": "00061",
+      "uid": "2024-00061",
       "data": "13/06/2024",
       "vittima": "Diogenet S.R.L.",
       "gruppo": "everest",
@@ -677,6 +738,7 @@
     },
     {
       "id": "00062",
+      "uid": "2024-00062",
       "data": "18/06/2024",
       "vittima": "Sofidel S.P.A.",
       "gruppo": "cactus",
@@ -688,6 +750,7 @@
     },
     {
       "id": "00063",
+      "uid": "2024-00063",
       "data": "18/06/2024",
       "vittima": "GB Ricambi S.P.A.",
       "gruppo": "ransomhub",
@@ -699,6 +762,7 @@
     },
     {
       "id": "00064",
+      "uid": "2024-00064",
       "data": "18/06/2024",
       "vittima": "Cuccuini S.P.A.",
       "gruppo": "spacebears",
@@ -710,6 +774,7 @@
     },
     {
       "id": "00065",
+      "uid": "2024-00065",
       "data": "20/06/2024",
       "vittima": "ASST Rhodense",
       "gruppo": "cicada3301",
@@ -721,6 +786,7 @@
     },
     {
       "id": "00066",
+      "uid": "2024-00066",
       "data": "24/06/2024",
       "vittima": "Compagnia Trasporti Integrati S.R.L.",
       "gruppo": "monti",
@@ -732,6 +798,7 @@
     },
     {
       "id": "00067",
+      "uid": "2024-00067",
       "data": "27/06/2024",
       "vittima": "Fusco S.R.L.",
       "gruppo": "ransomhub",
@@ -743,6 +810,7 @@
     },
     {
       "id": "00068",
+      "uid": "2024-00068",
       "data": "27/06/2024",
       "vittima": "Cloud Europe (Mediterra ROM O1)",
       "gruppo": "ransomhub",
@@ -754,6 +822,7 @@
     },
     {
       "id": "00069",
+      "uid": "2024-00069",
       "data": "28/06/2024",
       "vittima": "Francesco Parisi S.P.A.",
       "gruppo": "ransomhouse",
@@ -765,6 +834,7 @@
     },
     {
       "id": "00070",
+      "uid": "2024-00070",
       "data": "29/06/2024",
       "vittima": "Clima Lodi",
       "gruppo": "arcusmedia",
@@ -776,6 +846,7 @@
     },
     {
       "id": "00071",
+      "uid": "2024-00071",
       "data": "02/07/2024",
       "vittima": "F.IN.E.CO S.R.L.",
       "gruppo": "ransomhub",
@@ -787,6 +858,7 @@
     },
     {
       "id": "00072",
+      "uid": "2024-00072",
       "data": "03/07/2024",
       "vittima": "Alimac S.R.L.",
       "gruppo": "akira",
@@ -798,6 +870,7 @@
     },
     {
       "id": "00073",
+      "uid": "2024-00073",
       "data": "08/07/2024",
       "vittima": "Esedra SR.L.",
       "gruppo": "akira",
@@ -809,6 +882,7 @@
     },
     {
       "id": "00074",
+      "uid": "2024-00074",
       "data": "08/07/2024",
       "vittima": "Raffmetal S.P.A.",
       "gruppo": "dragonforce",
@@ -820,6 +894,7 @@
     },
     {
       "id": "00075",
+      "uid": "2024-00075",
       "data": "10/07/2024",
       "vittima": "P448",
       "gruppo": "akira",
@@ -831,6 +906,7 @@
     },
     {
       "id": "00076",
+      "uid": "2024-00076",
       "data": "15/07/2024",
       "vittima": "Atos Group",
       "gruppo": "blackbasta",
@@ -842,6 +918,7 @@
     },
     {
       "id": "00077",
+      "uid": "2024-00077",
       "data": "17/07/2024",
       "vittima": "Diatech Lab Line S.R.L.",
       "gruppo": "donutleaks",
@@ -853,6 +930,7 @@
     },
     {
       "id": "00078",
+      "uid": "2024-00078",
       "data": "17/07/2024",
       "vittima": "Ministero Della Cultura",
       "gruppo": "madliberator",
@@ -864,6 +942,7 @@
     },
     {
       "id": "00079",
+      "uid": "2024-00079",
       "data": "17/07/2024",
       "vittima": "Bucci – Olmi Studio Notarile",
       "gruppo": "everest",
@@ -875,6 +954,7 @@
     },
     {
       "id": "00080",
+      "uid": "2024-00080",
       "data": "18/07/2024",
       "vittima": "Erma Rtmo S.P.A.",
       "gruppo": "ransomhub",
@@ -886,6 +966,7 @@
     },
     {
       "id": "00081",
+      "uid": "2024-00081",
       "data": "24/07/2024",
       "vittima": "Regas S.P.A.",
       "gruppo": "monti",
@@ -897,6 +978,7 @@
     },
     {
       "id": "00082",
+      "uid": "2024-00082",
       "data": "26/07/2024",
       "vittima": "Nuova Castelli S.P.A.",
       "gruppo": "ransomhub",
@@ -908,6 +990,7 @@
     },
     {
       "id": "00083",
+      "uid": "2024-00083",
       "data": "26/07/2024",
       "vittima": "Lago S.P.A.",
       "gruppo": "ransomhouse",
@@ -919,6 +1002,7 @@
     },
     {
       "id": "00084",
+      "uid": "2024-00084",
       "data": "02/08/2024",
       "vittima": "ENEA Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile",
       "gruppo": "hunters",
@@ -930,6 +1014,7 @@
     },
     {
       "id": "00085",
+      "uid": "2024-00085",
       "data": "13/08/2024",
       "vittima": "FOR REC S.P.A.",
       "gruppo": "blacksuit",
@@ -941,6 +1026,7 @@
     },
     {
       "id": "00086",
+      "uid": "2024-00086",
       "data": "13/08/2024",
       "vittima": "Azienda Trasporti Pubblici S.P.A. - Sassari",
       "gruppo": "helldown",
@@ -952,6 +1038,7 @@
     },
     {
       "id": "00087",
+      "uid": "2024-00087",
       "data": "13/08/2024",
       "vittima": "Albatros S.R.L.",
       "gruppo": "helldown",
@@ -963,6 +1050,7 @@
     },
     {
       "id": "00088",
+      "uid": "2024-00088",
       "data": "15/08/2024",
       "vittima": "IS.NA.R.T. Istituto Nazionale Ricerche Turistiche S.C.P.A.",
       "gruppo": "ransomhub",
@@ -974,6 +1062,7 @@
     },
     {
       "id": "00089",
+      "uid": "2024-00089",
       "data": "15/08/2024",
       "vittima": "FD S.R.L.",
       "gruppo": "ciphbit",
@@ -985,6 +1074,7 @@
     },
     {
       "id": "00090",
+      "uid": "2024-00090",
       "data": "16/08/2024",
       "vittima": "Keios S.R.L",
       "gruppo": "ciphbit",
@@ -996,6 +1086,7 @@
     },
     {
       "id": "00091",
+      "uid": "2024-00091",
       "data": "16/08/2024",
       "vittima": "BTS Biogas S.R.L.",
       "gruppo": "hunters",
@@ -1007,6 +1098,7 @@
     },
     {
       "id": "00092",
+      "uid": "2024-00092",
       "data": "17/08/2024",
       "vittima": "Teleco SR.L.",
       "gruppo": "stormous",
@@ -1018,6 +1110,7 @@
     },
     {
       "id": "00093",
+      "uid": "2024-00093",
       "data": "19/08/2024",
       "vittima": "Ferraro Group S.P.A.",
       "gruppo": "hunters",
@@ -1029,6 +1122,7 @@
     },
     {
       "id": "00094",
+      "uid": "2024-00094",
       "data": "21/08/2024",
       "vittima": "Luigi Convertini",
       "gruppo": "ciphbit",
@@ -1040,6 +1134,7 @@
     },
     {
       "id": "00095",
+      "uid": "2024-00095",
       "data": "24/08/2024",
       "vittima": "Studio Legale Associato Isolabella",
       "gruppo": "bianlian",
@@ -1051,6 +1146,7 @@
     },
     {
       "id": "00096",
+      "uid": "2024-00096",
       "data": "27/08/2024",
       "vittima": "Gruppo Finlogic S.P.A.",
       "gruppo": "meow",
@@ -1062,6 +1158,7 @@
     },
     {
       "id": "00097",
+      "uid": "2024-00097",
       "data": "31/08/2024",
       "vittima": "Caseificio Alta Valsesia",
       "gruppo": "meow",
@@ -1073,6 +1170,7 @@
     },
     {
       "id": "00098",
+      "uid": "2024-00098",
       "data": "02/09/2024",
       "vittima": "Poker S.P.A.",
       "gruppo": "ransomhub",
@@ -1084,6 +1182,7 @@
     },
     {
       "id": "00099",
+      "uid": "2024-00099",
       "data": "06/09/2024",
       "vittima": "CTE S.P.A.",
       "gruppo": "madliberator",
@@ -1095,6 +1194,7 @@
     },
     {
       "id": "00100",
+      "uid": "2024-00100",
       "data": "07/09/2024",
       "vittima": "Nocciole Marchisio",
       "gruppo": "meow",
@@ -1106,6 +1206,7 @@
     },
     {
       "id": "00101",
+      "uid": "2024-00101",
       "data": "09/09/2024",
       "vittima": "Università degli Studi di Genova",
       "gruppo": "ransomhub",
@@ -1117,6 +1218,7 @@
     },
     {
       "id": "00102",
+      "uid": "2024-00102",
       "data": "14/09/2024",
       "vittima": "Technolog S.R.L.",
       "gruppo": "medusa",
@@ -1128,6 +1230,7 @@
     },
     {
       "id": "00103",
+      "uid": "2024-00103",
       "data": "15/09/2024",
       "vittima": "La Futura S.R.L.",
       "gruppo": "ransomhub",
@@ -1139,6 +1242,7 @@
     },
     {
       "id": "00104",
+      "uid": "2024-00104",
       "data": "15/09/2024",
       "vittima": "Gino Giglio Generation S.P.A.",
       "gruppo": "arcusmedia",
@@ -1150,6 +1254,7 @@
     },
     {
       "id": "00105",
+      "uid": "2024-00105",
       "data": "19/09/2024",
       "vittima": "Yesmoke Italy S.R.L.",
       "gruppo": "lockbit3",
@@ -1161,6 +1266,7 @@
     },
     {
       "id": "00106",
+      "uid": "2024-00106",
       "data": "06/10/2024",
       "vittima": "Office Group",
       "gruppo": "stormous",
@@ -1172,6 +1278,7 @@
     },
     {
       "id": "00107",
+      "uid": "2024-00107",
       "data": "08/10/2024",
       "vittima": "Avio e Sforza Amministrazioni Immobiliari",
       "gruppo": "eldorado",
@@ -1183,6 +1290,7 @@
     },
     {
       "id": "00108",
+      "uid": "2024-00108",
       "data": "09/10/2024",
       "vittima": "Daldoss Elevetronic S.P.A.",
       "gruppo": "8base",
@@ -1194,6 +1302,7 @@
     },
     {
       "id": "00109",
+      "uid": "2024-00109",
       "data": "09/10/2024",
       "vittima": "Studio Navarra & Marzano",
       "gruppo": "sarcoma",
@@ -1205,6 +1314,7 @@
     },
     {
       "id": "00110",
+      "uid": "2024-00110",
       "data": "10/10/2024",
       "vittima": "La Futura S.R.L.",
       "gruppo": "meow",
@@ -1216,6 +1326,7 @@
     },
     {
       "id": "00111",
+      "uid": "2024-00111",
       "data": "17/10/2024",
       "vittima": "Auxit S.R.L.",
       "gruppo": "sarcoma",
@@ -1227,6 +1338,7 @@
     },
     {
       "id": "00112",
+      "uid": "2024-00112",
       "data": "20/10/2024",
       "vittima": "QS Group S.P.A.",
       "gruppo": "ransomhub",
@@ -1238,6 +1350,7 @@
     },
     {
       "id": "00113",
+      "uid": "2024-00113",
       "data": "21/10/2024",
       "vittima": "La Tazza d'oro S.R.L.",
       "gruppo": "monti",
@@ -1249,6 +1362,7 @@
     },
     {
       "id": "00114",
+      "uid": "2024-00114",
       "data": "21/10/2024",
       "vittima": "Teddy S.P.A.",
       "gruppo": "blacksuit",
@@ -1260,6 +1374,7 @@
     },
     {
       "id": "00115",
+      "uid": "2024-00115",
       "data": "22/10/2024",
       "vittima": "Automha S.P.A.",
       "gruppo": "medusa",
@@ -1271,6 +1386,7 @@
     },
     {
       "id": "00116",
+      "uid": "2024-00116",
       "data": "24/10/2024",
       "vittima": "SMEG S.P.A.",
       "gruppo": "interlock",
@@ -1282,6 +1398,7 @@
     },
     {
       "id": "00117",
+      "uid": "2024-00117",
       "data": "31/10/2024",
       "vittima": "Bullonerie Galvit S.R.L.",
       "gruppo": "raworld",
@@ -1293,6 +1410,7 @@
     },
     {
       "id": "00118",
+      "uid": "2024-00118",
       "data": "31/10/2024",
       "vittima": "Brancaia S.A.R.L.",
       "gruppo": "sarcoma",
@@ -1304,6 +1422,7 @@
     },
     {
       "id": "00119",
+      "uid": "2024-00119",
       "data": "05/11/2024",
       "vittima": "Scolari S.R.L.",
       "gruppo": "dragonforce",
@@ -1315,6 +1434,7 @@
     },
     {
       "id": "00120",
+      "uid": "2024-00120",
       "data": "15/11/2024",
       "vittima": "Bio-Clima Service S.R.L.",
       "gruppo": "everest",
@@ -1326,6 +1446,7 @@
     },
     {
       "id": "00121",
+      "uid": "2024-00121",
       "data": "16/11/2024",
       "vittima": "Nunziaplast S.R.L.",
       "gruppo": "dragonforce",
@@ -1337,6 +1458,7 @@
     },
     {
       "id": "00122",
+      "uid": "2024-00122",
       "data": "16/11/2024",
       "vittima": "Manens S.P.A.",
       "gruppo": "medusa",
@@ -1348,6 +1470,7 @@
     },
     {
       "id": "00123",
+      "uid": "2024-00123",
       "data": "18/11/2024",
       "vittima": "Susta S.R.L.",
       "gruppo": "dragonforce",
@@ -1359,6 +1482,7 @@
     },
     {
       "id": "00124",
+      "uid": "2024-00124",
       "data": "19/11/2024",
       "vittima": "Onnicar S.R.L.",
       "gruppo": "safepay",
@@ -1370,6 +1494,7 @@
     },
     {
       "id": "00125",
+      "uid": "2024-00125",
       "data": "19/11/2024",
       "vittima": "ISA S.P.A.",
       "gruppo": "blackbasta",
@@ -1381,6 +1506,7 @@
     },
     {
       "id": "00126",
+      "uid": "2024-00126",
       "data": "26/11/2024",
       "vittima": "SCM Group",
       "gruppo": "lynx",
@@ -1392,6 +1518,7 @@
     },
     {
       "id": "00127",
+      "uid": "2024-00127",
       "data": "27/11/2024",
       "vittima": "Bocchi S.R.L.",
       "gruppo": "argonauts",
@@ -1403,6 +1530,7 @@
     },
     {
       "id": "00128",
+      "uid": "2024-00128",
       "data": "27/11/2024",
       "vittima": "Contact S.R.L.",
       "gruppo": "argonauts",
@@ -1414,6 +1542,7 @@
     },
     {
       "id": "00129",
+      "uid": "2024-00129",
       "data": "27/11/2024",
       "vittima": "Avis Intercomunale Arnaldo Colombo",
       "gruppo": "argonauts",
@@ -1425,6 +1554,7 @@
     },
     {
       "id": "00130",
+      "uid": "2024-00130",
       "data": "27/11/2024",
       "vittima": "AIAD - Federazione Aziende Italiane per l'aerospazio, la Difesa e La Sicurezza",
       "gruppo": "argonauts",
@@ -1436,6 +1566,7 @@
     },
     {
       "id": "00131",
+      "uid": "2024-00131",
       "data": "27/11/2024",
       "vittima": "Crolla Sistemi S.R.L.",
       "gruppo": "argonauts",
@@ -1447,6 +1578,7 @@
     },
     {
       "id": "00132",
+      "uid": "2024-00132",
       "data": "27/11/2024",
       "vittima": "FIT-CISL Federazione Italiana Trasporti",
       "gruppo": "argonauts",
@@ -1458,6 +1590,7 @@
     },
     {
       "id": "00133",
+      "uid": "2024-00133",
       "data": "27/11/2024",
       "vittima": "Bologna FC 1909 S.P.A.",
       "gruppo": "ransomhub",
@@ -1469,6 +1602,7 @@
     },
     {
       "id": "00134",
+      "uid": "2024-00134",
       "data": "29/11/2024",
       "vittima": "Coopbox Group S.P.A.",
       "gruppo": "hunters",
@@ -1480,6 +1614,7 @@
     },
     {
       "id": "00135",
+      "uid": "2024-00135",
       "data": "30/11/2024",
       "vittima": "San Siro Stadium",
       "gruppo": "apt73/bashe",
@@ -1491,6 +1626,7 @@
     },
     {
       "id": "00136",
+      "uid": "2024-00136",
       "data": "03/12/2024",
       "vittima": "Trafilerie Alluminio Alexia S.P.A.",
       "gruppo": "8base",
@@ -1502,6 +1638,7 @@
     },
     {
       "id": "00137",
+      "uid": "2024-00137",
       "data": "03/12/2024",
       "vittima": "Giorgio Visconti S.P.A.",
       "gruppo": "ransomhub",
@@ -1513,6 +1650,7 @@
     },
     {
       "id": "00138",
+      "uid": "2024-00138",
       "data": "04/12/2024",
       "vittima": "NIER Ingegneria S.P.A.",
       "gruppo": "blackbasta",
@@ -1524,6 +1662,7 @@
     },
     {
       "id": "00139",
+      "uid": "2024-00139",
       "data": "04/12/2024",
       "vittima": "SNATT Logistica S.P.A.",
       "gruppo": "blackbasta",
@@ -1535,6 +1674,7 @@
     },
     {
       "id": "00140",
+      "uid": "2024-00140",
       "data": "07/12/2024",
       "vittima": "CO-VER Power Technology S.P.A.",
       "gruppo": "everest",
@@ -1546,6 +1686,7 @@
     },
     {
       "id": "00141",
+      "uid": "2024-00141",
       "data": "11/12/2024",
       "vittima": "Renée Blanche",
       "gruppo": "akira",
@@ -1557,6 +1698,7 @@
     },
     {
       "id": "00142",
+      "uid": "2024-00142",
       "data": "16/12/2024",
       "vittima": "Base Isapis S.R.L.",
       "gruppo": "argonauts",
@@ -1568,6 +1710,7 @@
     },
     {
       "id": "00143",
+      "uid": "2024-00143",
       "data": "18/12/2024",
       "vittima": "Grimaldi Alliance",
       "gruppo": "blackbasta",
@@ -1579,6 +1722,7 @@
     },
     {
       "id": "00144",
+      "uid": "2024-00144",
       "data": "28/12/2024",
       "vittima": "Ire-omba S.P.A.",
       "gruppo": "raworld",

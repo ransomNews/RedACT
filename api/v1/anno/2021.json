@@ -1,11 +1,12 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T16:40:05.089569+00:00",
+  "generated": "2026-12-10T07:02:04.167344+00:00",
   "anno": 2021,
   "total": 44,
   "records": [
     {
       "id": "00001",
+      "uid": "2021-00001",
       "data": "29/04/2021",
       "vittima": "Pezutto Group S.R.L.",
       "gruppo": "xinglocker",
@@ -17,6 +18,7 @@
     },
     {
       "id": "00002",
+      "uid": "2021-00002",
       "data": "09/09/2021",
       "vittima": "Turla S.R.L.",
       "gruppo": "conti",
@@ -28,6 +30,7 @@
     },
     {
       "id": "00003",
+      "uid": "2021-00003",
       "data": "09/09/2021",
       "vittima": "Riwega S.R.L.",
       "gruppo": "conti",
@@ -39,6 +42,7 @@
     },
     {
       "id": "00004",
+      "uid": "2021-00004",
       "data": "09/09/2021",
       "vittima": "Ermenegildo Zegna Holding",
       "gruppo": "ransomexx",
@@ -50,6 +54,7 @@
     },
     {
       "id": "00005",
+      "uid": "2021-00005",
       "data": "09/09/2021",
       "vittima": "Consiglio Nazionale del Notariato",
       "gruppo": "ransomexx",
@@ -61,6 +66,7 @@
     },
     {
       "id": "00006",
+      "uid": "2021-00006",
       "data": "09/09/2021",
       "vittima": "Soluzioni Infrastrutturali Telefoniche ed Elettriche S.P.A.",
       "gruppo": "ransomexx",
@@ -72,6 +78,7 @@
     },
     {
       "id": "00007",
+      "uid": "2021-00007",
       "data": "09/09/2021",
       "vittima": "Pezutto Group S.R.L.",
       "gruppo": "azroteam",
@@ -83,6 +90,7 @@
     },
     {
       "id": "00008",
+      "uid": "2021-00008",
       "data": "09/09/2021",
       "vittima": "Bartoli & Arveda Associazione Professionale",
       "gruppo": "pysa",
@@ -94,6 +102,7 @@
     },
     {
       "id": "00009",
+      "uid": "2021-00009",
       "data": "09/09/2021",
       "vittima": "Implanta S.R.L.",
       "gruppo": "pysa",
@@ -105,6 +114,7 @@
     },
     {
       "id": "00010",
+      "uid": "2021-00010",
       "data": "09/09/2021",
       "vittima": "Torello Moving Strategies",
       "gruppo": "pysa",
@@ -116,6 +126,7 @@
     },
     {
       "id": "00011",
+      "uid": "2021-00011",
       "data": "09/09/2021",
       "vittima": "Tor Vergata Università degli Studi di Roma",
       "gruppo": "pysa",
@@ -127,6 +138,7 @@
     },
     {
       "id": "00012",
+      "uid": "2021-00012",
       "data": "09/09/2021",
       "vittima": "Comune di Villafranca d'Asti",
       "gruppo": "avaddon",
@@ -138,6 +150,7 @@
     },
     {
       "id": "00013",
+      "uid": "2021-00013",
       "data": "09/09/2021",
       "vittima": "Bianchi Vending Bianchi Industry S.P.A.",
       "gruppo": "avaddon",
@@ -149,6 +162,7 @@
     },
     {
       "id": "00014",
+      "uid": "2021-00014",
       "data": "10/09/2021",
       "vittima": "Tovo Gomma S.P.A.",
       "gruppo": "lockbit2",
@@ -160,6 +174,7 @@
     },
     {
       "id": "00015",
+      "uid": "2021-00015",
       "data": "10/09/2021",
       "vittima": "Mecc Alte S.P.A.",
       "gruppo": "lockbit2",
@@ -171,6 +186,7 @@
     },
     {
       "id": "00016",
+      "uid": "2021-00016",
       "data": "17/09/2021",
       "vittima": "Pastificio Riscossa S.P.A.",
       "gruppo": "lockbit2",
@@ -182,6 +198,7 @@
     },
     {
       "id": "00017",
+      "uid": "2021-00017",
       "data": "20/09/2021",
       "vittima": "Casagrande Group S.P.A.",
       "gruppo": "blackmatter",
@@ -193,6 +210,7 @@
     },
     {
       "id": "00018",
+      "uid": "2021-00018",
       "data": "25/09/2021",
       "vittima": "Dataspeed S.R.L.",
       "gruppo": "lockbit2",
@@ -204,6 +222,7 @@
     },
     {
       "id": "00019",
+      "uid": "2021-00019",
       "data": "26/09/2021",
       "vittima": "Unione Reno Galliera",
       "gruppo": "ransomexx",
@@ -215,6 +234,7 @@
     },
     {
       "id": "00020",
+      "uid": "2021-00020",
       "data": "04/10/2021",
       "vittima": "Bosca S.P.A.",
       "gruppo": "blackbyte",
@@ -226,6 +246,7 @@
     },
     {
       "id": "00021",
+      "uid": "2021-00021",
       "data": "07/10/2021",
       "vittima": "Isvo S.R.L.",
       "gruppo": "lockbit2",
@@ -237,6 +258,7 @@
     },
     {
       "id": "00022",
+      "uid": "2021-00022",
       "data": "11/10/2021",
       "vittima": "Ferretti International",
       "gruppo": "spook",
@@ -248,6 +270,7 @@
     },
     {
       "id": "00023",
+      "uid": "2021-00023",
       "data": "19/10/2021",
       "vittima": "Generale Prefabbricati S.P.A.",
       "gruppo": "blackbyte",
@@ -259,6 +282,7 @@
     },
     {
       "id": "00024",
+      "uid": "2021-00024",
       "data": "20/10/2021",
       "vittima": "SIAE Società Italiana degli Autori ed Editori",
       "gruppo": "everest",
@@ -270,6 +294,7 @@
     },
     {
       "id": "00025",
+      "uid": "2021-00025",
       "data": "22/10/2021",
       "vittima": "Gruppo Selini S.P.A.",
       "gruppo": "lockbit2",
@@ -281,6 +306,7 @@
     },
     {
       "id": "00026",
+      "uid": "2021-00026",
       "data": "23/10/2021",
       "vittima": "Artsana S.P.A.",
       "gruppo": "conti",
@@ -292,6 +318,7 @@
     },
     {
       "id": "00027",
+      "uid": "2021-00027",
       "data": "25/10/2021",
       "vittima": "San Carlo S.P.A.",
       "gruppo": "conti",
@@ -303,6 +330,7 @@
     },
     {
       "id": "00028",
+      "uid": "2021-00028",
       "data": "01/11/2021",
       "vittima": "Comune di Gonzaga",
       "gruppo": "lockbit2",
@@ -314,6 +342,7 @@
     },
     {
       "id": "00029",
+      "uid": "2021-00029",
       "data": "06/11/2021",
       "vittima": "Cilento S.P.A.",
       "gruppo": "lockbit2",
@@ -325,6 +354,7 @@
     },
     {
       "id": "00030",
+      "uid": "2021-00030",
       "data": "08/11/2021",
       "vittima": "Metaenergia",
       "gruppo": "pysa",
@@ -336,6 +366,7 @@
     },
     {
       "id": "00031",
+      "uid": "2021-00031",
       "data": "16/11/2021",
       "vittima": "Unione dei Comuni Terre di Pianura",
       "gruppo": "ransomexx",
@@ -347,6 +378,7 @@
     },
     {
       "id": "00032",
+      "uid": "2021-00032",
       "data": "22/11/2021",
       "vittima": "Roter Italy S.R.L.",
       "gruppo": "lockbit2",
@@ -358,6 +390,7 @@
     },
     {
       "id": "00033",
+      "uid": "2021-00033",
       "data": "22/11/2021",
       "vittima": "Mecfond S.P.A.",
       "gruppo": "lockbit2",
@@ -369,6 +402,7 @@
     },
     {
       "id": "00034",
+      "uid": "2021-00034",
       "data": "29/11/2021",
       "vittima": "Dlb Delta Leading Broker S.R.L.",
       "gruppo": "lockbit2",
@@ -380,6 +414,7 @@
     },
     {
       "id": "00035",
+      "uid": "2021-00035",
       "data": "06/12/2021",
       "vittima": "Clementoni S.P.A.",
       "gruppo": "conti",
@@ -391,6 +426,7 @@
     },
     {
       "id": "00036",
+      "uid": "2021-00036",
       "data": "07/12/2021",
       "vittima": "Luxottica Group S.P.A.",
       "gruppo": "marketo",
@@ -402,6 +438,7 @@
     },
     {
       "id": "00037",
+      "uid": "2021-00037",
       "data": "09/12/2021",
       "vittima": "Città di Torino",
       "gruppo": "conti",
@@ -413,6 +450,7 @@
     },
     {
       "id": "00038",
+      "uid": "2021-00038",
       "data": "13/12/2021",
       "vittima": "Comerio Ercole S.P.A.",
       "gruppo": "conti",
@@ -424,6 +462,7 @@
     },
     {
       "id": "00039",
+      "uid": "2021-00039",
       "data": "15/12/2021",
       "vittima": "Vip's Motel S.R.L.",
       "gruppo": "lockbit2",
@@ -435,6 +474,7 @@
     },
     {
       "id": "00040",
+      "uid": "2021-00040",
       "data": "15/12/2021",
       "vittima": "Box Marche S.P.A.",
       "gruppo": "lockbit2",
@@ -446,6 +486,7 @@
     },
     {
       "id": "00041",
+      "uid": "2021-00041",
       "data": "21/12/2021",
       "vittima": "Speroni S.P.A.",
       "gruppo": "everest",
@@ -457,6 +498,7 @@
     },
     {
       "id": "00042",
+      "uid": "2021-00042",
       "data": "24/12/2021",
       "vittima": "Sintesi Automotive S.R.L.",
       "gruppo": "lockbit2",
@@ -468,6 +510,7 @@
     },
     {
       "id": "00043",
+      "uid": "2021-00043",
       "data": "24/12/2021",
       "vittima": "Lozza S.P.A.",
       "gruppo": "lockbit2",
@@ -479,6 +522,7 @@
     },
     {
       "id": "00044",
+      "uid": "2021-00044",
       "data": "26/12/2021",
       "vittima": "Iguzzini Group",
       "gruppo": "conti",

@@ -1,10 +1,11 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-09T16:40:05.089569+00:00",
-  "total": 943,
+  "generated": "2026-12-10T07:02:04.167344+00:00",
+  "total": 944,
   "records": [
     {
       "id": "00001",
+      "uid": "2020-00001",
       "data": "08/10/2020",
       "anno": 2020,
       "vittima": "Campari Group",
@@ -17,6 +18,7 @@
     },
     {
       "id": "00001",
+      "uid": "2021-00001",
       "data": "29/04/2021",
       "anno": 2021,
       "vittima": "Pezutto Group S.R.L.",
@@ -29,6 +31,7 @@
     },
     {
       "id": "00002",
+      "uid": "2021-00002",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Turla S.R.L.",
@@ -41,6 +44,7 @@
     },
     {
       "id": "00003",
+      "uid": "2021-00003",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Riwega S.R.L.",
@@ -53,6 +57,7 @@
     },
     {
       "id": "00004",
+      "uid": "2021-00004",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Ermenegildo Zegna Holding",
@@ -65,6 +70,7 @@
     },
     {
       "id": "00005",
+      "uid": "2021-00005",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Consiglio Nazionale del Notariato",
@@ -77,6 +83,7 @@
     },
     {
       "id": "00006",
+      "uid": "2021-00006",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Soluzioni Infrastrutturali Telefoniche ed Elettriche S.P.A.",
@@ -89,6 +96,7 @@
     },
     {
       "id": "00007",
+      "uid": "2021-00007",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Pezutto Group S.R.L.",
@@ -101,6 +109,7 @@
     },
     {
       "id": "00008",
+      "uid": "2021-00008",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Bartoli & Arveda Associazione Professionale",
@@ -113,6 +122,7 @@
     },
     {
       "id": "00009",
+      "uid": "2021-00009",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Implanta S.R.L.",
@@ -125,6 +135,7 @@
     },
     {
       "id": "00010",
+      "uid": "2021-00010",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Torello Moving Strategies",
@@ -137,6 +148,7 @@
     },
     {
       "id": "00011",
+      "uid": "2021-00011",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Tor Vergata Università degli Studi di Roma",
@@ -149,6 +161,7 @@
     },
     {
       "id": "00012",
+      "uid": "2021-00012",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Comune di Villafranca d'Asti",
@@ -161,6 +174,7 @@
     },
     {
       "id": "00013",
+      "uid": "2021-00013",
       "data": "09/09/2021",
       "anno": 2021,
       "vittima": "Bianchi Vending Bianchi Industry S.P.A.",
@@ -173,6 +187,7 @@
     },
     {
       "id": "00014",
+      "uid": "2021-00014",
       "data": "10/09/2021",
       "anno": 2021,
       "vittima": "Tovo Gomma S.P.A.",
@@ -185,6 +200,7 @@
     },
     {
       "id": "00015",
+      "uid": "2021-00015",
       "data": "10/09/2021",
       "anno": 2021,
       "vittima": "Mecc Alte S.P.A.",
@@ -197,6 +213,7 @@
     },
     {
       "id": "00016",
+      "uid": "2021-00016",
       "data": "17/09/2021",
       "anno": 2021,
       "vittima": "Pastificio Riscossa S.P.A.",
@@ -209,6 +226,7 @@
     },
     {
       "id": "00017",
+      "uid": "2021-00017",
       "data": "20/09/2021",
       "anno": 2021,
       "vittima": "Casagrande Group S.P.A.",
@@ -221,6 +239,7 @@
     },
     {
       "id": "00018",
+      "uid": "2021-00018",
       "data": "25/09/2021",
       "anno": 2021,
       "vittima": "Dataspeed S.R.L.",
@@ -233,6 +252,7 @@
     },
     {
       "id": "00019",
+      "uid": "2021-00019",
       "data": "26/09/2021",
       "anno": 2021,
       "vittima": "Unione Reno Galliera",
@@ -245,6 +265,7 @@
     },
     {
       "id": "00020",
+      "uid": "2021-00020",
       "data": "04/10/2021",
       "anno": 2021,
       "vittima": "Bosca S.P.A.",
@@ -257,6 +278,7 @@
     },
     {
       "id": "00021",
+      "uid": "2021-00021",
       "data": "07/10/2021",
       "anno": 2021,
       "vittima": "Isvo S.R.L.",
@@ -269,6 +291,7 @@
     },
     {
       "id": "00022",
+      "uid": "2021-00022",
       "data": "11/10/2021",
       "anno": 2021,
       "vittima": "Ferretti International",
@@ -281,6 +304,7 @@
     },
     {
       "id": "00023",
+      "uid": "2021-00023",
       "data": "19/10/2021",
       "anno": 2021,
       "vittima": "Generale Prefabbricati S.P.A.",
@@ -293,6 +317,7 @@
     },
     {
       "id": "00024",
+      "uid": "2021-00024",
       "data": "20/10/2021",
       "anno": 2021,
       "vittima": "SIAE Società Italiana degli Autori ed Editori",
@@ -305,6 +330,7 @@
     },
     {
       "id": "00025",
+      "uid": "2021-00025",
       "data": "22/10/2021",
       "anno": 2021,
       "vittima": "Gruppo Selini S.P.A.",
@@ -317,6 +343,7 @@
     },
     {
       "id": "00026",
+      "uid": "2021-00026",
       "data": "23/10/2021",
       "anno": 2021,
       "vittima": "Artsana S.P.A.",
@@ -329,6 +356,7 @@
     },
     {
       "id": "00027",
+      "uid": "2021-00027",
       "data": "25/10/2021",
       "anno": 2021,
       "vittima": "San Carlo S.P.A.",
@@ -341,6 +369,7 @@
     },
     {
       "id": "00028",
+      "uid": "2021-00028",
       "data": "01/11/2021",
       "anno": 2021,
       "vittima": "Comune di Gonzaga",
@@ -353,6 +382,7 @@
     },
     {
       "id": "00029",
+      "uid": "2021-00029",
       "data": "06/11/2021",
       "anno": 2021,
       "vittima": "Cilento S.P.A.",
@@ -365,6 +395,7 @@
     },
     {
       "id": "00030",
+      "uid": "2021-00030",
       "data": "08/11/2021",
       "anno": 2021,
       "vittima": "Metaenergia",
@@ -377,6 +408,7 @@
     },
     {
       "id": "00031",
+      "uid": "2021-00031",
       "data": "16/11/2021",
       "anno": 2021,
       "vittima": "Unione dei Comuni Terre di Pianura",
@@ -389,6 +421,7 @@
     },
     {
       "id": "00032",
+      "uid": "2021-00032",
       "data": "22/11/2021",
       "anno": 2021,
       "vittima": "Roter Italy S.R.L.",
@@ -401,6 +434,7 @@
     },
     {
       "id": "00033",
+      "uid": "2021-00033",
       "data": "22/11/2021",
       "anno": 2021,
       "vittima": "Mecfond S.P.A.",
@@ -413,6 +447,7 @@
     },
     {
       "id": "00034",
+      "uid": "2021-00034",
       "data": "29/11/2021",
       "anno": 2021,
       "vittima": "Dlb Delta Leading Broker S.R.L.",
@@ -425,6 +460,7 @@
     },
     {
       "id": "00035",
+      "uid": "2021-00035",
       "data": "06/12/2021",
       "anno": 2021,
       "vittima": "Clementoni S.P.A.",
@@ -437,6 +473,7 @@
     },
     {
       "id": "00036",
+      "uid": "2021-00036",
       "data": "07/12/2021",
       "anno": 2021,
       "vittima": "Luxottica Group S.P.A.",
@@ -449,6 +486,7 @@
     },
     {
       "id": "00037",
+      "uid": "2021-00037",
       "data": "09/12/2021",
       "anno": 2021,
       "vittima": "Città di Torino",
@@ -461,6 +499,7 @@
     },
     {
       "id": "00038",
+      "uid": "2021-00038",
       "data": "13/12/2021",
       "anno": 2021,
       "vittima": "Comerio Ercole S.P.A.",
@@ -473,6 +512,7 @@
     },
     {
       "id": "00039",
+      "uid": "2021-00039",
       "data": "15/12/2021",
       "anno": 2021,
       "vittima": "Vip's Motel S.R.L.",
@@ -485,6 +525,7 @@
     },
     {
       "id": "00040",
+      "uid": "2021-00040",
       "data": "15/12/2021",
       "anno": 2021,
       "vittima": "Box Marche S.P.A.",
@@ -497,6 +538,7 @@
     },
     {
       "id": "00041",
+      "uid": "2021-00041",
       "data": "21/12/2021",
       "anno": 2021,
       "vittima": "Speroni S.P.A.",
@@ -509,6 +551,7 @@
     },
     {
       "id": "00042",
+      "uid": "2021-00042",
       "data": "24/12/2021",
       "anno": 2021,
       "vittima": "Sintesi Automotive S.R.L.",
@@ -521,6 +564,7 @@
     },
     {
       "id": "00043",
+      "uid": "2021-00043",
       "data": "24/12/2021",
       "anno": 2021,
       "vittima": "Lozza S.P.A.",
@@ -533,6 +577,7 @@
     },
     {
       "id": "00044",
+      "uid": "2021-00044",
       "data": "26/12/2021",
       "anno": 2021,
       "vittima": "Iguzzini Group",
@@ -545,6 +590,7 @@
     },
     {
       "id": "00001",
+      "uid": "2022-00001",
       "data": "01/01/2022",
       "anno": 2022,
       "vittima": "AULSS 6 Euganea",
@@ -557,6 +603,7 @@
     },
     {
       "id": "00002",
+      "uid": "2022-00002",
       "data": "05/01/2022",
       "anno": 2022,
       "vittima": "Bricofer S.P.A.",
@@ -569,6 +616,7 @@
     },
     {
       "id": "00003",
+      "uid": "2022-00003",
       "data": "06/01/2022",
       "anno": 2022,
       "vittima": "Butali S.R.L.",
@@ -581,6 +629,7 @@
     },
     {
       "id": "00004",
+      "uid": "2022-00004",
       "data": "07/01/2022",
       "anno": 2022,
       "vittima": "MCS Morandi S.R.L.",
@@ -593,6 +642,7 @@
     },
     {
       "id": "00005",
+      "uid": "2022-00005",
       "data": "08/01/2022",
       "anno": 2022,
       "vittima": "Giovanardi S.R.L.",
@@ -605,6 +655,7 @@
     },
     {
       "id": "00006",
+      "uid": "2022-00006",
       "data": "11/01/2022",
       "anno": 2022,
       "vittima": "Arcese S.P.A.",
@@ -617,6 +668,7 @@
     },
     {
       "id": "00007",
+      "uid": "2022-00007",
       "data": "14/01/2022",
       "anno": 2022,
       "vittima": "ASL Napoli 3 Sud",
@@ -629,6 +681,7 @@
     },
     {
       "id": "00008",
+      "uid": "2022-00008",
       "data": "17/01/2022",
       "anno": 2022,
       "vittima": "Moncler S.P.A.",
@@ -641,6 +694,7 @@
     },
     {
       "id": "00009",
+      "uid": "2022-00009",
       "data": "25/01/2022",
       "anno": 2022,
       "vittima": "AULSS 6 Euganea",
@@ -653,6 +707,7 @@
     },
     {
       "id": "00010",
+      "uid": "2022-00010",
       "data": "27/01/2022",
       "anno": 2022,
       "vittima": "La Ponte Marmi S.R.L.",
@@ -665,6 +720,7 @@
     },
     {
       "id": "00011",
+      "uid": "2022-00011",
       "data": "27/01/2022",
       "anno": 2022,
       "vittima": "Isnardi S.R.L.",
@@ -677,6 +733,7 @@
     },
     {
       "id": "00012",
+      "uid": "2022-00012",
       "data": "02/02/2022",
       "anno": 2022,
       "vittima": "CGT S.P.A.",
@@ -689,6 +746,7 @@
     },
     {
       "id": "00013",
+      "uid": "2022-00013",
       "data": "08/02/2022",
       "anno": 2022,
       "vittima": "Torello TN S.R.L.",
@@ -701,6 +759,7 @@
     },
     {
       "id": "00014",
+      "uid": "2022-00014",
       "data": "12/02/2022",
       "anno": 2022,
       "vittima": "IDM S.R.L.",
@@ -713,6 +772,7 @@
     },
     {
       "id": "00015",
+      "uid": "2022-00015",
       "data": "13/02/2022",
       "anno": 2022,
       "vittima": "Wingsoft S.R.L.",
@@ -725,6 +785,7 @@
     },
     {
       "id": "00016",
+      "uid": "2022-00016",
       "data": "14/02/2022",
       "anno": 2022,
       "vittima": "Ecostampa S.R.L.",
@@ -737,6 +798,7 @@
     },
     {
       "id": "00017",
+      "uid": "2022-00017",
       "data": "15/02/2022",
       "anno": 2022,
       "vittima": "Ciam S.P.A.",
@@ -749,6 +811,7 @@
     },
     {
       "id": "00018",
+      "uid": "2022-00018",
       "data": "15/02/2022",
       "anno": 2022,
       "vittima": "POP TV S.R.L.",
@@ -761,6 +824,7 @@
     },
     {
       "id": "00019",
+      "uid": "2022-00019",
       "data": "18/02/2022",
       "anno": 2022,
       "vittima": "ENIT - Agenzia Nazionale del Turismo",
@@ -773,6 +837,7 @@
     },
     {
       "id": "00020",
+      "uid": "2022-00020",
       "data": "19/02/2022",
       "anno": 2022,
       "vittima": "San Vitale Ravenna",
@@ -785,6 +850,7 @@
     },
     {
       "id": "00021",
+      "uid": "2022-00021",
       "data": "25/02/2022",
       "anno": 2022,
       "vittima": "Colli del Soligo S.C.A.R.L.",
@@ -797,6 +863,7 @@
     },
     {
       "id": "00022",
+      "uid": "2022-00022",
       "data": "03/03/2022",
       "anno": 2022,
       "vittima": "Gruppo Angelantoni S.P.A.",
@@ -809,6 +876,7 @@
     },
     {
       "id": "00023",
+      "uid": "2022-00023",
       "data": "05/03/2022",
       "anno": 2022,
       "vittima": "Assimoco S.P.A.",
@@ -821,6 +889,7 @@
     },
     {
       "id": "00024",
+      "uid": "2022-00024",
       "data": "16/03/2022",
       "anno": 2022,
       "vittima": "Matteoli S.R.L.",
@@ -833,6 +902,7 @@
     },
     {
       "id": "00025",
+      "uid": "2022-00025",
       "data": "17/03/2022",
       "anno": 2022,
       "vittima": "Comune di Villafranca di Verona",
@@ -845,6 +915,7 @@
     },
     {
       "id": "00026",
+      "uid": "2022-00026",
       "data": "18/03/2022",
       "anno": 2022,
       "vittima": "Montanari S.R.L.",
@@ -857,6 +928,7 @@
     },
     {
       "id": "00027",
+      "uid": "2022-00027",
       "data": "21/03/2022",
       "anno": 2022,
       "vittima": "ISMEA - Istituto di Servizi per il Mercato Agricolo Alimentare",
@@ -869,6 +941,7 @@
     },
     {
       "id": "00028",
+      "uid": "2022-00028",
       "data": "21/03/2022",
       "anno": 2022,
       "vittima": "Studio Perego - Dott. Andrea Perego",
@@ -881,6 +954,7 @@
     },
     {
       "id": "00029",
+      "uid": "2022-00029",
       "data": "23/03/2022",
       "anno": 2022,
       "vittima": "Crich S.P.A.",
@@ -893,6 +967,7 @@
     },
     {
       "id": "00030",
+      "uid": "2022-00030",
       "data": "23/03/2022",
       "anno": 2022,
       "vittima": "Confindustria Caserta",
@@ -905,6 +980,7 @@
     },
     {
       "id": "00031",
+      "uid": "2022-00031",
       "data": "24/03/2022",
       "anno": 2022,
       "vittima": "Guazzini S.R.L.",
@@ -917,6 +993,7 @@
     },
     {
       "id": "00032",
+      "uid": "2022-00032",
       "data": "26/03/2022",
       "anno": 2022,
       "vittima": "Aquazzura S.R.L.",
@@ -929,6 +1006,7 @@
     },
     {
       "id": "00033",
+      "uid": "2022-00033",
       "data": "28/03/2022",
       "anno": 2022,
       "vittima": "Progetto Edile S.R.L.",
@@ -941,6 +1019,7 @@
     },
     {
       "id": "00034",
+      "uid": "2022-00034",
       "data": "29/03/2022",
       "anno": 2022,
       "vittima": "Azimut Benetti Group S.P.A.",
@@ -953,6 +1032,7 @@
     },
     {
       "id": "00035",
+      "uid": "2022-00035",
       "data": "31/03/2022",
       "anno": 2022,
       "vittima": "Studio Brazzale",
@@ -965,6 +1045,7 @@
     },
     {
       "id": "00036",
+      "uid": "2022-00036",
       "data": "31/03/2022",
       "anno": 2022,
       "vittima": "Prima Sole Components S.P.A.",
@@ -977,6 +1058,7 @@
     },
     {
       "id": "00037",
+      "uid": "2022-00037",
       "data": "03/04/2022",
       "anno": 2022,
       "vittima": "Bazzi S.R.L.",
@@ -989,6 +1071,7 @@
     },
     {
       "id": "00038",
+      "uid": "2022-00038",
       "data": "08/04/2022",
       "anno": 2022,
       "vittima": "Rosa Group S.R.L.",
@@ -1001,6 +1084,7 @@
     },
     {
       "id": "00039",
+      "uid": "2022-00039",
       "data": "10/04/2022",
       "anno": 2022,
       "vittima": "Farmacia Statuto",
@@ -1013,6 +1097,7 @@
     },
     {
       "id": "00040",
+      "uid": "2022-00040",
       "data": "11/04/2022",
       "anno": 2022,
       "vittima": "Martinelli Ginetto S.P.A.",
@@ -1025,6 +1110,7 @@
     },
     {
       "id": "00041",
+      "uid": "2022-00041",
       "data": "11/04/2022",
       "anno": 2022,
       "vittima": "Newlat Food S.P.A.",
@@ -1037,6 +1123,7 @@
     },
     {
       "id": "00042",
+      "uid": "2022-00042",
       "data": "12/04/2022",
       "anno": 2022,
       "vittima": "Goldbet S.P.A.",
@@ -1049,6 +1136,7 @@
     },
     {
       "id": "00043",
+      "uid": "2022-00043",
       "data": "19/04/2022",
       "anno": 2022,
       "vittima": "Jannone S.R.L.",
@@ -1061,6 +1149,7 @@
     },
     {
       "id": "00044",
+      "uid": "2022-00044",
       "data": "21/04/2022",
       "anno": 2022,
       "vittima": "ASP Messina",
@@ -1073,6 +1162,7 @@
     },
     {
       "id": "00045",
+      "uid": "2022-00045",
       "data": "26/04/2022",
       "anno": 2022,
       "vittima": "Regione Sardegna",
@@ -1085,6 +1175,7 @@
     },
     {
       "id": "00046",
+      "uid": "2022-00046",
       "data": "26/04/2022",
       "anno": 2022,
       "vittima": "Lechler S.P.A.",
@@ -1097,6 +1188,7 @@
     },
     {
       "id": "00047",
+      "uid": "2022-00047",
       "data": "26/04/2022",
       "anno": 2022,
       "vittima": "Confcommercio Alessandria",
@@ -1109,6 +1201,7 @@
     },
     {
       "id": "00048",
+      "uid": "2022-00048",
       "data": "29/04/2022",
       "anno": 2022,
       "vittima": "Associazione Bancaria Italiana",
@@ -1121,6 +1214,7 @@
     },
     {
       "id": "00049",
+      "uid": "2022-00049",
       "data": "02/05/2022",
       "anno": 2022,
       "vittima": "Eredi Riva S.R.L.",
@@ -1133,6 +1227,7 @@
     },
     {
       "id": "00050",
+      "uid": "2022-00050",
       "data": "02/05/2022",
       "anno": 2022,
       "vittima": "SOGEGROSS S.P.A.",
@@ -1145,6 +1240,7 @@
     },
     {
       "id": "00051",
+      "uid": "2022-00051",
       "data": "12/05/2022",
       "anno": 2022,
       "vittima": "ATS Insubria",
@@ -1157,6 +1253,7 @@
     },
     {
       "id": "00052",
+      "uid": "2022-00052",
       "data": "13/05/2022",
       "anno": 2022,
       "vittima": "SG Service Sud S.R.L.",
@@ -1169,6 +1266,7 @@
     },
     {
       "id": "00053",
+      "uid": "2022-00053",
       "data": "18/05/2022",
       "anno": 2022,
       "vittima": "Tecnopack S.R.L.",
@@ -1181,6 +1279,7 @@
     },
     {
       "id": "00054",
+      "uid": "2022-00054",
       "data": "20/05/2022",
       "anno": 2022,
       "vittima": "Firbar Carolo S.R.L.",
@@ -1193,6 +1292,7 @@
     },
     {
       "id": "00055",
+      "uid": "2022-00055",
       "data": "20/05/2022",
       "anno": 2022,
       "vittima": "Salumificio Venegoni S.R.L.",
@@ -1205,6 +1305,7 @@
     },
     {
       "id": "00056",
+      "uid": "2022-00056",
       "data": "23/05/2022",
       "anno": 2022,
       "vittima": "Omicron Consulting S.R.L.",
@@ -1217,6 +1318,7 @@
     },
     {
       "id": "00057",
+      "uid": "2022-00057",
       "data": "04/06/2022",
       "anno": 2022,
       "vittima": "Vainieri Trasporti S.R.L.",
@@ -1229,6 +1331,7 @@
     },
     {
       "id": "00058",
+      "uid": "2022-00058",
       "data": "09/06/2022",
       "anno": 2022,
       "vittima": "Comune di Palermo",
@@ -1241,6 +1344,7 @@
     },
     {
       "id": "00059",
+      "uid": "2022-00059",
       "data": "11/06/2022",
       "anno": 2022,
       "vittima": "Università di Pisa",
@@ -1253,6 +1357,7 @@
     },
     {
       "id": "00060",
+      "uid": "2022-00060",
       "data": "15/06/2022",
       "anno": 2022,
       "vittima": "Radici Group S.P.A.",
@@ -1265,6 +1370,7 @@
     },
     {
       "id": "00061",
+      "uid": "2022-00061",
       "data": "21/06/2022",
       "anno": 2022,
       "vittima": "Ospedale Macedonio Melloni",
@@ -1277,6 +1383,7 @@
     },
     {
       "id": "00062",
+      "uid": "2022-00062",
       "data": "27/06/2022",
       "anno": 2022,
       "vittima": "R1 Group S.R.L.",
@@ -1289,6 +1396,7 @@
     },
     {
       "id": "00063",
+      "uid": "2022-00063",
       "data": "28/06/2022",
       "anno": 2022,
       "vittima": "Datalit S.R.L.",
@@ -1301,6 +1409,7 @@
     },
     {
       "id": "00064",
+      "uid": "2022-00064",
       "data": "01/07/2022",
       "anno": 2022,
       "vittima": "Amalfitana Gas S.R.L.",
@@ -1313,6 +1422,7 @@
     },
     {
       "id": "00065",
+      "uid": "2022-00065",
       "data": "02/07/2022",
       "anno": 2022,
       "vittima": "FAAC Group S.P.A.",
@@ -1325,6 +1435,7 @@
     },
     {
       "id": "00066",
+      "uid": "2022-00066",
       "data": "19/07/2022",
       "anno": 2022,
       "vittima": "Rovagnati S.P.A.",
@@ -1337,6 +1448,7 @@
     },
     {
       "id": "00067",
+      "uid": "2022-00067",
       "data": "25/07/2022",
       "anno": 2022,
       "vittima": "Gesis S.R.L.",
@@ -1349,6 +1461,7 @@
     },
     {
       "id": "00068",
+      "uid": "2022-00068",
       "data": "27/07/2022",
       "anno": 2022,
       "vittima": "Studio Teruzzi",
@@ -1361,6 +1474,7 @@
     },
     {
       "id": "00069",
+      "uid": "2022-00069",
       "data": "02/08/2022",
       "anno": 2022,
       "vittima": "Tekinox S.R.L.",
@@ -1373,6 +1487,7 @@
     },
     {
       "id": "00070",
+      "uid": "2022-00070",
       "data": "09/08/2022",
       "anno": 2022,
       "vittima": "Comune di Londa",
@@ -1385,6 +1500,7 @@
     },
     {
       "id": "00071",
+      "uid": "2022-00071",
       "data": "09/08/2022",
       "anno": 2022,
       "vittima": "Comune di Pelago",
@@ -1397,6 +1513,7 @@
     },
     {
       "id": "00072",
+      "uid": "2022-00072",
       "data": "09/08/2022",
       "anno": 2022,
       "vittima": "Comune di Pontassieve",
@@ -1409,6 +1526,7 @@
     },
     {
       "id": "00073",
+      "uid": "2022-00073",
       "data": "09/08/2022",
       "anno": 2022,
       "vittima": "Comune di Reggello",
@@ -1421,6 +1539,7 @@
     },
     {
       "id": "00074",
+      "uid": "2022-00074",
       "data": "09/08/2022",
       "anno": 2022,
       "vittima": "Unione di Comuni Valdarno e Valdisieve",
@@ -1433,6 +1552,7 @@
     },
     {
       "id": "00075",
+      "uid": "2022-00075",
       "data": "09/08/2022",
       "anno": 2022,
       "vittima": "Comune di Rufina",
@@ -1445,6 +1565,7 @@
     },
     {
       "id": "00076",
+      "uid": "2022-00076",
       "data": "09/08/2022",
       "anno": 2022,
       "vittima": "Comune di San Godenzo",
@@ -1457,6 +1578,7 @@
     },
     {
       "id": "00077",
+      "uid": "2022-00077",
       "data": "15/08/2022",
       "anno": 2022,
       "vittima": "Elefondati S.R.L.",
@@ -1469,6 +1591,7 @@
     },
     {
       "id": "00078",
+      "uid": "2022-00078",
       "data": "18/08/2022",
       "anno": 2022,
       "vittima": "Zucchetti KOS S.P.A.",
@@ -1481,6 +1604,7 @@
     },
     {
       "id": "00079",
+      "uid": "2022-00079",
       "data": "23/08/2022",
       "anno": 2022,
       "vittima": "Studio Barba",
@@ -1493,6 +1617,7 @@
     },
     {
       "id": "00080",
+      "uid": "2022-00080",
       "data": "26/08/2022",
       "anno": 2022,
       "vittima": "Centro DSR - Coop. Soc. La Nuvola nel Sacco",
@@ -1505,6 +1630,7 @@
     },
     {
       "id": "00081",
+      "uid": "2022-00081",
       "data": "27/08/2022",
       "anno": 2022,
       "vittima": "GSE - Gestore Servizi Energetici S.P.A.",
@@ -1517,6 +1643,7 @@
     },
     {
       "id": "00082",
+      "uid": "2022-00082",
       "data": "28/08/2022",
       "anno": 2022,
       "vittima": "Grande Stevens Studio Legale",
@@ -1529,6 +1656,7 @@
     },
     {
       "id": "00083",
+      "uid": "2022-00083",
       "data": "05/09/2022",
       "anno": 2022,
       "vittima": "Comune di Gorizia",
@@ -1541,6 +1669,7 @@
     },
     {
       "id": "00084",
+      "uid": "2022-00084",
       "data": "16/09/2022",
       "anno": 2022,
       "vittima": "Software Line S.R.L.",
@@ -1553,6 +1682,7 @@
     },
     {
       "id": "00085",
+      "uid": "2022-00085",
       "data": "21/09/2022",
       "anno": 2022,
       "vittima": "Your Private Italy",
@@ -1565,6 +1695,7 @@
     },
     {
       "id": "00086",
+      "uid": "2022-00086",
       "data": "02/10/2022",
       "anno": 2022,
       "vittima": "Ferrari S.P.A.",
@@ -1577,6 +1708,7 @@
     },
     {
       "id": "00087",
+      "uid": "2022-00087",
       "data": "18/10/2022",
       "anno": 2022,
       "vittima": "Dollmar S.P.A.",
@@ -1589,6 +1721,7 @@
     },
     {
       "id": "00088",
+      "uid": "2022-00088",
       "data": "30/10/2022",
       "anno": 2022,
       "vittima": "Belletti Ascensori S.R.L.",
@@ -1601,6 +1734,7 @@
     },
     {
       "id": "00089",
+      "uid": "2022-00089",
       "data": "03/11/2022",
       "anno": 2022,
       "vittima": "Landi Renzo S.P.A.",
@@ -1613,6 +1747,7 @@
     },
     {
       "id": "00090",
+      "uid": "2022-00090",
       "data": "04/11/2022",
       "anno": 2022,
       "vittima": "Veroni S.P.A.",
@@ -1625,6 +1760,7 @@
     },
     {
       "id": "00091",
+      "uid": "2022-00091",
       "data": "15/11/2022",
       "anno": 2022,
       "vittima": "Fonderia Boccacci S.P.A.",
@@ -1637,6 +1773,7 @@
     },
     {
       "id": "00092",
+      "uid": "2022-00092",
       "data": "11/12/2022",
       "anno": 2022,
       "vittima": "R1 Group S.R.L.",
@@ -1649,6 +1786,7 @@
     },
     {
       "id": "00093",
+      "uid": "2022-00093",
       "data": "23/12/2022",
       "anno": 2022,
       "vittima": "Bavelloni S.P.A.",
@@ -1661,6 +1799,7 @@
     },
     {
       "id": "00094",
+      "uid": "2022-00094",
       "data": "28/12/2022",
       "anno": 2022,
       "vittima": "AOU AL Azienda Ospedaliero-Universitaria di Alessandria",
@@ -1673,6 +1812,7 @@
     },
     {
       "id": "00095",
+      "uid": "2022-00095",
       "data": "28/12/2022",
       "anno": 2022,
       "vittima": "Centro Turistico Giovanile",
@@ -1685,6 +1825,7 @@
     },
     {
       "id": "00096",
+      "uid": "2022-00096",
       "data": "30/12/2022",
       "anno": 2022,
       "vittima": "Camst Group",
@@ -1697,6 +1838,7 @@
     },
     {
       "id": "00097",
+      "uid": "2022-00097",
       "data": "31/12/2022",
       "anno": 2022,
       "vittima": "CONFORM - Consulenza Formazione e Management S.C.A.R.L.",
@@ -1709,6 +1851,7 @@
     },
     {
       "id": "00001",
+      "uid": "2023-00001",
       "data": "08/01/2023",
       "anno": 2023,
       "vittima": "Fruttagel S.C.P.A.",
@@ -1721,6 +1864,7 @@
     },
     {
       "id": "00002",
+      "uid": "2023-00002",
       "data": "26/01/2023",
       "anno": 2023,
       "vittima": "SO.MA.CI.S. S.P.A.",
@@ -1733,6 +1877,7 @@
     },
     {
       "id": "00003",
+      "uid": "2023-00003",
       "data": "31/01/2023",
       "anno": 2023,
       "vittima": "Società Italiana Brevetti S.P.A.",
@@ -1745,6 +1890,7 @@
     },
     {
       "id": "00004",
+      "uid": "2023-00004",
       "data": "31/01/2023",
       "anno": 2023,
       "vittima": "Comune di Torre del Greco",
@@ -1757,6 +1903,7 @@
     },
     {
       "id": "00005",
+      "uid": "2023-00005",
       "data": "03/02/2023",
       "anno": 2023,
       "vittima": "Tonoli Trasporti S.R.L.",
@@ -1769,6 +1916,7 @@
     },
     {
       "id": "00006",
+      "uid": "2023-00006",
       "data": "07/02/2023",
       "anno": 2023,
       "vittima": "Cantina Tollo S.C.",
@@ -1781,6 +1929,7 @@
     },
     {
       "id": "00007",
+      "uid": "2023-00007",
       "data": "13/02/2023",
       "anno": 2023,
       "vittima": "Cassa dei Ragionieri",
@@ -1793,6 +1942,7 @@
     },
     {
       "id": "00008",
+      "uid": "2023-00008",
       "data": "14/02/2023",
       "anno": 2023,
       "vittima": "Microgame S.P.A.",
@@ -1805,6 +1955,7 @@
     },
     {
       "id": "00009",
+      "uid": "2023-00009",
       "data": "14/02/2023",
       "anno": 2023,
       "vittima": "Hospital Service S.P.A.",
@@ -1817,6 +1968,7 @@
     },
     {
       "id": "00010",
+      "uid": "2023-00010",
       "data": "15/02/2023",
       "anno": 2023,
       "vittima": "Trudi S.P.A.",
@@ -1829,6 +1981,7 @@
     },
     {
       "id": "00011",
+      "uid": "2023-00011",
       "data": "15/02/2023",
       "anno": 2023,
       "vittima": "Gruppo Beltrame S.P.A.",
@@ -1841,6 +1994,7 @@
     },
     {
       "id": "00012",
+      "uid": "2023-00012",
       "data": "22/02/2023",
       "anno": 2023,
       "vittima": "Markas S.R.L.",
@@ -1853,6 +2007,7 @@
     },
     {
       "id": "00013",
+      "uid": "2023-00013",
       "data": "23/02/2023",
       "anno": 2023,
       "vittima": "AESCULAPIUS Farmaceutici S.R.L.",
@@ -1865,6 +2020,7 @@
     },
     {
       "id": "00014",
+      "uid": "2023-00014",
       "data": "02/03/2023",
       "anno": 2023,
       "vittima": "Bettuzzi and Partners S.R.L.",
@@ -1877,6 +2033,7 @@
     },
     {
       "id": "00015",
+      "uid": "2023-00015",
       "data": "11/03/2023",
       "anno": 2023,
       "vittima": "Lubrimetal S.P.A.",
@@ -1889,6 +2046,7 @@
     },
     {
       "id": "00016",
+      "uid": "2023-00016",
       "data": "11/03/2023",
       "anno": 2023,
       "vittima": "Eurial Italia S.P.A. (Bontà Viva)",
@@ -1901,6 +2059,7 @@
     },
     {
       "id": "00017",
+      "uid": "2023-00017",
       "data": "17/03/2023",
       "anno": 2023,
       "vittima": "ACEA Energia S.P.A.",
@@ -1913,6 +2072,7 @@
     },
     {
       "id": "00018",
+      "uid": "2023-00018",
       "data": "21/03/2023",
       "anno": 2023,
       "vittima": "Alessi S.P.A.",
@@ -1925,6 +2085,7 @@
     },
     {
       "id": "00019",
+      "uid": "2023-00019",
       "data": "23/03/2023",
       "anno": 2023,
       "vittima": "Comune di Taggia",
@@ -1937,6 +2098,7 @@
     },
     {
       "id": "00020",
+      "uid": "2023-00020",
       "data": "23/03/2023",
       "anno": 2023,
       "vittima": "Mondial Framec S.R.L.",
@@ -1949,6 +2111,7 @@
     },
     {
       "id": "00021",
+      "uid": "2023-00021",
       "data": "24/03/2023",
       "anno": 2023,
       "vittima": "Cospec S.R.L.",
@@ -1961,6 +2124,7 @@
     },
     {
       "id": "00022",
+      "uid": "2023-00022",
       "data": "24/03/2023",
       "anno": 2023,
       "vittima": "Bianchi Industry S.P.A.",
@@ -1973,6 +2137,7 @@
     },
     {
       "id": "00023",
+      "uid": "2023-00023",
       "data": "26/03/2023",
       "anno": 2023,
       "vittima": "SOCOMEC S.R.L.",
@@ -1985,6 +2150,7 @@
     },
     {
       "id": "00024",
+      "uid": "2023-00024",
       "data": "27/03/2023",
       "anno": 2023,
       "vittima": "TecnoSys Italia S.R.L.",
@@ -1997,6 +2163,7 @@
     },
     {
       "id": "00025",
+      "uid": "2023-00025",
       "data": "03/04/2023",
       "anno": 2023,
       "vittima": "Metalwork S.P.A.",
@@ -2009,6 +2176,7 @@
     },
     {
       "id": "00026",
+      "uid": "2023-00026",
       "data": "03/04/2023",
       "anno": 2023,
       "vittima": "Errebielle S.R.L.",
@@ -2021,6 +2189,7 @@
     },
     {
       "id": "00027",
+      "uid": "2023-00027",
       "data": "04/04/2023",
       "anno": 2023,
       "vittima": "M.A. S.R.L.",
@@ -2033,6 +2202,7 @@
     },
     {
       "id": "00028",
+      "uid": "2023-00028",
       "data": "04/04/2023",
       "anno": 2023,
       "vittima": "Electronic Systems S.P.A.",
@@ -2045,6 +2215,7 @@
     },
     {
       "id": "00029",
+      "uid": "2023-00029",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Studio Papa",
@@ -2057,6 +2228,7 @@
     },
     {
       "id": "00030",
+      "uid": "2023-00030",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Anstel S.R.L.",
@@ -2069,6 +2241,7 @@
     },
     {
       "id": "00031",
+      "uid": "2023-00031",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "BeeVoip S.R.L.",
@@ -2081,6 +2254,7 @@
     },
     {
       "id": "00032",
+      "uid": "2023-00032",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Propac S.R.L.",
@@ -2093,6 +2267,7 @@
     },
     {
       "id": "00033",
+      "uid": "2023-00033",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Bicom S.R.L.",
@@ -2105,6 +2280,7 @@
     },
     {
       "id": "00034",
+      "uid": "2023-00034",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Livitek ICT Solutions S.R.L.",
@@ -2117,6 +2293,7 @@
     },
     {
       "id": "00035",
+      "uid": "2023-00035",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "AMET S.R.L.",
@@ -2129,6 +2306,7 @@
     },
     {
       "id": "00036",
+      "uid": "2023-00036",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Hotel Smeraldo",
@@ -2141,6 +2319,7 @@
     },
     {
       "id": "00037",
+      "uid": "2023-00037",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Sallemi Carburanti S.R.L.",
@@ -2153,6 +2332,7 @@
     },
     {
       "id": "00038",
+      "uid": "2023-00038",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Next Generation S.R.L.",
@@ -2165,6 +2345,7 @@
     },
     {
       "id": "00039",
+      "uid": "2023-00039",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Studio Consulenza",
@@ -2177,6 +2358,7 @@
     },
     {
       "id": "00040",
+      "uid": "2023-00040",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Studio Rossetti e Partners",
@@ -2189,6 +2371,7 @@
     },
     {
       "id": "00041",
+      "uid": "2023-00041",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Studio Eco Perucca",
@@ -2201,6 +2384,7 @@
     },
     {
       "id": "00042",
+      "uid": "2023-00042",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Pasquetti Sarti & Partners",
@@ -2213,6 +2397,7 @@
     },
     {
       "id": "00043",
+      "uid": "2023-00043",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Steelgroup Italy Holding S.R.L.",
@@ -2225,6 +2410,7 @@
     },
     {
       "id": "00044",
+      "uid": "2023-00044",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Balbi S.R.L.",
@@ -2237,6 +2423,7 @@
     },
     {
       "id": "00045",
+      "uid": "2023-00045",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Mappy Italia S.R.L.",
@@ -2249,6 +2436,7 @@
     },
     {
       "id": "00046",
+      "uid": "2023-00046",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Transitus Group S.R.L.",
@@ -2261,6 +2449,7 @@
     },
     {
       "id": "00047",
+      "uid": "2023-00047",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "BEI S.R.L.",
@@ -2273,6 +2462,7 @@
     },
     {
       "id": "00048",
+      "uid": "2023-00048",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "D&G Impianti Elettrici",
@@ -2285,6 +2475,7 @@
     },
     {
       "id": "00049",
+      "uid": "2023-00049",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "HostingPerTe S.R.L.",
@@ -2297,6 +2488,7 @@
     },
     {
       "id": "00050",
+      "uid": "2023-00050",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Studio Negri e Associati",
@@ -2309,6 +2501,7 @@
     },
     {
       "id": "00051",
+      "uid": "2023-00051",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "FinRe Consulting S.R.L.",
@@ -2321,6 +2514,7 @@
     },
     {
       "id": "00052",
+      "uid": "2023-00052",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "KondorCS S.R.L.",
@@ -2333,6 +2527,7 @@
     },
     {
       "id": "00053",
+      "uid": "2023-00053",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Aster Cucine S.P.A.",
@@ -2345,6 +2540,7 @@
     },
     {
       "id": "00054",
+      "uid": "2023-00054",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Banco Azzoaglio S.P.A.",
@@ -2357,6 +2553,7 @@
     },
     {
       "id": "00055",
+      "uid": "2023-00055",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Riboli S.R.L.",
@@ -2369,6 +2566,7 @@
     },
     {
       "id": "00056",
+      "uid": "2023-00056",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Azzurra Group S.R.L.",
@@ -2381,6 +2579,7 @@
     },
     {
       "id": "00057",
+      "uid": "2023-00057",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "3Punto6 S.R.L.",
@@ -2393,6 +2592,7 @@
     },
     {
       "id": "00058",
+      "uid": "2023-00058",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Onubo S.R.L.",
@@ -2405,6 +2605,7 @@
     },
     {
       "id": "00059",
+      "uid": "2023-00059",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Confindustria Energia",
@@ -2417,6 +2618,7 @@
     },
     {
       "id": "00060",
+      "uid": "2023-00060",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "ICT-LabS S.R.L.",
@@ -2429,6 +2631,7 @@
     },
     {
       "id": "00061",
+      "uid": "2023-00061",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "NTA S.R.L.",
@@ -2441,6 +2644,7 @@
     },
     {
       "id": "00062",
+      "uid": "2023-00062",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "NEXT OS S.R.L.",
@@ -2453,6 +2657,7 @@
     },
     {
       "id": "00063",
+      "uid": "2023-00063",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Villa Grazioli",
@@ -2465,6 +2670,7 @@
     },
     {
       "id": "00064",
+      "uid": "2023-00064",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Winner Italia S.R.L.",
@@ -2477,6 +2683,7 @@
     },
     {
       "id": "00065",
+      "uid": "2023-00065",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Commerciale Ferramenta S.R.L.",
@@ -2489,6 +2696,7 @@
     },
     {
       "id": "00066",
+      "uid": "2023-00066",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "ATE Elettronica S.R.L.",
@@ -2501,6 +2709,7 @@
     },
     {
       "id": "00067",
+      "uid": "2023-00067",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "PMP Meccanica S.R.L.",
@@ -2513,6 +2722,7 @@
     },
     {
       "id": "00068",
+      "uid": "2023-00068",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Specialinsert S.R.L.",
@@ -2525,6 +2735,7 @@
     },
     {
       "id": "00069",
+      "uid": "2023-00069",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Vegliolux S.P.A.",
@@ -2537,6 +2748,7 @@
     },
     {
       "id": "00070",
+      "uid": "2023-00070",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Tycoon Group S.R.L.",
@@ -2549,6 +2761,7 @@
     },
     {
       "id": "00071",
+      "uid": "2023-00071",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "Grassi S.R.L.",
@@ -2561,6 +2774,7 @@
     },
     {
       "id": "00072",
+      "uid": "2023-00072",
       "data": "09/04/2023",
       "anno": 2023,
       "vittima": "FEA S.R.L.",
@@ -2573,6 +2787,7 @@
     },
     {
       "id": "00073",
+      "uid": "2023-00073",
       "data": "11/04/2023",
       "anno": 2023,
       "vittima": "Comacchio S.R.L.",
@@ -2585,6 +2800,7 @@
     },
     {
       "id": "00074",
+      "uid": "2023-00074",
       "data": "18/04/2023",
       "anno": 2023,
       "vittima": "Coldiretti",
@@ -2597,6 +2813,7 @@
     },
     {
       "id": "00075",
+      "uid": "2023-00075",
       "data": "26/04/2023",
       "anno": 2023,
       "vittima": "OMT Officine Meccaniche Torino S.P.A.",
@@ -2609,6 +2826,7 @@
     },
     {
       "id": "00076",
+      "uid": "2023-00076",
       "data": "27/04/2023",
       "anno": 2023,
       "vittima": "Multimedica S.P.A.",
@@ -2621,6 +2839,7 @@
     },
     {
       "id": "00077",
+      "uid": "2023-00077",
       "data": "02/05/2023",
       "anno": 2023,
       "vittima": "Alto Calore Servizi S.P.A.",
@@ -2633,6 +2852,7 @@
     },
     {
       "id": "00078",
+      "uid": "2023-00078",
       "data": "03/05/2023",
       "anno": 2023,
       "vittima": "ASL 1 Avezzano Sulmona L'Aquila",
@@ -2645,6 +2865,7 @@
     },
     {
       "id": "00079",
+      "uid": "2023-00079",
       "data": "03/05/2023",
       "anno": 2023,
       "vittima": "AECO S.R.L. (Sensors)",
@@ -2657,6 +2878,7 @@
     },
     {
       "id": "00080",
+      "uid": "2023-00080",
       "data": "10/05/2023",
       "anno": 2023,
       "vittima": "Lifenet Healthcare S.R.L.",
@@ -2669,6 +2891,7 @@
     },
     {
       "id": "00081",
+      "uid": "2023-00081",
       "data": "18/05/2023",
       "anno": 2023,
       "vittima": "Lolaico Impianti S.R.L.",
@@ -2681,6 +2904,7 @@
     },
     {
       "id": "00082",
+      "uid": "2023-00082",
       "data": "22/05/2023",
       "anno": 2023,
       "vittima": "Comoli Ferrari S.P.A.",
@@ -2693,6 +2917,7 @@
     },
     {
       "id": "00083",
+      "uid": "2023-00083",
       "data": "23/05/2023",
       "anno": 2023,
       "vittima": "SiComputer S.P.A.",
@@ -2705,6 +2930,7 @@
     },
     {
       "id": "00084",
+      "uid": "2023-00084",
       "data": "26/05/2023",
       "anno": 2023,
       "vittima": "Omnia Servizi S.R.L.",
@@ -2717,6 +2943,7 @@
     },
     {
       "id": "00085",
+      "uid": "2023-00085",
       "data": "02/06/2023",
       "anno": 2023,
       "vittima": "CONATECO S.R.L.",
@@ -2729,6 +2956,7 @@
     },
     {
       "id": "00086",
+      "uid": "2023-00086",
       "data": "03/06/2023",
       "anno": 2023,
       "vittima": "PLURISERVICE S.P.A.",
@@ -2741,6 +2969,7 @@
     },
     {
       "id": "00087",
+      "uid": "2023-00087",
       "data": "03/06/2023",
       "anno": 2023,
       "vittima": "Studio Legale Pessi e Associati",
@@ -2753,6 +2982,7 @@
     },
     {
       "id": "00088",
+      "uid": "2023-00088",
       "data": "06/06/2023",
       "anno": 2023,
       "vittima": "STIM Group S.R.L.",
@@ -2765,6 +2995,7 @@
     },
     {
       "id": "00089",
+      "uid": "2023-00089",
       "data": "09/06/2023",
       "anno": 2023,
       "vittima": "Gruppo Mercurio S.R.L.",
@@ -2777,6 +3008,7 @@
     },
     {
       "id": "00090",
+      "uid": "2023-00090",
       "data": "15/06/2023",
       "anno": 2023,
       "vittima": "Studio Legale Ranchino",
@@ -2789,6 +3021,7 @@
     },
     {
       "id": "00091",
+      "uid": "2023-00091",
       "data": "23/06/2023",
       "anno": 2023,
       "vittima": "Credit Team S.R.L.",
@@ -2801,6 +3034,7 @@
     },
     {
       "id": "00092",
+      "uid": "2023-00092",
       "data": "24/06/2023",
       "anno": 2023,
       "vittima": "Fassi Gru S.P.A.",
@@ -2813,6 +3047,7 @@
     },
     {
       "id": "00093",
+      "uid": "2023-00093",
       "data": "26/06/2023",
       "anno": 2023,
       "vittima": "Legali Lavoro S.R.L.",
@@ -2825,6 +3060,7 @@
     },
     {
       "id": "00094",
+      "uid": "2023-00094",
       "data": "28/06/2023",
       "anno": 2023,
       "vittima": "Giambelli S.P.A.",
@@ -2837,6 +3073,7 @@
     },
     {
       "id": "00095",
+      "uid": "2023-00095",
       "data": "01/07/2023",
       "anno": 2023,
       "vittima": "DVA - DVision Architecture",
@@ -2849,6 +3086,7 @@
     },
     {
       "id": "00096",
+      "uid": "2023-00096",
       "data": "02/07/2023",
       "anno": 2023,
       "vittima": "Blowtherm S.R.L.",
@@ -2861,6 +3099,7 @@
     },
     {
       "id": "00097",
+      "uid": "2023-00097",
       "data": "03/07/2023",
       "anno": 2023,
       "vittima": "Peroni Pompe S.R.L.",
@@ -2873,6 +3112,7 @@
     },
     {
       "id": "00098",
+      "uid": "2023-00098",
       "data": "03/07/2023",
       "anno": 2023,
       "vittima": "BM Group Polytec S.P.A.",
@@ -2885,6 +3125,7 @@
     },
     {
       "id": "00099",
+      "uid": "2023-00099",
       "data": "07/07/2023",
       "anno": 2023,
       "vittima": "Lawer S.P.A.",
@@ -2897,6 +3138,7 @@
     },
     {
       "id": "00100",
+      "uid": "2023-00100",
       "data": "10/07/2023",
       "anno": 2023,
       "vittima": "Città Nuova Editrice",
@@ -2909,6 +3151,7 @@
     },
     {
       "id": "00101",
+      "uid": "2023-00101",
       "data": "18/07/2023",
       "anno": 2023,
       "vittima": "Girardini Holding S.R.L.",
@@ -2921,6 +3164,7 @@
     },
     {
       "id": "00102",
+      "uid": "2023-00102",
       "data": "19/07/2023",
       "anno": 2023,
       "vittima": "VOG - Verband der Südtiroler Obstgenossenschaften",
@@ -2933,6 +3177,7 @@
     },
     {
       "id": "00103",
+      "uid": "2023-00103",
       "data": "20/07/2023",
       "anno": 2023,
       "vittima": "Confartigianato Forlì-Cesena",
@@ -2945,6 +3190,7 @@
     },
     {
       "id": "00104",
+      "uid": "2023-00104",
       "data": "20/07/2023",
       "anno": 2023,
       "vittima": "CWS Italia S.R.L.",
@@ -2957,6 +3203,7 @@
     },
     {
       "id": "00105",
+      "uid": "2023-00105",
       "data": "20/07/2023",
       "anno": 2023,
       "vittima": "Artemide S.P.A.",
@@ -2969,6 +3216,7 @@
     },
     {
       "id": "00106",
+      "uid": "2023-00106",
       "data": "20/07/2023",
       "anno": 2023,
       "vittima": "Rotomail Italia S.P.A.",
@@ -2981,6 +3229,7 @@
     },
     {
       "id": "00107",
+      "uid": "2023-00107",
       "data": "21/07/2023",
       "anno": 2023,
       "vittima": "Azimut Holding S.P.A.",
@@ -2993,6 +3242,7 @@
     },
     {
       "id": "00108",
+      "uid": "2023-00108",
       "data": "23/07/2023",
       "anno": 2023,
       "vittima": "Cvlan S.R.L.",
@@ -3005,6 +3255,7 @@
     },
     {
       "id": "00109",
+      "uid": "2023-00109",
       "data": "25/07/2023",
       "anno": 2023,
       "vittima": "Rampi S.R.L.",
@@ -3017,6 +3268,7 @@
     },
     {
       "id": "00110",
+      "uid": "2023-00110",
       "data": "26/07/2023",
       "anno": 2023,
       "vittima": "Safilo Group S.P.A.",
@@ -3029,6 +3281,7 @@
     },
     {
       "id": "00111",
+      "uid": "2023-00111",
       "data": "26/07/2023",
       "anno": 2023,
       "vittima": "CF Assicurazioni S.P.A.",
@@ -3041,6 +3294,7 @@
     },
     {
       "id": "00112",
+      "uid": "2023-00112",
       "data": "26/07/2023",
       "anno": 2023,
       "vittima": "Università degli Studi di Salerno",
@@ -3053,6 +3307,7 @@
     },
     {
       "id": "00113",
+      "uid": "2023-00113",
       "data": "31/07/2023",
       "anno": 2023,
       "vittima": "Obrelli S.R.L.",
@@ -3065,6 +3320,7 @@
     },
     {
       "id": "00114",
+      "uid": "2023-00114",
       "data": "07/08/2023",
       "anno": 2023,
       "vittima": "Kreacta S.R.L.",
@@ -3077,6 +3333,7 @@
     },
     {
       "id": "00115",
+      "uid": "2023-00115",
       "data": "15/08/2023",
       "anno": 2023,
       "vittima": "Postel S.P.A.",
@@ -3089,6 +3346,7 @@
     },
     {
       "id": "00116",
+      "uid": "2023-00116",
       "data": "16/08/2023",
       "anno": 2023,
       "vittima": "Coswell S.P.A.",
@@ -3101,6 +3359,7 @@
     },
     {
       "id": "00117",
+      "uid": "2023-00117",
       "data": "16/08/2023",
       "anno": 2023,
       "vittima": "Comune di Ferrara",
@@ -3113,6 +3372,7 @@
     },
     {
       "id": "00118",
+      "uid": "2023-00118",
       "data": "18/08/2023",
       "anno": 2023,
       "vittima": "Bolton Group S.R.L.",
@@ -3125,6 +3385,7 @@
     },
     {
       "id": "00119",
+      "uid": "2023-00119",
       "data": "24/08/2023",
       "anno": 2023,
       "vittima": "Sportlab S.R.L.",
@@ -3137,6 +3398,7 @@
     },
     {
       "id": "00120",
+      "uid": "2023-00120",
       "data": "24/08/2023",
       "anno": 2023,
       "vittima": "Gruppo MOBA S.R.L.",
@@ -3149,6 +3411,7 @@
     },
     {
       "id": "00121",
+      "uid": "2023-00121",
       "data": "24/08/2023",
       "anno": 2023,
       "vittima": "Still95 S.R.L.",
@@ -3161,6 +3424,7 @@
     },
     {
       "id": "00122",
+      "uid": "2023-00122",
       "data": "25/08/2023",
       "anno": 2023,
       "vittima": "Alfagomma S.P.A.",
@@ -3173,6 +3437,7 @@
     },
     {
       "id": "00123",
+      "uid": "2023-00123",
       "data": "25/08/2023",
       "anno": 2023,
       "vittima": "LEN Soc. Coop. (Gruppo LEN)",
@@ -3185,6 +3450,7 @@
     },
     {
       "id": "00124",
+      "uid": "2023-00124",
       "data": "25/08/2023",
       "anno": 2023,
       "vittima": "EPF Elettrotecnica S.R.L.",
@@ -3197,6 +3463,7 @@
     },
     {
       "id": "00125",
+      "uid": "2023-00125",
       "data": "29/08/2023",
       "anno": 2023,
       "vittima": "Istituto Centrale per il Catalogo e la Documentazione",
@@ -3209,6 +3476,7 @@
     },
     {
       "id": "00126",
+      "uid": "2023-00126",
       "data": "30/08/2023",
       "anno": 2023,
       "vittima": "Pasquale Bruni S.R.L.",
@@ -3221,6 +3489,7 @@
     },
     {
       "id": "00127",
+      "uid": "2023-00127",
       "data": "31/08/2023",
       "anno": 2023,
       "vittima": "Zep Italia S.R.L.",
@@ -3233,6 +3502,7 @@
     },
     {
       "id": "00128",
+      "uid": "2023-00128",
       "data": "31/08/2023",
       "anno": 2023,
       "vittima": "Sky Star Services S.R.L.",
@@ -3245,6 +3515,7 @@
     },
     {
       "id": "00129",
+      "uid": "2023-00129",
       "data": "04/09/2023",
       "anno": 2023,
       "vittima": "Northwave S.R.L.",
@@ -3257,6 +3528,7 @@
     },
     {
       "id": "00130",
+      "uid": "2023-00130",
       "data": "05/09/2023",
       "anno": 2023,
       "vittima": "Foroni S.P.A.",
@@ -3269,6 +3541,7 @@
     },
     {
       "id": "00131",
+      "uid": "2023-00131",
       "data": "06/09/2023",
       "anno": 2023,
       "vittima": "Protosign S.R.L.",
@@ -3281,6 +3554,7 @@
     },
     {
       "id": "00132",
+      "uid": "2023-00132",
       "data": "07/09/2023",
       "anno": 2023,
       "vittima": "Omniatel S.R.L.",
@@ -3293,6 +3567,7 @@
     },
     {
       "id": "00133",
+      "uid": "2023-00133",
       "data": "09/09/2023",
       "anno": 2023,
       "vittima": "Moreschi S.R.L.",
@@ -3305,6 +3580,7 @@
     },
     {
       "id": "00134",
+      "uid": "2023-00134",
       "data": "12/09/2023",
       "anno": 2023,
       "vittima": "Sinloc S.P.A.",
@@ -3317,6 +3593,7 @@
     },
     {
       "id": "00135",
+      "uid": "2023-00135",
       "data": "16/09/2023",
       "anno": 2023,
       "vittima": "TÜV SÜD Italia S.R.L.",
@@ -3329,6 +3606,7 @@
     },
     {
       "id": "00136",
+      "uid": "2023-00136",
       "data": "26/09/2023",
       "anno": 2023,
       "vittima": "Istituto Prosperius",
@@ -3341,6 +3619,7 @@
     },
     {
       "id": "00137",
+      "uid": "2023-00137",
       "data": "26/09/2023",
       "anno": 2023,
       "vittima": "Reload S.P.A.",
@@ -3353,6 +3632,7 @@
     },
     {
       "id": "00138",
+      "uid": "2023-00138",
       "data": "26/09/2023",
       "anno": 2023,
       "vittima": "Omniatel S.R.L.",
@@ -3365,6 +3645,7 @@
     },
     {
       "id": "00139",
+      "uid": "2023-00139",
       "data": "26/09/2023",
       "anno": 2023,
       "vittima": "Ambrosini Holding S.R.L.",
@@ -3377,6 +3658,7 @@
     },
     {
       "id": "00140",
+      "uid": "2023-00140",
       "data": "26/09/2023",
       "anno": 2023,
       "vittima": "Carnelutti Law Firm",
@@ -3389,6 +3671,7 @@
     },
     {
       "id": "00141",
+      "uid": "2023-00141",
       "data": "27/09/2023",
       "anno": 2023,
       "vittima": "Acoustic Center S.R.L.",
@@ -3401,6 +3684,7 @@
     },
     {
       "id": "00142",
+      "uid": "2023-00142",
       "data": "01/10/2023",
       "anno": 2023,
       "vittima": "La Spesa in Famiglia S.Coop.",
@@ -3413,6 +3697,7 @@
     },
     {
       "id": "00143",
+      "uid": "2023-00143",
       "data": "01/10/2023",
       "anno": 2023,
       "vittima": "Arga Medicali S.R.L.",
@@ -3425,6 +3710,7 @@
     },
     {
       "id": "00144",
+      "uid": "2023-00144",
       "data": "03/10/2023",
       "anno": 2023,
       "vittima": "Toscana Promozione Turistica",
@@ -3437,6 +3723,7 @@
     },
     {
       "id": "00145",
+      "uid": "2023-00145",
       "data": "10/10/2023",
       "anno": 2023,
       "vittima": "Ordine degli Psicologi della Lombardia",
@@ -3449,6 +3736,7 @@
     },
     {
       "id": "00146",
+      "uid": "2023-00146",
       "data": "11/10/2023",
       "anno": 2023,
       "vittima": "Panificio Grandolfo",
@@ -3461,6 +3749,7 @@
     },
     {
       "id": "00147",
+      "uid": "2023-00147",
       "data": "12/10/2023",
       "anno": 2023,
       "vittima": "Tri-Way Manufacturing Technologies S.R.L.",
@@ -3473,6 +3762,7 @@
     },
     {
       "id": "00148",
+      "uid": "2023-00148",
       "data": "12/10/2023",
       "anno": 2023,
       "vittima": "SIMTA S.R.L.",
@@ -3485,6 +3775,7 @@
     },
     {
       "id": "00149",
+      "uid": "2023-00149",
       "data": "15/10/2023",
       "anno": 2023,
       "vittima": "Cogal Industry S.R.L.",
@@ -3497,6 +3788,7 @@
     },
     {
       "id": "00150",
+      "uid": "2023-00150",
       "data": "16/10/2023",
       "anno": 2023,
       "vittima": "EDB Software Italia S.R.L.",
@@ -3509,6 +3801,7 @@
     },
     {
       "id": "00151",
+      "uid": "2023-00151",
       "data": "16/10/2023",
       "anno": 2023,
       "vittima": "Symposia Organizzazione Congressi S.R.L.",
@@ -3521,6 +3814,7 @@
     },
     {
       "id": "00152",
+      "uid": "2023-00152",
       "data": "16/10/2023",
       "anno": 2023,
       "vittima": "S.C.S. Società Commerciale Sandri S.P.A.",
@@ -3533,6 +3827,7 @@
     },
     {
       "id": "00153",
+      "uid": "2023-00153",
       "data": "17/10/2023",
       "anno": 2023,
       "vittima": "Intred S.P.A.",
@@ -3545,6 +3840,7 @@
     },
     {
       "id": "00154",
+      "uid": "2023-00154",
       "data": "17/10/2023",
       "anno": 2023,
       "vittima": "PIEMME S.P.A.",
@@ -3557,6 +3853,7 @@
     },
     {
       "id": "00155",
+      "uid": "2023-00155",
       "data": "31/10/2023",
       "anno": 2023,
       "vittima": "Mario De Cecco Workwear & Corporate Wear",
@@ -3569,6 +3866,7 @@
     },
     {
       "id": "00156",
+      "uid": "2023-00156",
       "data": "31/10/2023",
       "anno": 2023,
       "vittima": "Spolzino Termosanitari S.R.L.",
@@ -3581,6 +3879,7 @@
     },
     {
       "id": "00157",
+      "uid": "2023-00157",
       "data": "31/10/2023",
       "anno": 2023,
       "vittima": "Kinesis Film S.R.L.",
@@ -3593,6 +3892,7 @@
     },
     {
       "id": "00158",
+      "uid": "2023-00158",
       "data": "31/10/2023",
       "anno": 2023,
       "vittima": "Il Centro S.P.A.",
@@ -3605,6 +3905,7 @@
     },
     {
       "id": "00159",
+      "uid": "2023-00159",
       "data": "31/10/2023",
       "anno": 2023,
       "vittima": "Emmea Trade & Service S.R.L.",
@@ -3617,6 +3918,7 @@
     },
     {
       "id": "00160",
+      "uid": "2023-00160",
       "data": "01/11/2023",
       "anno": 2023,
       "vittima": "Vita Research S.R.L.",
@@ -3629,6 +3931,7 @@
     },
     {
       "id": "00161",
+      "uid": "2023-00161",
       "data": "02/11/2023",
       "anno": 2023,
       "vittima": "Binda Group S.P.A.",
@@ -3641,6 +3944,7 @@
     },
     {
       "id": "00162",
+      "uid": "2023-00162",
       "data": "02/11/2023",
       "anno": 2023,
       "vittima": "De Gregoris S.R.L.",
@@ -3653,6 +3957,7 @@
     },
     {
       "id": "00163",
+      "uid": "2023-00163",
       "data": "05/11/2023",
       "anno": 2023,
       "vittima": "Emilia Centrale",
@@ -3665,6 +3970,7 @@
     },
     {
       "id": "00164",
+      "uid": "2023-00164",
       "data": "05/11/2023",
       "anno": 2023,
       "vittima": "Ospedale Luigi Coq",
@@ -3677,6 +3983,7 @@
     },
     {
       "id": "00165",
+      "uid": "2023-00165",
       "data": "08/11/2023",
       "anno": 2023,
       "vittima": "Califano Carrelli S.P.A.",
@@ -3689,6 +3996,7 @@
     },
     {
       "id": "00166",
+      "uid": "2023-00166",
       "data": "10/11/2023",
       "anno": 2023,
       "vittima": "Azienda Ospedaliera Universitaria Integrata di Verona",
@@ -3701,6 +4009,7 @@
     },
     {
       "id": "00167",
+      "uid": "2023-00167",
       "data": "12/11/2023",
       "anno": 2023,
       "vittima": "Comune di Platì",
@@ -3713,6 +4022,7 @@
     },
     {
       "id": "00168",
+      "uid": "2023-00168",
       "data": "15/11/2023",
       "anno": 2023,
       "vittima": "SCOLARI S.R.L.",
@@ -3725,6 +4035,7 @@
     },
     {
       "id": "00169",
+      "uid": "2023-00169",
       "data": "15/11/2023",
       "anno": 2023,
       "vittima": "Lanificio Luigi Colombo S.P.A.",
@@ -3737,6 +4048,7 @@
     },
     {
       "id": "00170",
+      "uid": "2023-00170",
       "data": "20/11/2023",
       "anno": 2023,
       "vittima": "Studio D.EL.LA. S.R.L.",
@@ -3749,6 +4061,7 @@
     },
     {
       "id": "00171",
+      "uid": "2023-00171",
       "data": "22/11/2023",
       "anno": 2023,
       "vittima": "Art Eco S.R.L.",
@@ -3761,6 +4074,7 @@
     },
     {
       "id": "00172",
+      "uid": "2023-00172",
       "data": "22/11/2023",
       "anno": 2023,
       "vittima": "Cold Car S.P.A.",
@@ -3773,6 +4087,7 @@
     },
     {
       "id": "00173",
+      "uid": "2023-00173",
       "data": "22/11/2023",
       "anno": 2023,
       "vittima": "La Contabile S.P.A.",
@@ -3785,6 +4100,7 @@
     },
     {
       "id": "00174",
+      "uid": "2023-00174",
       "data": "23/11/2023",
       "anno": 2023,
       "vittima": "Officina Verde Design",
@@ -3797,6 +4113,7 @@
     },
     {
       "id": "00175",
+      "uid": "2023-00175",
       "data": "24/11/2023",
       "anno": 2023,
       "vittima": "Preidlhof Resort",
@@ -3809,6 +4126,7 @@
     },
     {
       "id": "00176",
+      "uid": "2023-00176",
       "data": "01/12/2023",
       "anno": 2023,
       "vittima": "Centroedile Milano S.R.L.",
@@ -3821,6 +4139,7 @@
     },
     {
       "id": "00177",
+      "uid": "2023-00177",
       "data": "01/12/2023",
       "anno": 2023,
       "vittima": "Euro 2000 S.P.A.",
@@ -3833,6 +4152,7 @@
     },
     {
       "id": "00178",
+      "uid": "2023-00178",
       "data": "04/12/2023",
       "anno": 2023,
       "vittima": "Getrix S.R.L.",
@@ -3845,6 +4165,7 @@
     },
     {
       "id": "00179",
+      "uid": "2023-00179",
       "data": "06/12/2023",
       "anno": 2023,
       "vittima": "Compass Group Italia S.P.A.",
@@ -3857,6 +4178,7 @@
     },
     {
       "id": "00180",
+      "uid": "2023-00180",
       "data": "06/12/2023",
       "anno": 2023,
       "vittima": "FPZ S.P.A.",
@@ -3869,6 +4191,7 @@
     },
     {
       "id": "00181",
+      "uid": "2023-00181",
       "data": "11/12/2023",
       "anno": 2023,
       "vittima": "Azienda USL di Modena",
@@ -3881,6 +4204,7 @@
     },
     {
       "id": "00182",
+      "uid": "2023-00182",
       "data": "11/12/2023",
       "anno": 2023,
       "vittima": "Studio Fontana Monica",
@@ -3893,6 +4217,7 @@
     },
     {
       "id": "00183",
+      "uid": "2023-00183",
       "data": "20/12/2023",
       "anno": 2023,
       "vittima": "Gruppo Di Martino S.P.A.",
@@ -3905,6 +4230,7 @@
     },
     {
       "id": "00001",
+      "uid": "2024-00001",
       "data": "12/01/2024",
       "anno": 2024,
       "vittima": "Former S.P.A.",
@@ -3917,6 +4243,7 @@
     },
     {
       "id": "00002",
+      "uid": "2024-00002",
       "data": "17/01/2024",
       "anno": 2024,
       "vittima": "SIVAM Coatings S.R.L.",
@@ -3929,6 +4256,7 @@
     },
     {
       "id": "00003",
+      "uid": "2024-00003",
       "data": "22/01/2024",
       "anno": 2024,
       "vittima": "Pozzi Leopoldo S.R.L.",
@@ -3941,6 +4269,7 @@
     },
     {
       "id": "00004",
+      "uid": "2024-00004",
       "data": "25/01/2024",
       "anno": 2024,
       "vittima": "Cloudfire S.R.L.",
@@ -3953,6 +4282,7 @@
     },
     {
       "id": "00005",
+      "uid": "2024-00005",
       "data": "25/01/2024",
       "anno": 2024,
       "vittima": "Neafidi Soc. Coop.",
@@ -3965,6 +4295,7 @@
     },
     {
       "id": "00006",
+      "uid": "2024-00006",
       "data": "31/01/2024",
       "anno": 2024,
       "vittima": "Sefin S.P.A.",
@@ -3977,6 +4308,7 @@
     },
     {
       "id": "00007",
+      "uid": "2024-00007",
       "data": "31/01/2024",
       "anno": 2024,
       "vittima": "V.V.D. Elettrotecnica S.R.L.",
@@ -3989,6 +4321,7 @@
     },
     {
       "id": "00008",
+      "uid": "2024-00008",
       "data": "05/02/2024",
       "anno": 2024,
       "vittima": "Philogen S.P.A.",
@@ -4001,6 +4334,7 @@
     },
     {
       "id": "00009",
+      "uid": "2024-00009",
       "data": "05/02/2024",
       "anno": 2024,
       "vittima": "Logtainer S.R.L.",
@@ -4013,6 +4347,7 @@
     },
     {
       "id": "00010",
+      "uid": "2024-00010",
       "data": "12/02/2024",
       "anno": 2024,
       "vittima": "TE.CA. Termica Caronte S.R.L.",
@@ -4025,6 +4360,7 @@
     },
     {
       "id": "00011",
+      "uid": "2024-00011",
       "data": "12/02/2024",
       "anno": 2024,
       "vittima": "Disaronno S.P.A.",
@@ -4037,6 +4373,7 @@
     },
     {
       "id": "00012",
+      "uid": "2024-00012",
       "data": "12/02/2024",
       "anno": 2024,
       "vittima": "Gruppo Camarotto",
@@ -4049,6 +4386,7 @@
     },
     {
       "id": "00013",
+      "uid": "2024-00013",
       "data": "13/02/2024",
       "anno": 2024,
       "vittima": "Patrizia Pepe S.R.L.",
@@ -4061,6 +4399,7 @@
     },
     {
       "id": "00014",
+      "uid": "2024-00014",
       "data": "14/02/2024",
       "anno": 2024,
       "vittima": "Studio Galbusera",
@@ -4073,6 +4412,7 @@
     },
     {
       "id": "00015",
+      "uid": "2024-00015",
       "data": "15/02/2024",
       "anno": 2024,
       "vittima": "ASP Basilicata - ASM Matera - IRCCS Crob",
@@ -4085,6 +4425,7 @@
     },
     {
       "id": "00016",
+      "uid": "2024-00016",
       "data": "19/02/2024",
       "anno": 2024,
       "vittima": "Loran S.R.L.",
@@ -4097,6 +4438,7 @@
     },
     {
       "id": "00017",
+      "uid": "2024-00017",
       "data": "19/02/2024",
       "anno": 2024,
       "vittima": "A.I.V.I. Associazione Italiana Veterinari Igienisti",
@@ -4109,6 +4451,7 @@
     },
     {
       "id": "00018",
+      "uid": "2024-00018",
       "data": "28/02/2024",
       "anno": 2024,
       "vittima": "Dinamic Oil S.P.A.",
@@ -4121,6 +4464,7 @@
     },
     {
       "id": "00019",
+      "uid": "2024-00019",
       "data": "28/02/2024",
       "anno": 2024,
       "vittima": "Bertani Trasporti S.P.A.",
@@ -4133,6 +4477,7 @@
     },
     {
       "id": "00020",
+      "uid": "2024-00020",
       "data": "28/02/2024",
       "anno": 2024,
       "vittima": "Acies S.R.L.",
@@ -4145,6 +4490,7 @@
     },
     {
       "id": "00021",
+      "uid": "2024-00021",
       "data": "08/03/2024",
       "anno": 2024,
       "vittima": "Elsap S.P.A.",
@@ -4157,6 +4503,7 @@
     },
     {
       "id": "00022",
+      "uid": "2024-00022",
       "data": "09/03/2024",
       "anno": 2024,
       "vittima": "Consorzio Innova",
@@ -4169,6 +4516,7 @@
     },
     {
       "id": "00023",
+      "uid": "2024-00023",
       "data": "12/03/2024",
       "anno": 2024,
       "vittima": "Federchimica Confindustria",
@@ -4181,6 +4529,7 @@
     },
     {
       "id": "00024",
+      "uid": "2024-00024",
       "data": "14/03/2024",
       "anno": 2024,
       "vittima": "Iam Design S.R.L.",
@@ -4193,6 +4542,7 @@
     },
     {
       "id": "00025",
+      "uid": "2024-00025",
       "data": "16/03/2024",
       "anno": 2024,
       "vittima": "Bergmeister S.R.L.",
@@ -4205,6 +4555,7 @@
     },
     {
       "id": "00026",
+      "uid": "2024-00026",
       "data": "17/03/2024",
       "anno": 2024,
       "vittima": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale",
@@ -4217,6 +4568,7 @@
     },
     {
       "id": "00027",
+      "uid": "2024-00027",
       "data": "18/03/2024",
       "anno": 2024,
       "vittima": "PagineSI S.P.A.",
@@ -4229,6 +4581,7 @@
     },
     {
       "id": "00028",
+      "uid": "2024-00028",
       "data": "19/03/2024",
       "anno": 2024,
       "vittima": "Panzeri e Cattaneo Notai Associati",
@@ -4241,6 +4594,7 @@
     },
     {
       "id": "00029",
+      "uid": "2024-00029",
       "data": "03/04/2024",
       "anno": 2024,
       "vittima": "Olimpias Group S.R.L.",
@@ -4253,6 +4607,7 @@
     },
     {
       "id": "00030",
+      "uid": "2024-00030",
       "data": "06/04/2024",
       "anno": 2024,
       "vittima": "Carrozzeria Aretusa S.R.L.",
@@ -4265,6 +4620,7 @@
     },
     {
       "id": "00031",
+      "uid": "2024-00031",
       "data": "06/04/2024",
       "anno": 2024,
       "vittima": "Termoplastic S.R.L.",
@@ -4277,6 +4633,7 @@
     },
     {
       "id": "00032",
+      "uid": "2024-00032",
       "data": "08/04/2024",
       "anno": 2024,
       "vittima": "Farmacia Ettore Florio S.N.C.",
@@ -4289,6 +4646,7 @@
     },
     {
       "id": "00033",
+      "uid": "2024-00033",
       "data": "09/04/2024",
       "anno": 2024,
       "vittima": "New Production Concept S.R.L.",
@@ -4301,6 +4659,7 @@
     },
     {
       "id": "00034",
+      "uid": "2024-00034",
       "data": "09/04/2024",
       "anno": 2024,
       "vittima": "MACUZ S.R.L.",
@@ -4313,6 +4672,7 @@
     },
     {
       "id": "00035",
+      "uid": "2024-00035",
       "data": "09/04/2024",
       "anno": 2024,
       "vittima": "Maccarinelli Luciano & F.lli  S.R.L.",
@@ -4325,6 +4685,7 @@
     },
     {
       "id": "00036",
+      "uid": "2024-00036",
       "data": "16/04/2024",
       "anno": 2024,
       "vittima": "Studio LAMBDA S.R.L.",
@@ -4337,6 +4698,7 @@
     },
     {
       "id": "00037",
+      "uid": "2024-00037",
       "data": "18/04/2024",
       "anno": 2024,
       "vittima": "Mercatino S.R.L.",
@@ -4349,6 +4711,7 @@
     },
     {
       "id": "00038",
+      "uid": "2024-00038",
       "data": "22/04/2024",
       "anno": 2024,
       "vittima": "Feb31ST",
@@ -4361,6 +4724,7 @@
     },
     {
       "id": "00039",
+      "uid": "2024-00039",
       "data": "25/04/2024",
       "anno": 2024,
       "vittima": "CDS Hotels S.P.A.",
@@ -4373,6 +4737,7 @@
     },
     {
       "id": "00040",
+      "uid": "2024-00040",
       "data": "04/05/2024",
       "anno": 2024,
       "vittima": "Tea S.P.A.",
@@ -4385,6 +4750,7 @@
     },
     {
       "id": "00041",
+      "uid": "2024-00041",
       "data": "04/05/2024",
       "anno": 2024,
       "vittima": "Synlab Italia",
@@ -4397,6 +4763,7 @@
     },
     {
       "id": "00042",
+      "uid": "2024-00042",
       "data": "04/05/2024",
       "anno": 2024,
       "vittima": "Gai Macchine S.P.A.",
@@ -4409,6 +4776,7 @@
     },
     {
       "id": "00043",
+      "uid": "2024-00043",
       "data": "09/05/2024",
       "anno": 2024,
       "vittima": "Interfashion S.P.A.",
@@ -4421,6 +4789,7 @@
     },
     {
       "id": "00044",
+      "uid": "2024-00044",
       "data": "09/05/2024",
       "anno": 2024,
       "vittima": "Agencavi Systems S.R.L.",
@@ -4433,6 +4802,7 @@
     },
     {
       "id": "00045",
+      "uid": "2024-00045",
       "data": "09/05/2024",
       "anno": 2024,
       "vittima": "Giovanni Randi S.P.A.",
@@ -4445,6 +4815,7 @@
     },
     {
       "id": "00046",
+      "uid": "2024-00046",
       "data": "09/05/2024",
       "anno": 2024,
       "vittima": "Orsini Group Divisione Imballaggi S.R.L.",
@@ -4457,6 +4828,7 @@
     },
     {
       "id": "00047",
+      "uid": "2024-00047",
       "data": "13/05/2024",
       "anno": 2024,
       "vittima": "Costa Edutainment S.P.A.",
@@ -4469,6 +4841,7 @@
     },
     {
       "id": "00048",
+      "uid": "2024-00048",
       "data": "13/05/2024",
       "anno": 2024,
       "vittima": "Brovedani Group S.P.A.",
@@ -4481,6 +4854,7 @@
     },
     {
       "id": "00049",
+      "uid": "2024-00049",
       "data": "14/05/2024",
       "anno": 2024,
       "vittima": "Bruno S.R.L.",
@@ -4493,6 +4867,7 @@
     },
     {
       "id": "00050",
+      "uid": "2024-00050",
       "data": "15/05/2024",
       "anno": 2024,
       "vittima": "Fiab S.P.A.",
@@ -4505,6 +4880,7 @@
     },
     {
       "id": "00051",
+      "uid": "2024-00051",
       "data": "18/05/2024",
       "anno": 2024,
       "vittima": "Università degli Studi Di Siena",
@@ -4517,6 +4893,7 @@
     },
     {
       "id": "00052",
+      "uid": "2024-00052",
       "data": "21/05/2024",
       "anno": 2024,
       "vittima": "MF Group S.R.L.",
@@ -4529,6 +4906,7 @@
     },
     {
       "id": "00053",
+      "uid": "2024-00053",
       "data": "25/05/2024",
       "anno": 2024,
       "vittima": "Assist Informatica S.R.L.",
@@ -4541,6 +4919,7 @@
     },
     {
       "id": "00054",
+      "uid": "2024-00054",
       "data": "27/05/2024",
       "anno": 2024,
       "vittima": "Siaed S.P.A.",
@@ -4553,6 +4932,7 @@
     },
     {
       "id": "00055",
+      "uid": "2024-00055",
       "data": "30/05/2024",
       "anno": 2024,
       "vittima": "Magicland S.P.A.",
@@ -4565,6 +4945,7 @@
     },
     {
       "id": "00056",
+      "uid": "2024-00056",
       "data": "31/05/2024",
       "anno": 2024,
       "vittima": "Dollmar S.P.A.",
@@ -4577,6 +4958,7 @@
     },
     {
       "id": "00057",
+      "uid": "2024-00057",
       "data": "04/06/2024",
       "anno": 2024,
       "vittima": "Vimer IS.R.L.",
@@ -4589,6 +4971,7 @@
     },
     {
       "id": "00058",
+      "uid": "2024-00058",
       "data": "06/06/2024",
       "anno": 2024,
       "vittima": "Istituto di Istruzione Superiore Giulio Natta",
@@ -4601,6 +4984,7 @@
     },
     {
       "id": "00059",
+      "uid": "2024-00059",
       "data": "06/06/2024",
       "anno": 2024,
       "vittima": "Lindostar",
@@ -4613,6 +4997,7 @@
     },
     {
       "id": "00060",
+      "uid": "2024-00060",
       "data": "12/06/2024",
       "anno": 2024,
       "vittima": "Novabit S.R.L.",
@@ -4625,6 +5010,7 @@
     },
     {
       "id": "00061",
+      "uid": "2024-00061",
       "data": "13/06/2024",
       "anno": 2024,
       "vittima": "Diogenet S.R.L.",
@@ -4637,6 +5023,7 @@
     },
     {
       "id": "00062",
+      "uid": "2024-00062",
       "data": "18/06/2024",
       "anno": 2024,
       "vittima": "Sofidel S.P.A.",
@@ -4649,6 +5036,7 @@
     },
     {
       "id": "00063",
+      "uid": "2024-00063",
       "data": "18/06/2024",
       "anno": 2024,
       "vittima": "GB Ricambi S.P.A.",
@@ -4661,6 +5049,7 @@
     },
     {
       "id": "00064",
+      "uid": "2024-00064",
       "data": "18/06/2024",
       "anno": 2024,
       "vittima": "Cuccuini S.P.A.",
@@ -4673,6 +5062,7 @@
     },
     {
       "id": "00065",
+      "uid": "2024-00065",
       "data": "20/06/2024",
       "anno": 2024,
       "vittima": "ASST Rhodense",
@@ -4685,6 +5075,7 @@
     },
     {
       "id": "00066",
+      "uid": "2024-00066",
       "data": "24/06/2024",
       "anno": 2024,
       "vittima": "Compagnia Trasporti Integrati S.R.L.",
@@ -4697,6 +5088,7 @@
     },
     {
       "id": "00067",
+      "uid": "2024-00067",
       "data": "27/06/2024",
       "anno": 2024,
       "vittima": "Fusco S.R.L.",
@@ -4709,6 +5101,7 @@
     },
     {
       "id": "00068",
+      "uid": "2024-00068",
       "data": "27/06/2024",
       "anno": 2024,
       "vittima": "Cloud Europe (Mediterra ROM O1)",
@@ -4721,6 +5114,7 @@
     },
     {
       "id": "00069",
+      "uid": "2024-00069",
       "data": "28/06/2024",
       "anno": 2024,
       "vittima": "Francesco Parisi S.P.A.",
@@ -4733,6 +5127,7 @@
     },
     {
       "id": "00070",
+      "uid": "2024-00070",
       "data": "29/06/2024",
       "anno": 2024,
       "vittima": "Clima Lodi",
@@ -4745,6 +5140,7 @@
     },
     {
       "id": "00071",
+      "uid": "2024-00071",
       "data": "02/07/2024",
       "anno": 2024,
       "vittima": "F.IN.E.CO S.R.L.",
@@ -4757,6 +5153,7 @@
     },
     {
       "id": "00072",
+      "uid": "2024-00072",
       "data": "03/07/2024",
       "anno": 2024,
       "vittima": "Alimac S.R.L.",
@@ -4769,6 +5166,7 @@
     },
     {
       "id": "00073",
+      "uid": "2024-00073",
       "data": "08/07/2024",
       "anno": 2024,
       "vittima": "Esedra SR.L.",
@@ -4781,6 +5179,7 @@
     },
     {
       "id": "00074",
+      "uid": "2024-00074",
       "data": "08/07/2024",
       "anno": 2024,
       "vittima": "Raffmetal S.P.A.",
@@ -4793,6 +5192,7 @@
     },
     {
       "id": "00075",
+      "uid": "2024-00075",
       "data": "10/07/2024",
       "anno": 2024,
       "vittima": "P448",
@@ -4805,6 +5205,7 @@
     },
     {
       "id": "00076",
+      "uid": "2024-00076",
       "data": "15/07/2024",
       "anno": 2024,
       "vittima": "Atos Group",
@@ -4817,6 +5218,7 @@
     },
     {
       "id": "00077",
+      "uid": "2024-00077",
       "data": "17/07/2024",
       "anno": 2024,
       "vittima": "Diatech Lab Line S.R.L.",
@@ -4829,6 +5231,7 @@
     },
     {
       "id": "00078",
+      "uid": "2024-00078",
       "data": "17/07/2024",
       "anno": 2024,
       "vittima": "Ministero Della Cultura",
@@ -4841,6 +5244,7 @@
     },
     {
       "id": "00079",
+      "uid": "2024-00079",
       "data": "17/07/2024",
       "anno": 2024,
       "vittima": "Bucci – Olmi Studio Notarile",
@@ -4853,6 +5257,7 @@
     },
     {
       "id": "00080",
+      "uid": "2024-00080",
       "data": "18/07/2024",
       "anno": 2024,
       "vittima": "Erma Rtmo S.P.A.",
@@ -4865,6 +5270,7 @@
     },
     {
       "id": "00081",
+      "uid": "2024-00081",
       "data": "24/07/2024",
       "anno": 2024,
       "vittima": "Regas S.P.A.",
@@ -4877,6 +5283,7 @@
     },
     {
       "id": "00082",
+      "uid": "2024-00082",
       "data": "26/07/2024",
       "anno": 2024,
       "vittima": "Nuova Castelli S.P.A.",
@@ -4889,6 +5296,7 @@
     },
     {
       "id": "00083",
+      "uid": "2024-00083",
       "data": "26/07/2024",
       "anno": 2024,
       "vittima": "Lago S.P.A.",
@@ -4901,6 +5309,7 @@
     },
     {
       "id": "00084",
+      "uid": "2024-00084",
       "data": "02/08/2024",
       "anno": 2024,
       "vittima": "ENEA Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile",
@@ -4913,6 +5322,7 @@
     },
     {
       "id": "00085",
+      "uid": "2024-00085",
       "data": "13/08/2024",
       "anno": 2024,
       "vittima": "FOR REC S.P.A.",
@@ -4925,6 +5335,7 @@
     },
     {
       "id": "00086",
+      "uid": "2024-00086",
       "data": "13/08/2024",
       "anno": 2024,
       "vittima": "Azienda Trasporti Pubblici S.P.A. - Sassari",
@@ -4937,6 +5348,7 @@
     },
     {
       "id": "00087",
+      "uid": "2024-00087",
       "data": "13/08/2024",
       "anno": 2024,
       "vittima": "Albatros S.R.L.",
@@ -4949,6 +5361,7 @@
     },
     {
       "id": "00088",
+      "uid": "2024-00088",
       "data": "15/08/2024",
       "anno": 2024,
       "vittima": "IS.NA.R.T. Istituto Nazionale Ricerche Turistiche S.C.P.A.",
@@ -4961,6 +5374,7 @@
     },
     {
       "id": "00089",
+      "uid": "2024-00089",
       "data": "15/08/2024",
       "anno": 2024,
       "vittima": "FD S.R.L.",
@@ -4973,6 +5387,7 @@
     },
     {
       "id": "00090",
+      "uid": "2024-00090",
       "data": "16/08/2024",
       "anno": 2024,
       "vittima": "Keios S.R.L",
@@ -4985,6 +5400,7 @@
     },
     {
       "id": "00091",
+      "uid": "2024-00091",
       "data": "16/08/2024",
       "anno": 2024,
       "vittima": "BTS Biogas S.R.L.",
@@ -4997,6 +5413,7 @@
     },
     {
       "id": "00092",
+      "uid": "2024-00092",
       "data": "17/08/2024",
       "anno": 2024,
       "vittima": "Teleco SR.L.",
@@ -5009,6 +5426,7 @@
     },
     {
       "id": "00093",
+      "uid": "2024-00093",
       "data": "19/08/2024",
       "anno": 2024,
       "vittima": "Ferraro Group S.P.A.",
@@ -5021,6 +5439,7 @@
     },
     {
       "id": "00094",
+      "uid": "2024-00094",
       "data": "21/08/2024",
       "anno": 2024,
       "vittima": "Luigi Convertini",
@@ -5033,6 +5452,7 @@
     },
     {
       "id": "00095",
+      "uid": "2024-00095",
       "data": "24/08/2024",
       "anno": 2024,
       "vittima": "Studio Legale Associato Isolabella",
@@ -5045,6 +5465,7 @@
     },
     {
       "id": "00096",
+      "uid": "2024-00096",
       "data": "27/08/2024",
       "anno": 2024,
       "vittima": "Gruppo Finlogic S.P.A.",
@@ -5057,6 +5478,7 @@
     },
     {
       "id": "00097",
+      "uid": "2024-00097",
       "data": "31/08/2024",
       "anno": 2024,
       "vittima": "Caseificio Alta Valsesia",
@@ -5069,6 +5491,7 @@
     },
     {
       "id": "00098",
+      "uid": "2024-00098",
       "data": "02/09/2024",
       "anno": 2024,
       "vittima": "Poker S.P.A.",
@@ -5081,6 +5504,7 @@
     },
     {
       "id": "00099",
+      "uid": "2024-00099",
       "data": "06/09/2024",
       "anno": 2024,
       "vittima": "CTE S.P.A.",
@@ -5093,6 +5517,7 @@
     },
     {
       "id": "00100",
+      "uid": "2024-00100",
       "data": "07/09/2024",
       "anno": 2024,
       "vittima": "Nocciole Marchisio",
@@ -5105,6 +5530,7 @@
     },
     {
       "id": "00101",
+      "uid": "2024-00101",
       "data": "09/09/2024",
       "anno": 2024,
       "vittima": "Università degli Studi di Genova",
@@ -5117,6 +5543,7 @@
     },
     {
       "id": "00102",
+      "uid": "2024-00102",
       "data": "14/09/2024",
       "anno": 2024,
       "vittima": "Technolog S.R.L.",
@@ -5129,6 +5556,7 @@
     },
     {
       "id": "00103",
+      "uid": "2024-00103",
       "data": "15/09/2024",
       "anno": 2024,
       "vittima": "La Futura S.R.L.",
@@ -5141,6 +5569,7 @@
     },
     {
       "id": "00104",
+      "uid": "2024-00104",
       "data": "15/09/2024",
       "anno": 2024,
       "vittima": "Gino Giglio Generation S.P.A.",
@@ -5153,6 +5582,7 @@
     },
     {
       "id": "00105",
+      "uid": "2024-00105",
       "data": "19/09/2024",
       "anno": 2024,
       "vittima": "Yesmoke Italy S.R.L.",
@@ -5165,6 +5595,7 @@
     },
     {
       "id": "00106",
+      "uid": "2024-00106",
       "data": "06/10/2024",
       "anno": 2024,
       "vittima": "Office Group",
@@ -5177,6 +5608,7 @@
     },
     {
       "id": "00107",
+      "uid": "2024-00107",
       "data": "08/10/2024",
       "anno": 2024,
       "vittima": "Avio e Sforza Amministrazioni Immobiliari",
@@ -5189,6 +5621,7 @@
     },
     {
       "id": "00108",
+      "uid": "2024-00108",
       "data": "09/10/2024",
       "anno": 2024,
       "vittima": "Daldoss Elevetronic S.P.A.",
@@ -5201,6 +5634,7 @@
     },
     {
       "id": "00109",
+      "uid": "2024-00109",
       "data": "09/10/2024",
       "anno": 2024,
       "vittima": "Studio Navarra & Marzano",
@@ -5213,6 +5647,7 @@
     },
     {
       "id": "00110",
+      "uid": "2024-00110",
       "data": "10/10/2024",
       "anno": 2024,
       "vittima": "La Futura S.R.L.",
@@ -5225,6 +5660,7 @@
     },
     {
       "id": "00111",
+      "uid": "2024-00111",
       "data": "17/10/2024",
       "anno": 2024,
       "vittima": "Auxit S.R.L.",
@@ -5237,6 +5673,7 @@
     },
     {
       "id": "00112",
+      "uid": "2024-00112",
       "data": "20/10/2024",
       "anno": 2024,
       "vittima": "QS Group S.P.A.",
@@ -5249,6 +5686,7 @@
     },
     {
       "id": "00113",
+      "uid": "2024-00113",
       "data": "21/10/2024",
       "anno": 2024,
       "vittima": "La Tazza d'oro S.R.L.",
@@ -5261,6 +5699,7 @@
     },
     {
       "id": "00114",
+      "uid": "2024-00114",
       "data": "21/10/2024",
       "anno": 2024,
       "vittima": "Teddy S.P.A.",
@@ -5273,6 +5712,7 @@
     },
     {
       "id": "00115",
+      "uid": "2024-00115",
       "data": "22/10/2024",
       "anno": 2024,
       "vittima": "Automha S.P.A.",
@@ -5285,6 +5725,7 @@
     },
     {
       "id": "00116",
+      "uid": "2024-00116",
       "data": "24/10/2024",
       "anno": 2024,
       "vittima": "SMEG S.P.A.",
@@ -5297,6 +5738,7 @@
     },
     {
       "id": "00117",
+      "uid": "2024-00117",
       "data": "31/10/2024",
       "anno": 2024,
       "vittima": "Bullonerie Galvit S.R.L.",
@@ -5309,6 +5751,7 @@
     },
     {
       "id": "00118",
+      "uid": "2024-00118",
       "data": "31/10/2024",
       "anno": 2024,
       "vittima": "Brancaia S.A.R.L.",
@@ -5321,6 +5764,7 @@
     },
     {
       "id": "00119",
+      "uid": "2024-00119",
       "data": "05/11/2024",
       "anno": 2024,
       "vittima": "Scolari S.R.L.",
@@ -5333,6 +5777,7 @@
     },
     {
       "id": "00120",
+      "uid": "2024-00120",
       "data": "15/11/2024",
       "anno": 2024,
       "vittima": "Bio-Clima Service S.R.L.",
@@ -5345,6 +5790,7 @@
     },
     {
       "id": "00121",
+      "uid": "2024-00121",
       "data": "16/11/2024",
       "anno": 2024,
       "vittima": "Nunziaplast S.R.L.",
@@ -5357,6 +5803,7 @@
     },
     {
       "id": "00122",
+      "uid": "2024-00122",
       "data": "16/11/2024",
       "anno": 2024,
       "vittima": "Manens S.P.A.",
@@ -5369,6 +5816,7 @@
     },
     {
       "id": "00123",
+      "uid": "2024-00123",
       "data": "18/11/2024",
       "anno": 2024,
       "vittima": "Susta S.R.L.",
@@ -5381,6 +5829,7 @@
     },
     {
       "id": "00124",
+      "uid": "2024-00124",
       "data": "19/11/2024",
       "anno": 2024,
       "vittima": "Onnicar S.R.L.",
@@ -5393,6 +5842,7 @@
     },
     {
       "id": "00125",
+      "uid": "2024-00125",
       "data": "19/11/2024",
       "anno": 2024,
       "vittima": "ISA S.P.A.",
@@ -5405,6 +5855,7 @@
     },
     {
       "id": "00126",
+      "uid": "2024-00126",
       "data": "26/11/2024",
       "anno": 2024,
       "vittima": "SCM Group",
@@ -5417,6 +5868,7 @@
     },
     {
       "id": "00127",
+      "uid": "2024-00127",
       "data": "27/11/2024",
       "anno": 2024,
       "vittima": "Bocchi S.R.L.",
@@ -5429,6 +5881,7 @@
     },
     {
       "id": "00128",
+      "uid": "2024-00128",
       "data": "27/11/2024",
       "anno": 2024,
       "vittima": "Contact S.R.L.",
@@ -5441,6 +5894,7 @@
     },
     {
       "id": "00129",
+      "uid": "2024-00129",
       "data": "27/11/2024",
       "anno": 2024,
       "vittima": "Avis Intercomunale Arnaldo Colombo",
@@ -5453,6 +5907,7 @@
     },
     {
       "id": "00130",
+      "uid": "2024-00130",
       "data": "27/11/2024",
       "anno": 2024,
       "vittima": "AIAD - Federazione Aziende Italiane per l'aerospazio, la Difesa e La Sicurezza",
@@ -5465,6 +5920,7 @@
     },
     {
       "id": "00131",
+      "uid": "2024-00131",
       "data": "27/11/2024",
       "anno": 2024,
       "vittima": "Crolla Sistemi S.R.L.",
@@ -5477,6 +5933,7 @@
     },
     {
       "id": "00132",
+      "uid": "2024-00132",
       "data": "27/11/2024",
       "anno": 2024,
       "vittima": "FIT-CISL Federazione Italiana Trasporti",
@@ -5489,6 +5946,7 @@
     },
     {
       "id": "00133",
+      "uid": "2024-00133",
       "data": "27/11/2024",
       "anno": 2024,
       "vittima": "Bologna FC 1909 S.P.A.",
@@ -5501,6 +5959,7 @@
     },
     {
       "id": "00134",
+      "uid": "2024-00134",
       "data": "29/11/2024",
       "anno": 2024,
       "vittima": "Coopbox Group S.P.A.",
@@ -5513,6 +5972,7 @@
     },
     {
       "id": "00135",
+      "uid": "2024-00135",
       "data": "30/11/2024",
       "anno": 2024,
       "vittima": "San Siro Stadium",
@@ -5525,6 +5985,7 @@
     },
     {
       "id": "00136",
+      "uid": "2024-00136",
       "data": "03/12/2024",
       "anno": 2024,
       "vittima": "Trafilerie Alluminio Alexia S.P.A.",
@@ -5537,6 +5998,7 @@
     },
     {
       "id": "00137",
+      "uid": "2024-00137",
       "data": "03/12/2024",
       "anno": 2024,
       "vittima": "Giorgio Visconti S.P.A.",
@@ -5549,6 +6011,7 @@
     },
     {
       "id": "00138",
+      "uid": "2024-00138",
       "data": "04/12/2024",
       "anno": 2024,
       "vittima": "NIER Ingegneria S.P.A.",
@@ -5561,6 +6024,7 @@
     },
     {
       "id": "00139",
+      "uid": "2024-00139",
       "data": "04/12/2024",
       "anno": 2024,
       "vittima": "SNATT Logistica S.P.A.",
@@ -5573,6 +6037,7 @@
     },
     {
       "id": "00140",
+      "uid": "2024-00140",
       "data": "07/12/2024",
       "anno": 2024,
       "vittima": "CO-VER Power Technology S.P.A.",
@@ -5585,6 +6050,7 @@
     },
     {
       "id": "00141",
+      "uid": "2024-00141",
       "data": "11/12/2024",
       "anno": 2024,
       "vittima": "Renée Blanche",
@@ -5597,6 +6063,7 @@
     },
     {
       "id": "00142",
+      "uid": "2024-00142",
       "data": "16/12/2024",
       "anno": 2024,
       "vittima": "Base Isapis S.R.L.",
@@ -5609,6 +6076,7 @@
     },
     {
       "id": "00143",
+      "uid": "2024-00143",
       "data": "18/12/2024",
       "anno": 2024,
       "vittima": "Grimaldi Alliance",
@@ -5621,6 +6089,7 @@
     },
     {
       "id": "00144",
+      "uid": "2024-00144",
       "data": "28/12/2024",
       "anno": 2024,
       "vittima": "Ire-omba S.P.A.",
@@ -5633,6 +6102,7 @@
     },
     {
       "id": "00145",
+      "uid": "2025-00145",
       "data": "07/01/2025",
       "anno": 2025,
       "vittima": "Ascom S.P.A.",
@@ -5645,6 +6115,7 @@
     },
     {
       "id": "00146",
+      "uid": "2025-00146",
       "data": "11/01/2025",
       "anno": 2025,
       "vittima": "Corob S.P.A.",
@@ -5657,6 +6128,7 @@
     },
     {
       "id": "00147",
+      "uid": "2025-00147",
       "data": "13/01/2025",
       "anno": 2025,
       "vittima": "Conad Soc. Coop.",
@@ -5669,6 +6141,7 @@
     },
     {
       "id": "00148",
+      "uid": "2025-00148",
       "data": "14/01/2025",
       "anno": 2025,
       "vittima": "Boart & Wire S.R.L.",
@@ -5681,6 +6154,7 @@
     },
     {
       "id": "00149",
+      "uid": "2025-00149",
       "data": "16/01/2025",
       "anno": 2025,
       "vittima": "BSE Group S.R.L.",
@@ -5693,6 +6167,7 @@
     },
     {
       "id": "00150",
+      "uid": "2025-00150",
       "data": "16/01/2025",
       "anno": 2025,
       "vittima": "Volt Infrastructure S.R.L.",
@@ -5705,6 +6180,7 @@
     },
     {
       "id": "00151",
+      "uid": "2025-00151",
       "data": "17/01/2025",
       "anno": 2025,
       "vittima": "Lynx S.P.A.",
@@ -5717,6 +6193,7 @@
     },
     {
       "id": "00152",
+      "uid": "2025-00152",
       "data": "17/01/2025",
       "anno": 2025,
       "vittima": "Divimast S.R.L.",
@@ -5729,6 +6206,7 @@
     },
     {
       "id": "00153",
+      "uid": "2025-00153",
       "data": "21/01/2025",
       "anno": 2025,
       "vittima": "ge*******.com",
@@ -5741,6 +6219,7 @@
     },
     {
       "id": "00154",
+      "uid": "2025-00154",
       "data": "24/01/2025",
       "anno": 2025,
       "vittima": "Eltek Group S.P.A.",
@@ -5753,6 +6232,7 @@
     },
     {
       "id": "00155",
+      "uid": "2025-00155",
       "data": "29/01/2025",
       "anno": 2025,
       "vittima": "Studio Dati Aziendali S.A.S.",
@@ -5765,6 +6245,7 @@
     },
     {
       "id": "00156",
+      "uid": "2025-00156",
       "data": "31/01/2025",
       "anno": 2025,
       "vittima": "Akran Intellectual Property S.R.L.",
@@ -5777,6 +6258,7 @@
     },
     {
       "id": "00157",
+      "uid": "2025-00157",
       "data": "01/02/2025",
       "anno": 2025,
       "vittima": "Gattelli S.P.A.",
@@ -5789,6 +6271,7 @@
     },
     {
       "id": "00158",
+      "uid": "2025-00158",
       "data": "03/02/2025",
       "anno": 2025,
       "vittima": "Gruppo Zaccaria EdilZeta S.P.A.",
@@ -5801,6 +6284,7 @@
     },
     {
       "id": "00159",
+      "uid": "2025-00159",
       "data": "06/02/2025",
       "anno": 2025,
       "vittima": "DIEM Università di Salerno",
@@ -5813,6 +6297,7 @@
     },
     {
       "id": "00160",
+      "uid": "2025-00160",
       "data": "11/02/2025",
       "anno": 2025,
       "vittima": "I.B.G S.P.A.",
@@ -5825,6 +6310,7 @@
     },
     {
       "id": "00161",
+      "uid": "2025-00161",
       "data": "12/02/2025",
       "anno": 2025,
       "vittima": "INGV Istituto Nazionale di Geofisica e Vulcanologia",
@@ -5837,6 +6323,7 @@
     },
     {
       "id": "00162",
+      "uid": "2025-00162",
       "data": "13/02/2025",
       "anno": 2025,
       "vittima": "Rotorsim S.R.L. (CAE) - (Leonardo S.P.A.)",
@@ -5849,6 +6336,7 @@
     },
     {
       "id": "00163",
+      "uid": "2025-00163",
       "data": "14/02/2025",
       "anno": 2025,
       "vittima": "Concessioni Autostradali Lombarde S.p.A.",
@@ -5861,6 +6349,7 @@
     },
     {
       "id": "00164",
+      "uid": "2025-00164",
       "data": "17/02/2025",
       "anno": 2025,
       "vittima": "Cosmed S.R.L.",
@@ -5873,6 +6362,7 @@
     },
     {
       "id": "00165",
+      "uid": "2025-00165",
       "data": "20/02/2025",
       "anno": 2025,
       "vittima": "SELT S.R.L. (Aerospace & Defence)",
@@ -5885,6 +6375,7 @@
     },
     {
       "id": "00166",
+      "uid": "2025-00166",
       "data": "24/02/2025",
       "anno": 2025,
       "vittima": "Everel Group S.p.A.",
@@ -5897,6 +6388,7 @@
     },
     {
       "id": "00167",
+      "uid": "2025-00167",
       "data": "24/02/2025",
       "anno": 2025,
       "vittima": "Tesi Square S.P.A.",
@@ -5909,6 +6401,7 @@
     },
     {
       "id": "00168",
+      "uid": "2025-00168",
       "data": "02/03/2025",
       "anno": 2025,
       "vittima": "Cogesi S.R.L.",
@@ -5921,6 +6414,7 @@
     },
     {
       "id": "00169",
+      "uid": "2025-00169",
       "data": "04/03/2025",
       "anno": 2025,
       "vittima": "Fantin Group",
@@ -5933,6 +6427,7 @@
     },
     {
       "id": "00170",
+      "uid": "2025-00170",
       "data": "05/03/2025",
       "anno": 2025,
       "vittima": "Piuadrenalina",
@@ -5945,6 +6440,7 @@
     },
     {
       "id": "00171",
+      "uid": "2025-00171",
       "data": "06/03/2025",
       "anno": 2025,
       "vittima": "Engicam S.R.L.",
@@ -5957,6 +6453,7 @@
     },
     {
       "id": "00172",
+      "uid": "2025-00172",
       "data": "06/03/2025",
       "anno": 2025,
       "vittima": "Bizcode S.R.L.",
@@ -5969,6 +6466,7 @@
     },
     {
       "id": "00173",
+      "uid": "2025-00173",
       "data": "06/03/2025",
       "anno": 2025,
       "vittima": "Fragola S.p.A",
@@ -5981,6 +6479,7 @@
     },
     {
       "id": "00174",
+      "uid": "2025-00174",
       "data": "11/03/2025",
       "anno": 2025,
       "vittima": "Target senza nome - Italy (42 GB)",
@@ -5993,6 +6492,7 @@
     },
     {
       "id": "00175",
+      "uid": "2025-00175",
       "data": "11/03/2025",
       "anno": 2025,
       "vittima": "Sirius S.R.L.",
@@ -6005,6 +6505,7 @@
     },
     {
       "id": "00176",
+      "uid": "2025-00176",
       "data": "14/03/2025",
       "anno": 2025,
       "vittima": "Tryon S.R.L.",
@@ -6017,6 +6518,7 @@
     },
     {
       "id": "00177",
+      "uid": "2025-00177",
       "data": "15/03/2025",
       "anno": 2025,
       "vittima": "Casale del Giglio Società Agricola S.R.L.",
@@ -6029,6 +6531,7 @@
     },
     {
       "id": "00178",
+      "uid": "2025-00178",
       "data": "16/03/2025",
       "anno": 2025,
       "vittima": "Terre Cortesi Moncaro Soc. Coop.",
@@ -6041,6 +6544,7 @@
     },
     {
       "id": "00179",
+      "uid": "2025-00179",
       "data": "16/03/2025",
       "anno": 2025,
       "vittima": "MESS Sales S.R.L.",
@@ -6053,6 +6557,7 @@
     },
     {
       "id": "00180",
+      "uid": "2025-00180",
       "data": "24/03/2025",
       "anno": 2025,
       "vittima": "Solid World Group S.P.A.",
@@ -6065,6 +6570,7 @@
     },
     {
       "id": "00181",
+      "uid": "2025-00181",
       "data": "24/03/2025",
       "anno": 2025,
       "vittima": "Studio Marco Vallone",
@@ -6077,6 +6583,7 @@
     },
     {
       "id": "00182",
+      "uid": "2025-00182",
       "data": "24/03/2025",
       "anno": 2025,
       "vittima": "Exemplar S.R.L.",
@@ -6089,6 +6596,7 @@
     },
     {
       "id": "00183",
+      "uid": "2025-00183",
       "data": "25/03/2025",
       "anno": 2025,
       "vittima": "Bio-Clima Service S.R.L.",
@@ -6101,6 +6609,7 @@
     },
     {
       "id": "00184",
+      "uid": "2025-00184",
       "data": "28/03/2025",
       "anno": 2025,
       "vittima": "Bassi Gianfranco S.R.L.",
@@ -6113,6 +6622,7 @@
     },
     {
       "id": "00185",
+      "uid": "2025-00185",
       "data": "29/03/2025",
       "anno": 2025,
       "vittima": "Geass S.R.L.",
@@ -6125,6 +6635,7 @@
     },
     {
       "id": "00186",
+      "uid": "2025-00186",
       "data": "30/03/2025",
       "anno": 2025,
       "vittima": "OMCI S.P.A.",
@@ -6137,6 +6648,7 @@
     },
     {
       "id": "00187",
+      "uid": "2025-00187",
       "data": "02/04/2025",
       "anno": 2025,
       "vittima": "Grandi Molini Italiani S.P.A.",
@@ -6149,6 +6661,7 @@
     },
     {
       "id": "00188",
+      "uid": "2025-00188",
       "data": "02/04/2025",
       "anno": 2025,
       "vittima": "Prima Power (Prima Industrie) S.P.A.",
@@ -6161,6 +6674,7 @@
     },
     {
       "id": "00189",
+      "uid": "2025-00189",
       "data": "04/04/2025",
       "anno": 2025,
       "vittima": "Sistel S.R.L.",
@@ -6173,6 +6687,7 @@
     },
     {
       "id": "00190",
+      "uid": "2025-00190",
       "data": "07/04/2025",
       "anno": 2025,
       "vittima": "TIME S.R.L.",
@@ -6185,6 +6700,7 @@
     },
     {
       "id": "00191",
+      "uid": "2025-00191",
       "data": "07/04/2025",
       "anno": 2025,
       "vittima": "Asolo Dolce S.P.A.",
@@ -6197,6 +6713,7 @@
     },
     {
       "id": "00192",
+      "uid": "2025-00192",
       "data": "07/04/2025",
       "anno": 2025,
       "vittima": "Telecontrol Vigilanza S.R.L.",
@@ -6209,6 +6726,7 @@
     },
     {
       "id": "00193",
+      "uid": "2025-00193",
       "data": "07/04/2025",
       "anno": 2025,
       "vittima": "Baucenter S.N.C.",
@@ -6221,6 +6739,7 @@
     },
     {
       "id": "00194",
+      "uid": "2025-00194",
       "data": "08/04/2025",
       "anno": 2025,
       "vittima": "Gruppo C.R S.P.A.",
@@ -6233,6 +6752,7 @@
     },
     {
       "id": "00195",
+      "uid": "2025-00195",
       "data": "13/04/2025",
       "anno": 2025,
       "vittima": "Service Trade S.P.A.",
@@ -6245,6 +6765,7 @@
     },
     {
       "id": "00196",
+      "uid": "2025-00196",
       "data": "16/04/2025",
       "anno": 2025,
       "vittima": "Lamberti S.P.A.",
@@ -6257,6 +6778,7 @@
     },
     {
       "id": "00197",
+      "uid": "2025-00197",
       "data": "16/04/2025",
       "anno": 2025,
       "vittima": "Govoni Giuseppe e Daniele S.A.S.",
@@ -6269,6 +6791,7 @@
     },
     {
       "id": "00198",
+      "uid": "2025-00198",
       "data": "17/04/2025",
       "anno": 2025,
       "vittima": "TRALFO S.R.L.Trasporti e Spedizioni",
@@ -6281,6 +6804,7 @@
     },
     {
       "id": "00199",
+      "uid": "2025-00199",
       "data": "21/04/2025",
       "anno": 2025,
       "vittima": "Bindi S.P.A.",
@@ -6293,6 +6817,7 @@
     },
     {
       "id": "00200",
+      "uid": "2025-00200",
       "data": "21/04/2025",
       "anno": 2025,
       "vittima": "Tutto Per L’Ufficio S.R.L.",
@@ -6305,6 +6830,7 @@
     },
     {
       "id": "00201",
+      "uid": "2025-00201",
       "data": "23/04/2025",
       "anno": 2025,
       "vittima": "Farmo Res S.R.L.",
@@ -6317,6 +6843,7 @@
     },
     {
       "id": "00202",
+      "uid": "2025-00202",
       "data": "23/04/2025",
       "anno": 2025,
       "vittima": "Lemi Group S.R.L.",
@@ -6329,6 +6856,7 @@
     },
     {
       "id": "00203",
+      "uid": "2025-00203",
       "data": "26/04/2025",
       "anno": 2025,
       "vittima": "MDB S.R.L.",
@@ -6341,6 +6869,7 @@
     },
     {
       "id": "00204",
+      "uid": "2025-00204",
       "data": "27/04/2025",
       "anno": 2025,
       "vittima": "**********li.com",
@@ -6353,6 +6882,7 @@
     },
     {
       "id": "00205",
+      "uid": "2025-00205",
       "data": "27/04/2025",
       "anno": 2025,
       "vittima": "KLINGER Italy S.R.L.",
@@ -6365,6 +6895,7 @@
     },
     {
       "id": "00206",
+      "uid": "2025-00206",
       "data": "30/04/2025",
       "anno": 2025,
       "vittima": "DFL S.R.L. (Distribuzione Ferramenta Lamura)",
@@ -6377,6 +6908,7 @@
     },
     {
       "id": "00207",
+      "uid": "2025-00207",
       "data": "01/05/2025",
       "anno": 2025,
       "vittima": "Studio Vaiani Commercialisti",
@@ -6389,6 +6921,7 @@
     },
     {
       "id": "00208",
+      "uid": "2025-00208",
       "data": "04/05/2025",
       "anno": 2025,
       "vittima": "LUBIAM Moda per L’Uomo S.P.A.",
@@ -6401,6 +6934,7 @@
     },
     {
       "id": "00209",
+      "uid": "2025-00209",
       "data": "08/05/2025",
       "anno": 2025,
       "vittima": "T.consulT",
@@ -6413,6 +6947,7 @@
     },
     {
       "id": "00210",
+      "uid": "2025-00210",
       "data": "10/05/2025",
       "anno": 2025,
       "vittima": "Comune di Pisa",
@@ -6425,6 +6960,7 @@
     },
     {
       "id": "00211",
+      "uid": "2025-00211",
       "data": "20/05/2025",
       "anno": 2025,
       "vittima": "STIGA S.P.A.",
@@ -6437,6 +6973,7 @@
     },
     {
       "id": "00212",
+      "uid": "2025-00212",
       "data": "26/05/2025",
       "anno": 2025,
       "vittima": "D.M. Barone S.P.A.",
@@ -6449,6 +6986,7 @@
     },
     {
       "id": "00213",
+      "uid": "2025-00213",
       "data": "26/05/2025",
       "anno": 2025,
       "vittima": "Antea Luce S.R.L.",
@@ -6461,6 +6999,7 @@
     },
     {
       "id": "00214",
+      "uid": "2025-00214",
       "data": "26/05/2025",
       "anno": 2025,
       "vittima": "Novaria S.R.L.",
@@ -6473,6 +7012,7 @@
     },
     {
       "id": "00215",
+      "uid": "2025-00215",
       "data": "26/05/2025",
       "anno": 2025,
       "vittima": "Sama S.R.L.",
@@ -6485,6 +7025,7 @@
     },
     {
       "id": "00216",
+      "uid": "2025-00216",
       "data": "27/05/2025",
       "anno": 2025,
       "vittima": "Promosfera S.R.L.",
@@ -6497,6 +7038,7 @@
     },
     {
       "id": "00217",
+      "uid": "2025-00217",
       "data": "27/05/2025",
       "anno": 2025,
       "vittima": "Qualitas Commercialisti Associati",
@@ -6509,6 +7051,7 @@
     },
     {
       "id": "00218",
+      "uid": "2025-00218",
       "data": "29/05/2025",
       "anno": 2025,
       "vittima": "Termignoni S.P.A.",
@@ -6521,6 +7064,7 @@
     },
     {
       "id": "00219",
+      "uid": "2025-00219",
       "data": "29/05/2025",
       "anno": 2025,
       "vittima": "Alliance Healthcare Italia S.P.A.",
@@ -6533,6 +7077,7 @@
     },
     {
       "id": "00220",
+      "uid": "2025-00220",
       "data": "01/06/2025",
       "anno": 2025,
       "vittima": "PPM Industries S.P.A.",
@@ -6545,6 +7090,7 @@
     },
     {
       "id": "00221",
+      "uid": "2025-00221",
       "data": "05/06/2025",
       "anno": 2025,
       "vittima": "RECYCLA S.P.A.",
@@ -6557,6 +7103,7 @@
     },
     {
       "id": "00222",
+      "uid": "2025-00222",
       "data": "06/06/2025",
       "anno": 2025,
       "vittima": "Farmacisti Più Rinaldi S.P.A.",
@@ -6569,6 +7116,7 @@
     },
     {
       "id": "00223",
+      "uid": "2025-00223",
       "data": "09/06/2025",
       "anno": 2025,
       "vittima": "Girva International Broker S.R.L.",
@@ -6581,6 +7129,7 @@
     },
     {
       "id": "00224",
+      "uid": "2025-00224",
       "data": "09/06/2025",
       "anno": 2025,
       "vittima": "Dugoni Facility Management S.C.R.L. ",
@@ -6593,6 +7142,7 @@
     },
     {
       "id": "00225",
+      "uid": "2025-00225",
       "data": "11/06/2025",
       "anno": 2025,
       "vittima": "BioAlleva S.R.L.",
@@ -6605,6 +7155,7 @@
     },
     {
       "id": "00226",
+      "uid": "2025-00226",
       "data": "19/06/2025",
       "anno": 2025,
       "vittima": "Susta S.R.L.",
@@ -6617,6 +7168,7 @@
     },
     {
       "id": "00227",
+      "uid": "2025-00227",
       "data": "23/06/2025",
       "anno": 2025,
       "vittima": "Fratellanza Popolare Valle del Mugnone Caldine",
@@ -6629,6 +7181,7 @@
     },
     {
       "id": "00228",
+      "uid": "2025-00228",
       "data": "26/06/2025",
       "anno": 2025,
       "vittima": "Studio Verna Società Professionale",
@@ -6641,6 +7194,7 @@
     },
     {
       "id": "00229",
+      "uid": "2025-00229",
       "data": "29/06/2025",
       "anno": 2025,
       "vittima": "Giovanni Montagna",
@@ -6653,6 +7207,7 @@
     },
     {
       "id": "00230",
+      "uid": "2025-00230",
       "data": "30/06/2025",
       "anno": 2025,
       "vittima": "Meleam (Medicina Lavoro e Ambiente) S.P.A.",
@@ -6665,6 +7220,7 @@
     },
     {
       "id": "00231",
+      "uid": "2025-00231",
       "data": "04/07/2025",
       "anno": 2025,
       "vittima": "Studio Associato Notai Viggiani Bullone Girardi",
@@ -6677,6 +7233,7 @@
     },
     {
       "id": "00232",
+      "uid": "2025-00232",
       "data": "07/07/2025",
       "anno": 2025,
       "vittima": "Silent Gliss Italia S.R.L.",
@@ -6689,6 +7246,7 @@
     },
     {
       "id": "00233",
+      "uid": "2025-00233",
       "data": "07/07/2025",
       "anno": 2025,
       "vittima": "Rhea Vendors Group S.P.A.",
@@ -6701,6 +7259,7 @@
     },
     {
       "id": "00234",
+      "uid": "2025-00234",
       "data": "07/07/2025",
       "anno": 2025,
       "vittima": "Ridewill S.R.L.",
@@ -6713,6 +7272,7 @@
     },
     {
       "id": "00235",
+      "uid": "2025-00235",
       "data": "08/07/2025",
       "anno": 2025,
       "vittima": "Volpato Industrie S.P.A.",
@@ -6725,6 +7285,7 @@
     },
     {
       "id": "00236",
+      "uid": "2025-00236",
       "data": "09/07/2025",
       "anno": 2025,
       "vittima": "Confartigianato Imprese Cuneo",
@@ -6737,6 +7298,7 @@
     },
     {
       "id": "00237",
+      "uid": "2025-00237",
       "data": "10/07/2025",
       "anno": 2025,
       "vittima": "Nactarome S.P.A.",
@@ -6749,6 +7311,7 @@
     },
     {
       "id": "00238",
+      "uid": "2025-00238",
       "data": "10/07/2025",
       "anno": 2025,
       "vittima": "WispOne S.R.L.",
@@ -6761,6 +7324,7 @@
     },
     {
       "id": "00239",
+      "uid": "2025-00239",
       "data": "10/07/2025",
       "anno": 2025,
       "vittima": "Consorzio di Bonifica Adige Po",
@@ -6773,6 +7337,7 @@
     },
     {
       "id": "00240",
+      "uid": "2025-00240",
       "data": "10/07/2025",
       "anno": 2025,
       "vittima": "STE Energy S.R.L.",
@@ -6785,6 +7350,7 @@
     },
     {
       "id": "00241",
+      "uid": "2025-00241",
       "data": "15/07/2025",
       "anno": 2025,
       "vittima": "STUDIO_C - Consulenza e servizi informatici",
@@ -6797,6 +7363,7 @@
     },
     {
       "id": "00242",
+      "uid": "2025-00242",
       "data": "15/07/2025",
       "anno": 2025,
       "vittima": "Mazzoleni Trafilerie Bergamasche S.P.A.",
@@ -6809,6 +7376,7 @@
     },
     {
       "id": "00243",
+      "uid": "2025-00243",
       "data": "15/07/2025",
       "anno": 2025,
       "vittima": "VM Racing di Valdo Matteo",
@@ -6821,6 +7389,7 @@
     },
     {
       "id": "00244",
+      "uid": "2025-00244",
       "data": "16/07/2025",
       "anno": 2025,
       "vittima": "Accademia S.R.L.",
@@ -6833,6 +7402,7 @@
     },
     {
       "id": "00245",
+      "uid": "2025-00245",
       "data": "16/07/2025",
       "anno": 2025,
       "vittima": "Larimart S.P.A.",
@@ -6845,6 +7415,7 @@
     },
     {
       "id": "00246",
+      "uid": "2025-00246",
       "data": "16/07/2025",
       "anno": 2025,
       "vittima": "Acetificio Andrea Milano S.R.L.",
@@ -6857,6 +7428,7 @@
     },
     {
       "id": "00247",
+      "uid": "2025-00247",
       "data": "21/07/2025",
       "anno": 2025,
       "vittima": "Studio Associato Callatroni Bianchi",
@@ -6869,6 +7441,7 @@
     },
     {
       "id": "00248",
+      "uid": "2025-00248",
       "data": "24/07/2025",
       "anno": 2025,
       "vittima": "Fondazione La Biennale di Venezia",
@@ -6881,6 +7454,7 @@
     },
     {
       "id": "00249",
+      "uid": "2025-00249",
       "data": "25/07/2025",
       "anno": 2025,
       "vittima": "La Favorita S.R.L.",
@@ -6893,6 +7467,7 @@
     },
     {
       "id": "00250",
+      "uid": "2025-00250",
       "data": "26/07/2025",
       "anno": 2025,
       "vittima": "RTC Rete Toscana Classica",
@@ -6905,6 +7480,7 @@
     },
     {
       "id": "00251",
+      "uid": "2025-00251",
       "data": "28/07/2025",
       "anno": 2025,
       "vittima": "ACEA S.P.A.",
@@ -6917,6 +7493,7 @@
     },
     {
       "id": "00252",
+      "uid": "2025-00252",
       "data": "30/07/2025",
       "anno": 2025,
       "vittima": "Restiani S.P.A.",
@@ -6929,6 +7506,7 @@
     },
     {
       "id": "00253",
+      "uid": "2025-00253",
       "data": "31/07/2025",
       "anno": 2025,
       "vittima": "Framon S.p.A.",
@@ -6941,6 +7519,7 @@
     },
     {
       "id": "00254",
+      "uid": "2025-00254",
       "data": "02/08/2025",
       "anno": 2025,
       "vittima": "One Gold S.R.L.",
@@ -6953,6 +7532,7 @@
     },
     {
       "id": "00255",
+      "uid": "2025-00255",
       "data": "07/08/2025",
       "anno": 2025,
       "vittima": "Triveneta Vetro",
@@ -6965,6 +7545,7 @@
     },
     {
       "id": "00256",
+      "uid": "2025-00256",
       "data": "08/08/2025",
       "anno": 2025,
       "vittima": "Admiral Gaming Network",
@@ -6977,6 +7558,7 @@
     },
     {
       "id": "00257",
+      "uid": "2025-00257",
       "data": "09/08/2025",
       "anno": 2025,
       "vittima": "Viking Automation",
@@ -6989,6 +7571,7 @@
     },
     {
       "id": "00258",
+      "uid": "2025-00258",
       "data": "10/08/2025",
       "anno": 2025,
       "vittima": "Alascom S.R.L.",
@@ -7001,6 +7584,7 @@
     },
     {
       "id": "00259",
+      "uid": "2025-00259",
       "data": "11/08/2025",
       "anno": 2025,
       "vittima": "Speedlogistik",
@@ -7013,6 +7597,7 @@
     },
     {
       "id": "00260",
+      "uid": "2025-00260",
       "data": "14/08/2025",
       "anno": 2025,
       "vittima": "LIA Liberi Imprenditori Associati",
@@ -7025,6 +7610,7 @@
     },
     {
       "id": "00261",
+      "uid": "2025-00261",
       "data": "14/08/2025",
       "anno": 2025,
       "vittima": "Studio Legale Casali Angeleri Gentilini Avvocati Associati",
@@ -7037,6 +7623,7 @@
     },
     {
       "id": "00262",
+      "uid": "2025-00262",
       "data": "15/08/2025",
       "anno": 2025,
       "vittima": "Maselli Misure S.P.A.",
@@ -7049,6 +7636,7 @@
     },
     {
       "id": "00263",
+      "uid": "2025-00263",
       "data": "20/08/2025",
       "anno": 2025,
       "vittima": "IDS Ingegneria Dei Sistemi S.P.A.",
@@ -7061,6 +7649,7 @@
     },
     {
       "id": "00264",
+      "uid": "2025-00264",
       "data": "23/08/2025",
       "anno": 2025,
       "vittima": "PPI & Partners",
@@ -7073,6 +7662,7 @@
     },
     {
       "id": "00265",
+      "uid": "2025-00265",
       "data": "23/08/2025",
       "anno": 2025,
       "vittima": "Eco Demolizioni S.R.L.",
@@ -7085,6 +7675,7 @@
     },
     {
       "id": "00266",
+      "uid": "2025-00266",
       "data": "27/08/2025",
       "anno": 2025,
       "vittima": "Inox Laghi S.R.L.",
@@ -7097,6 +7688,7 @@
     },
     {
       "id": "00267",
+      "uid": "2025-00267",
       "data": "29/08/2025",
       "anno": 2025,
       "vittima": "Zanetti S.R.L.",
@@ -7109,6 +7701,7 @@
     },
     {
       "id": "00268",
+      "uid": "2025-00268",
       "data": "02/09/2025",
       "anno": 2025,
       "vittima": "Cordeiro Guerra & Associati",
@@ -7121,6 +7714,7 @@
     },
     {
       "id": "00269",
+      "uid": "2025-00269",
       "data": "15/09/2025",
       "anno": 2025,
       "vittima": "CBR S.R.L.",
@@ -7133,6 +7727,7 @@
     },
     {
       "id": "00270",
+      "uid": "2025-00270",
       "data": "15/09/2025",
       "anno": 2025,
       "vittima": "Studio Legale MFO Italia",
@@ -7145,6 +7740,7 @@
     },
     {
       "id": "00271",
+      "uid": "2025-00271",
       "data": "15/09/2025",
       "anno": 2025,
       "vittima": "Key 4 Energy S.R.L",
@@ -7157,6 +7753,7 @@
     },
     {
       "id": "00272",
+      "uid": "2025-00272",
       "data": "15/09/2025",
       "anno": 2025,
       "vittima": "Studio Legale Tisot Iuris",
@@ -7169,6 +7766,7 @@
     },
     {
       "id": "00273",
+      "uid": "2025-00273",
       "data": "15/09/2025",
       "anno": 2025,
       "vittima": "Professional Trust Company S.P.A.",
@@ -7181,6 +7779,7 @@
     },
     {
       "id": "00274",
+      "uid": "2025-00274",
       "data": "17/09/2025",
       "anno": 2025,
       "vittima": "Pieffe Auto Prezioso Group S.R.L.",
@@ -7193,6 +7792,7 @@
     },
     {
       "id": "00275",
+      "uid": "2025-00275",
       "data": "18/09/2025",
       "anno": 2025,
       "vittima": "Generali Assicurazioni ",
@@ -7205,6 +7805,7 @@
     },
     {
       "id": "00276",
+      "uid": "2025-00276",
       "data": "25/09/2025",
       "anno": 2025,
       "vittima": "Speri S.P.A.",
@@ -7217,6 +7818,7 @@
     },
     {
       "id": "00277",
+      "uid": "2025-00277",
       "data": "08/10/2025",
       "anno": 2025,
       "vittima": "Tecnomarket",
@@ -7229,6 +7831,7 @@
     },
     {
       "id": "00278",
+      "uid": "2025-00278",
       "data": "12/10/2025",
       "anno": 2025,
       "vittima": "Valtorta - Raising S.R.L.",
@@ -7241,6 +7844,7 @@
     },
     {
       "id": "00279",
+      "uid": "2025-00279",
       "data": "14/10/2025",
       "anno": 2025,
       "vittima": "ICET Studios S.R.L.",
@@ -7253,6 +7857,7 @@
     },
     {
       "id": "00280",
+      "uid": "2025-00280",
       "data": "14/10/2025",
       "anno": 2025,
       "vittima": "Autorotor S.R.L.",
@@ -7265,6 +7870,7 @@
     },
     {
       "id": "00281",
+      "uid": "2025-00281",
       "data": "20/10/2025",
       "anno": 2025,
       "vittima": "Imagicle S.P.A.",
@@ -7277,6 +7883,7 @@
     },
     {
       "id": "00282",
+      "uid": "2025-00282",
       "data": "21/10/2025",
       "anno": 2025,
       "vittima": "Microdevice S.R.L.",
@@ -7289,6 +7896,7 @@
     },
     {
       "id": "00283",
+      "uid": "2025-00283",
       "data": "25/10/2025",
       "anno": 2025,
       "vittima": "CEF Cooperativa Esercenti Farmacia S.C.R.L.",
@@ -7301,6 +7909,7 @@
     },
     {
       "id": "00284",
+      "uid": "2025-00284",
       "data": "05/11/2025",
       "anno": 2025,
       "vittima": "Francehopital",
@@ -7313,6 +7922,7 @@
     },
     {
       "id": "00285",
+      "uid": "2025-00285",
       "data": "07/11/2025",
       "anno": 2025,
       "vittima": "Studio Corvo Parma",
@@ -7325,6 +7935,7 @@
     },
     {
       "id": "00286",
+      "uid": "2025-00286",
       "data": "08/11/2025",
       "anno": 2025,
       "vittima": "Ponzini S.P.A.",
@@ -7337,6 +7948,7 @@
     },
     {
       "id": "00287",
+      "uid": "2025-00287",
       "data": "10/11/2025",
       "anno": 2025,
       "vittima": "SIAD S.P.A.",
@@ -7349,6 +7961,7 @@
     },
     {
       "id": "00288",
+      "uid": "2025-00288",
       "data": "12/11/2025",
       "anno": 2025,
       "vittima": "Fulgar S.P.A.",
@@ -7361,6 +7974,7 @@
     },
     {
       "id": "00289",
+      "uid": "2025-00289",
       "data": "12/11/2025",
       "anno": 2025,
       "vittima": "Galileo S.R.L.",
@@ -7373,6 +7987,7 @@
     },
     {
       "id": "00290",
+      "uid": "2025-00290",
       "data": "13/11/2025",
       "anno": 2025,
       "vittima": "Viabizzuno S.P.A.",
@@ -7385,6 +8000,7 @@
     },
     {
       "id": "00291",
+      "uid": "2025-00291",
       "data": "15/11/2025",
       "anno": 2025,
       "vittima": "FREEDL Group S.R.L.",
@@ -7397,6 +8013,7 @@
     },
     {
       "id": "00292",
+      "uid": "2025-00292",
       "data": "18/11/2025",
       "anno": 2025,
       "vittima": "Istituto Comprensivo di Cavaglià",
@@ -7409,6 +8026,7 @@
     },
     {
       "id": "00293",
+      "uid": "2025-00293",
       "data": "24/11/2025",
       "anno": 2025,
       "vittima": "Talarico S.R.L.",
@@ -7421,6 +8039,7 @@
     },
     {
       "id": "00294",
+      "uid": "2025-00294",
       "data": "30/11/2025",
       "anno": 2025,
       "vittima": "ILCA Targhe S.R.L.",
@@ -7433,6 +8052,7 @@
     },
     {
       "id": "00295",
+      "uid": "2025-00295",
       "data": "30/11/2025",
       "anno": 2025,
       "vittima": "Battaglioli SR.L.",
@@ -7445,6 +8065,7 @@
     },
     {
       "id": "00296",
+      "uid": "2025-00296",
       "data": "01/12/2025",
       "anno": 2025,
       "vittima": "m*tt**ca**r**.**.it",
@@ -7457,6 +8078,7 @@
     },
     {
       "id": "00297",
+      "uid": "2025-00297",
       "data": "02/12/2025",
       "anno": 2025,
       "vittima": "Saca Industrie S.P.A.",
@@ -7469,6 +8091,7 @@
     },
     {
       "id": "00298",
+      "uid": "2025-00298",
       "data": "06/12/2025",
       "anno": 2025,
       "vittima": "Camomilla",
@@ -7481,6 +8104,7 @@
     },
     {
       "id": "00299",
+      "uid": "2025-00299",
       "data": "07/12/2025",
       "anno": 2025,
       "vittima": "Milano Ristorazione S.P.A. ",
@@ -7493,6 +8117,7 @@
     },
     {
       "id": "00300",
+      "uid": "2025-00300",
       "data": "07/12/2025",
       "anno": 2025,
       "vittima": "Iscot Italia S.P.A.",
@@ -7505,6 +8130,7 @@
     },
     {
       "id": "00301",
+      "uid": "2025-00301",
       "data": "07/12/2025",
       "anno": 2025,
       "vittima": "Comune di Balmuccia",
@@ -7517,6 +8143,7 @@
     },
     {
       "id": "00302",
+      "uid": "2025-00302",
       "data": "10/12/2025",
       "anno": 2025,
       "vittima": "CDF Capuano Distribuzione Fresco",
@@ -7529,6 +8156,7 @@
     },
     {
       "id": "00303",
+      "uid": "2025-00303",
       "data": "15/12/2025",
       "anno": 2025,
       "vittima": "Studio DGP Dottori Commercialisti ",
@@ -7541,6 +8169,7 @@
     },
     {
       "id": "00304",
+      "uid": "2025-00304",
       "data": "16/12/2025",
       "anno": 2025,
       "vittima": "ELC Electroconsult S.P.A.",
@@ -7553,6 +8182,7 @@
     },
     {
       "id": "00305",
+      "uid": "2025-00305",
       "data": "16/12/2025",
       "anno": 2025,
       "vittima": "Aircond S.R.L.",
@@ -7565,6 +8195,7 @@
     },
     {
       "id": "00306",
+      "uid": "2025-00306",
       "data": "18/12/2025",
       "anno": 2025,
       "vittima": "Fhiaba S.R.L.",
@@ -7577,6 +8208,7 @@
     },
     {
       "id": "00307",
+      "uid": "2025-00307",
       "data": "19/12/2025",
       "anno": 2025,
       "vittima": "Callipo Group S.R.L.",
@@ -7589,6 +8221,7 @@
     },
     {
       "id": "00308",
+      "uid": "2025-00308",
       "data": "21/12/2025",
       "anno": 2025,
       "vittima": "Talarico S.R.L.",
@@ -7601,6 +8234,7 @@
     },
     {
       "id": "00309",
+      "uid": "2025-00309",
       "data": "22/12/2025",
       "anno": 2025,
       "vittima": "Callipo Group S.R.L.",
@@ -7613,6 +8247,7 @@
     },
     {
       "id": "00310",
+      "uid": "2025-00310",
       "data": "22/12/2025",
       "anno": 2025,
       "vittima": "GIV S.R.L.",
@@ -7625,6 +8260,7 @@
     },
     {
       "id": "00311",
+      "uid": "2025-00311",
       "data": "23/12/2025",
       "anno": 2025,
       "vittima": "DAI Distributori Automatici S.P.N.Q.",
@@ -7637,6 +8273,7 @@
     },
     {
       "id": "00312",
+      "uid": "2025-00312",
       "data": "26/12/2025",
       "anno": 2025,
       "vittima": "SAV Antivibranti S.R.L.",
@@ -7649,6 +8286,7 @@
     },
     {
       "id": "00313",
+      "uid": "2025-00313",
       "data": "26/12/2025",
       "anno": 2025,
       "vittima": "Veplastic S.P.A.",
@@ -7661,6 +8299,7 @@
     },
     {
       "id": "00314",
+      "uid": "2025-00314",
       "data": "27/12/2025",
       "anno": 2025,
       "vittima": "Elad S.R.L.",
@@ -7673,6 +8312,7 @@
     },
     {
       "id": "00315",
+      "uid": "2025-00315",
       "data": "28/12/2025",
       "anno": 2025,
       "vittima": "Silanos S.R.L.",
@@ -7685,6 +8325,7 @@
     },
     {
       "id": "00316",
+      "uid": "2025-00316",
       "data": "29/12/2025",
       "anno": 2025,
       "vittima": "SeacSub S.P.A.",
@@ -7697,6 +8338,7 @@
     },
     {
       "id": "00317",
+      "uid": "2026-00317",
       "data": "02/01/2026",
       "anno": 2026,
       "vittima": "CSV Group S.R.L.",
@@ -7709,6 +8351,7 @@
     },
     {
       "id": "00318",
+      "uid": "2026-00318",
       "data": "05/01/2026",
       "anno": 2026,
       "vittima": "Saplog Italia S.R.L.",
@@ -7721,6 +8364,7 @@
     },
     {
       "id": "00319",
+      "uid": "2026-00319",
       "data": "06/01/2026",
       "anno": 2026,
       "vittima": "Italgrafica Sistemi S.R.L. (Gruppo Konig Print)",
@@ -7733,6 +8377,7 @@
     },
     {
       "id": "00320",
+      "uid": "2026-00320",
       "data": "07/01/2026",
       "anno": 2026,
       "vittima": "Labeltex Group S.R.L.",
@@ -7745,6 +8390,7 @@
     },
     {
       "id": "00321",
+      "uid": "2026-00321",
       "data": "08/01/2026",
       "anno": 2026,
       "vittima": "Cressi Sub S.P.A.",
@@ -7757,6 +8403,7 @@
     },
     {
       "id": "00322",
+      "uid": "2026-00322",
       "data": "08/01/2026",
       "anno": 2026,
       "vittima": "Softlab S.P.A.",
@@ -7769,6 +8416,7 @@
     },
     {
       "id": "00323",
+      "uid": "2026-00323",
       "data": "08/01/2026",
       "anno": 2026,
       "vittima": "Mutti S.P.A.",
@@ -7781,6 +8429,7 @@
     },
     {
       "id": "00324",
+      "uid": "2026-00324",
       "data": "13/01/2026",
       "anno": 2026,
       "vittima": "STIM Group S.R.L.",
@@ -7793,6 +8442,7 @@
     },
     {
       "id": "00325",
+      "uid": "2026-00325",
       "data": "13/01/2026",
       "anno": 2026,
       "vittima": "Autorità di Sistema Portuale del Mare Adriatico Centrale",
@@ -7805,6 +8455,7 @@
     },
     {
       "id": "00326",
+      "uid": "2026-00326",
       "data": "15/01/2026",
       "anno": 2026,
       "vittima": "Depot Napoli",
@@ -7817,6 +8468,7 @@
     },
     {
       "id": "00327",
+      "uid": "2026-00327",
       "data": "17/01/2026",
       "anno": 2026,
       "vittima": "Fluorsid S.P.A.",
@@ -7829,6 +8481,7 @@
     },
     {
       "id": "00328",
+      "uid": "2026-00328",
       "data": "17/01/2026",
       "anno": 2026,
       "vittima": "Colacem S.P.A.",
@@ -7841,6 +8494,7 @@
     },
     {
       "id": "00329",
+      "uid": "2026-00329",
       "data": "19/01/2026",
       "anno": 2026,
       "vittima": "Casadei S.P.A.",
@@ -7853,6 +8507,7 @@
     },
     {
       "id": "00330",
+      "uid": "2026-00330",
       "data": "20/01/2026",
       "anno": 2026,
       "vittima": "San Carlo Gruppo Alimentare S.P.A.",
@@ -7865,6 +8520,7 @@
     },
     {
       "id": "00331",
+      "uid": "2026-00331",
       "data": "20/01/2026",
       "anno": 2026,
       "vittima": "MecMatica S.R.L.",
@@ -7877,6 +8533,7 @@
     },
     {
       "id": "00332",
+      "uid": "2026-00332",
       "data": "20/01/2026",
       "anno": 2026,
       "vittima": "Sita Sud S.R.L.",
@@ -7889,6 +8546,7 @@
     },
     {
       "id": "00333",
+      "uid": "2026-00333",
       "data": "21/01/2026",
       "anno": 2026,
       "vittima": "Frandent Group S.R.L.",
@@ -7901,6 +8559,7 @@
     },
     {
       "id": "00334",
+      "uid": "2026-00334",
       "data": "23/01/2026",
       "anno": 2026,
       "vittima": "Restart S.R.L.",
@@ -7913,6 +8572,7 @@
     },
     {
       "id": "00335",
+      "uid": "2026-00335",
       "data": "24/01/2026",
       "anno": 2026,
       "vittima": "LC Publishing Group S.P.A.",
@@ -7925,6 +8585,7 @@
     },
     {
       "id": "00336",
+      "uid": "2026-00336",
       "data": "30/01/2026",
       "anno": 2026,
       "vittima": "Augustea Holding S.P.A.",
@@ -7937,6 +8598,7 @@
     },
     {
       "id": "00337",
+      "uid": "2026-00337",
       "data": "02/02/2026",
       "anno": 2026,
       "vittima": "Comune di Battipaglia",
@@ -7949,6 +8611,7 @@
     },
     {
       "id": "00338",
+      "uid": "2026-00338",
       "data": "02/02/2026",
       "anno": 2026,
       "vittima": "Ferretti Construction S.R.L.",
@@ -7961,6 +8624,7 @@
     },
     {
       "id": "00339",
+      "uid": "2026-00339",
       "data": "02/02/2026",
       "anno": 2026,
       "vittima": "Locatelli Autoservizi S.R.L.",
@@ -7973,6 +8637,7 @@
     },
     {
       "id": "00340",
+      "uid": "2026-00340",
       "data": "05/02/2026",
       "anno": 2026,
       "vittima": "Labinf S.R.L.",
@@ -7985,6 +8650,7 @@
     },
     {
       "id": "00341",
+      "uid": "2026-00341",
       "data": "06/02/2026",
       "anno": 2026,
       "vittima": "Sofinter Group S.P.A.",
@@ -7997,6 +8663,7 @@
     },
     {
       "id": "00342",
+      "uid": "2026-00342",
       "data": "06/02/2026",
       "anno": 2026,
       "vittima": "Silvi S.R.L.",
@@ -8009,6 +8676,7 @@
     },
     {
       "id": "00343",
+      "uid": "2026-00343",
       "data": "06/02/2026",
       "anno": 2026,
       "vittima": "Parente Fireworks",
@@ -8021,6 +8689,7 @@
     },
     {
       "id": "00344",
+      "uid": "2026-00344",
       "data": "13/02/2026",
       "anno": 2026,
       "vittima": "Siem S.R.L.",
@@ -8033,6 +8702,7 @@
     },
     {
       "id": "00345",
+      "uid": "2026-00345",
       "data": "14/02/2026",
       "anno": 2026,
       "vittima": "A.T.I. S.R.L.",
@@ -8045,6 +8715,7 @@
     },
     {
       "id": "00346",
+      "uid": "2026-00346",
       "data": "14/02/2026",
       "anno": 2026,
       "vittima": "BitGo S.R.L.",
@@ -8057,6 +8728,7 @@
     },
     {
       "id": "00347",
+      "uid": "2026-00347",
       "data": "16/02/2026",
       "anno": 2026,
       "vittima": "Icat Food S.P.A.",
@@ -8069,6 +8741,7 @@
     },
     {
       "id": "00348",
+      "uid": "2026-00348",
       "data": "16/02/2026",
       "anno": 2026,
       "vittima": "Wipro Ferretto S.R.L.",
@@ -8081,6 +8754,7 @@
     },
     {
       "id": "00349",
+      "uid": "2026-00349",
       "data": "16/02/2026",
       "anno": 2026,
       "vittima": "iSMA Controlli S.P.A.",
@@ -8093,6 +8767,7 @@
     },
     {
       "id": "00350",
+      "uid": "2026-00350",
       "data": "16/02/2026",
       "anno": 2026,
       "vittima": "Casartigiani - Confederazione Autonoma Sindacati Artigiani",
@@ -8105,6 +8780,7 @@
     },
     {
       "id": "00351",
+      "uid": "2026-00351",
       "data": "17/02/2026",
       "anno": 2026,
       "vittima": "Gruppo SEAC S.P.A.",
@@ -8117,6 +8793,7 @@
     },
     {
       "id": "00352",
+      "uid": "2026-00352",
       "data": "18/02/2026",
       "anno": 2026,
       "vittima": "Fermar Group S.R.L.",
@@ -8129,6 +8806,7 @@
     },
     {
       "id": "00353",
+      "uid": "2026-00353",
       "data": "18/02/2026",
       "anno": 2026,
       "vittima": "Elgon Cosmetics (Pidielle S.P.A.)",
@@ -8141,6 +8819,7 @@
     },
     {
       "id": "00354",
+      "uid": "2026-00354",
       "data": "20/02/2026",
       "anno": 2026,
       "vittima": "Abar S.P.A.",
@@ -8153,6 +8832,7 @@
     },
     {
       "id": "00355",
+      "uid": "2026-00355",
       "data": "23/02/2026",
       "anno": 2026,
       "vittima": "Saturno Transporti S.R.L.",
@@ -8165,6 +8845,7 @@
     },
     {
       "id": "00356",
+      "uid": "2026-00356",
       "data": "24/02/2026",
       "anno": 2026,
       "vittima": "S****a (s****.it)",
@@ -8177,6 +8858,7 @@
     },
     {
       "id": "00357",
+      "uid": "2026-00357",
       "data": "25/02/2026",
       "anno": 2026,
       "vittima": "Officine Fratelli Amadori S.N.C.",
@@ -8189,6 +8871,7 @@
     },
     {
       "id": "00358",
+      "uid": "2026-00358",
       "data": "25/02/2026",
       "anno": 2026,
       "vittima": "Forcellini Ristorazione",
@@ -8201,6 +8884,7 @@
     },
     {
       "id": "00359",
+      "uid": "2026-00359",
       "data": "25/02/2026",
       "anno": 2026,
       "vittima": "CMA Robotics",
@@ -8213,6 +8897,7 @@
     },
     {
       "id": "00360",
+      "uid": "2026-00360",
       "data": "25/02/2026",
       "anno": 2026,
       "vittima": "Martec S.P.A.",
@@ -8225,6 +8910,7 @@
     },
     {
       "id": "00361",
+      "uid": "2026-00361",
       "data": "28/02/2026",
       "anno": 2026,
       "vittima": "Keliweb S.R.L.",
@@ -8237,6 +8923,7 @@
     },
     {
       "id": "00362",
+      "uid": "2026-00362",
       "data": "28/02/2026",
       "anno": 2026,
       "vittima": "Easy Servizi S.R.L.",
@@ -8249,6 +8936,7 @@
     },
     {
       "id": "00363",
+      "uid": "2026-00363",
       "data": "02/03/2026",
       "anno": 2026,
       "vittima": "Giunti Editore S.P.A.",
@@ -8261,6 +8949,7 @@
     },
     {
       "id": "00364",
+      "uid": "2026-00364",
       "data": "04/03/2026",
       "anno": 2026,
       "vittima": "Formula50",
@@ -8273,6 +8962,7 @@
     },
     {
       "id": "00365",
+      "uid": "2026-00365",
       "data": "04/03/2026",
       "anno": 2026,
       "vittima": "Paoli Dental Center",
@@ -8285,6 +8975,7 @@
     },
     {
       "id": "00366",
+      "uid": "2026-00366",
       "data": "04/03/2026",
       "anno": 2026,
       "vittima": "Eos Technology S.R.L.",
@@ -8297,6 +8988,7 @@
     },
     {
       "id": "00367",
+      "uid": "2026-00367",
       "data": "05/03/2026",
       "anno": 2026,
       "vittima": "Barbero Pietro S.P.A.",
@@ -8309,6 +9001,7 @@
     },
     {
       "id": "00368",
+      "uid": "2026-00368",
       "data": "07/03/2026",
       "anno": 2026,
       "vittima": "S.I.A. Società Italiana Alimenti S.P.A.",
@@ -8321,6 +9014,7 @@
     },
     {
       "id": "00369",
+      "uid": "2026-00369",
       "data": "09/03/2026",
       "anno": 2026,
       "vittima": "FAC S.R.L.",
@@ -8333,6 +9027,7 @@
     },
     {
       "id": "00370",
+      "uid": "2026-00370",
       "data": "09/03/2026",
       "anno": 2026,
       "vittima": "Commerfrutta Di Stancari",
@@ -8345,6 +9040,7 @@
     },
     {
       "id": "00371",
+      "uid": "2026-00371",
       "data": "10/03/2026",
       "anno": 2026,
       "vittima": "Tazzetti S.P.A.",
@@ -8357,6 +9053,7 @@
     },
     {
       "id": "00372",
+      "uid": "2026-00372",
       "data": "12/03/2026",
       "anno": 2026,
       "vittima": "Bassignani S.R.L.",
@@ -8369,6 +9066,7 @@
     },
     {
       "id": "00373",
+      "uid": "2026-00373",
       "data": "12/03/2026",
       "anno": 2026,
       "vittima": "Giaroli S.R.L.",
@@ -8381,6 +9079,7 @@
     },
     {
       "id": "00374",
+      "uid": "2026-00374",
       "data": "17/03/2026",
       "anno": 2026,
       "vittima": "Sider Center S.A.S.",
@@ -8393,6 +9092,7 @@
     },
     {
       "id": "00375",
+      "uid": "2026-00375",
       "data": "18/03/2026",
       "anno": 2026,
       "vittima": "Reflex Angelo S.P.A.",
@@ -8405,6 +9105,7 @@
     },
     {
       "id": "00376",
+      "uid": "2026-00376",
       "data": "18/03/2026",
       "anno": 2026,
       "vittima": "Arca Service Impresa Sociale Coop.",
@@ -8417,6 +9118,7 @@
     },
     {
       "id": "00377",
+      "uid": "2026-00377",
       "data": "18/03/2026",
       "anno": 2026,
       "vittima": "Flexform S.P.A.",
@@ -8429,6 +9131,7 @@
     },
     {
       "id": "00378",
+      "uid": "2026-00378",
       "data": "19/03/2026",
       "anno": 2026,
       "vittima": "Tecnocad Engineering & Design S.R.L.",
@@ -8441,6 +9144,7 @@
     },
     {
       "id": "00379",
+      "uid": "2026-00379",
       "data": "19/03/2026",
       "anno": 2026,
       "vittima": "Ariston Group S.P.A.",
@@ -8453,6 +9157,7 @@
     },
     {
       "id": "00380",
+      "uid": "2026-00380",
       "data": "20/03/2026",
       "anno": 2026,
       "vittima": "Agencavi S.R.L.",
@@ -8465,6 +9170,7 @@
     },
     {
       "id": "00381",
+      "uid": "2026-00381",
       "data": "21/03/2026",
       "anno": 2026,
       "vittima": "ISOLEDIL di Spiridon Dumitru",
@@ -8477,6 +9183,7 @@
     },
     {
       "id": "00382",
+      "uid": "2026-00382",
       "data": "25/03/2026",
       "anno": 2026,
       "vittima": "Esprinet S.P.A.",
@@ -8489,6 +9196,7 @@
     },
     {
       "id": "00383",
+      "uid": "2026-00383",
       "data": "26/03/2026",
       "anno": 2026,
       "vittima": "Netalia S.R.L.",
@@ -8501,6 +9209,7 @@
     },
     {
       "id": "00384",
+      "uid": "2026-00384",
       "data": "27/03/2026",
       "anno": 2026,
       "vittima": "GEG Telecomunicazioni S.R.L.",
@@ -8513,6 +9222,7 @@
     },
     {
       "id": "00385",
+      "uid": "2026-00385",
       "data": "29/03/2026",
       "anno": 2026,
       "vittima": "Zanzi S.P.A.",
@@ -8525,6 +9235,7 @@
     },
     {
       "id": "00386",
+      "uid": "2026-00386",
       "data": "30/03/2026",
       "anno": 2026,
       "vittima": "Gaposa S.R..L.",
@@ -8537,6 +9248,7 @@
     },
     {
       "id": "00387",
+      "uid": "2026-00387",
       "data": "31/03/2026",
       "anno": 2026,
       "vittima": "Seram S.P.A.",
@@ -8549,6 +9261,7 @@
     },
     {
       "id": "00388",
+      "uid": "2026-00388",
       "data": "02/04/2026",
       "anno": 2026,
       "vittima": "Fondazione IRPEA-ETS",
@@ -8561,6 +9274,7 @@
     },
     {
       "id": "00389",
+      "uid": "2026-00389",
       "data": "03/04/2026",
       "anno": 2026,
       "vittima": "CON.TR.AR. Consorzio Trasportatori Artigiani",
@@ -8573,6 +9287,7 @@
     },
     {
       "id": "00390",
+      "uid": "2026-00390",
       "data": "03/04/2026",
       "anno": 2026,
       "vittima": "Milano Cavi S.R.L.",
@@ -8585,6 +9300,7 @@
     },
     {
       "id": "00391",
+      "uid": "2026-00391",
       "data": "03/04/2026",
       "anno": 2026,
       "vittima": "Pegasus S.R.L.",
@@ -8597,6 +9313,7 @@
     },
     {
       "id": "00392",
+      "uid": "2026-00392",
       "data": "03/04/2026",
       "anno": 2026,
       "vittima": "Defcon 5 S.R.L.",
@@ -8609,6 +9326,7 @@
     },
     {
       "id": "00393",
+      "uid": "2026-00393",
       "data": "03/04/2026",
       "anno": 2026,
       "vittima": "Consorzio Selenia SOC. COOP.",
@@ -8621,6 +9339,7 @@
     },
     {
       "id": "00394",
+      "uid": "2026-00394",
       "data": "05/04/2026",
       "anno": 2026,
       "vittima": "WiBeats S.R.L.",
@@ -8633,6 +9352,7 @@
     },
     {
       "id": "00395",
+      "uid": "2026-00395",
       "data": "06/04/2026",
       "anno": 2026,
       "vittima": "Tesla Systems",
@@ -8645,6 +9365,7 @@
     },
     {
       "id": "00396",
+      "uid": "2026-00396",
       "data": "06/04/2026",
       "anno": 2026,
       "vittima": "Dini S.R.L.",
@@ -8657,6 +9378,7 @@
     },
     {
       "id": "00397",
+      "uid": "2026-00397",
       "data": "12/04/2026",
       "anno": 2026,
       "vittima": "Client Solution S.R.L.",
@@ -8669,6 +9391,7 @@
     },
     {
       "id": "00398",
+      "uid": "2026-00398",
       "data": "12/04/2026",
       "anno": 2026,
       "vittima": "Safety MED S.R.L.",
@@ -8681,6 +9404,7 @@
     },
     {
       "id": "00399",
+      "uid": "2026-00399",
       "data": "12/04/2026",
       "anno": 2026,
       "vittima": "EFO Service S.R.L.",
@@ -8693,6 +9417,7 @@
     },
     {
       "id": "00400",
+      "uid": "2026-00400",
       "data": "12/04/2026",
       "anno": 2026,
       "vittima": "Logitech S.R.L.",
@@ -8705,6 +9430,7 @@
     },
     {
       "id": "00401",
+      "uid": "2026-00401",
       "data": "12/04/2026",
       "anno": 2026,
       "vittima": "Servetto S.R.L.",
@@ -8717,6 +9443,7 @@
     },
     {
       "id": "00402",
+      "uid": "2026-00402",
       "data": "13/04/2026",
       "anno": 2026,
       "vittima": "SGI Sistemi Gestione Integrata S.R.L.",
@@ -8729,6 +9456,7 @@
     },
     {
       "id": "00403",
+      "uid": "2026-00403",
       "data": "14/04/2026",
       "anno": 2026,
       "vittima": "CSA S.P.A.",
@@ -8741,6 +9469,7 @@
     },
     {
       "id": "00404",
+      "uid": "2026-00404",
       "data": "14/04/2026",
       "anno": 2026,
       "vittima": "Radio Studio Più S.R.L.",
@@ -8753,6 +9482,7 @@
     },
     {
       "id": "00405",
+      "uid": "2026-00405",
       "data": "15/04/2026",
       "anno": 2026,
       "vittima": "Gruppo ICM S.P.A.",
@@ -8765,6 +9495,7 @@
     },
     {
       "id": "00406",
+      "uid": "2026-00406",
       "data": "15/04/2026",
       "anno": 2026,
       "vittima": "Marchesi di Barolo S.P.A.",
@@ -8777,6 +9508,7 @@
     },
     {
       "id": "00407",
+      "uid": "2026-00407",
       "data": "15/04/2026",
       "anno": 2026,
       "vittima": "IC & Partners S.P.A.",
@@ -8789,6 +9521,7 @@
     },
     {
       "id": "00408",
+      "uid": "2026-00408",
       "data": "16/04/2026",
       "anno": 2026,
       "vittima": "Pharmathek S.R.L.",
@@ -8801,6 +9534,7 @@
     },
     {
       "id": "00409",
+      "uid": "2026-00409",
       "data": "18/04/2026",
       "anno": 2026,
       "vittima": "A.ST.I.M. S.R.L.",
@@ -8813,6 +9547,7 @@
     },
     {
       "id": "00410",
+      "uid": "2026-00410",
       "data": "23/04/2026",
       "anno": 2026,
       "vittima": "ROTAK S.R.L.",
@@ -8825,6 +9560,7 @@
     },
     {
       "id": "00411",
+      "uid": "2026-00411",
       "data": "27/04/2026",
       "anno": 2026,
       "vittima": "Selex Gruppo Commerciale S.P.A.",
@@ -8837,6 +9573,7 @@
     },
     {
       "id": "00412",
+      "uid": "2026-00412",
       "data": "27/04/2026",
       "anno": 2026,
       "vittima": "Leone Film Group S.P.A.",
@@ -8849,6 +9586,7 @@
     },
     {
       "id": "00413",
+      "uid": "2026-00413",
       "data": "27/04/2026",
       "anno": 2026,
       "vittima": "Antica Sartoria S.R.L.",
@@ -8861,6 +9599,7 @@
     },
     {
       "id": "00414",
+      "uid": "2026-00414",
       "data": "30/04/2026",
       "anno": 2026,
       "vittima": "Reschio S.R.L.",
@@ -8873,6 +9612,7 @@
     },
     {
       "id": "00415",
+      "uid": "2026-00415",
       "data": "30/04/2026",
       "anno": 2026,
       "vittima": "Abazia S.P.A.",
@@ -8885,6 +9625,7 @@
     },
     {
       "id": "00416",
+      "uid": "2026-00416",
       "data": "05/05/2026",
       "anno": 2026,
       "vittima": "Studio Marchi & Partners",
@@ -8897,6 +9638,7 @@
     },
     {
       "id": "00417",
+      "uid": "2026-00417",
       "data": "05/05/2026",
       "anno": 2026,
       "vittima": "Zona Ovest di Torino S.R.L.",
@@ -8909,6 +9651,7 @@
     },
     {
       "id": "00418",
+      "uid": "2026-00418",
       "data": "05/05/2026",
       "anno": 2026,
       "vittima": "Media Consulting S.R.L.",
@@ -8921,6 +9664,7 @@
     },
     {
       "id": "00419",
+      "uid": "2026-00419",
       "data": "05/05/2026",
       "anno": 2026,
       "vittima": "Digiplex S.R.L.",
@@ -8933,6 +9677,7 @@
     },
     {
       "id": "00420",
+      "uid": "2026-00420",
       "data": "05/05/2026",
       "anno": 2026,
       "vittima": "SIT S.P.A.",
@@ -8945,6 +9690,7 @@
     },
     {
       "id": "00421",
+      "uid": "2026-00421",
       "data": "06/05/2026",
       "anno": 2026,
       "vittima": "Datamatic S.P.A.",
@@ -8957,6 +9703,7 @@
     },
     {
       "id": "00422",
+      "uid": "2026-00422",
       "data": "06/05/2026",
       "anno": 2026,
       "vittima": "IPE Technologies S.R.L.",
@@ -8969,6 +9716,7 @@
     },
     {
       "id": "00423",
+      "uid": "2026-00423",
       "data": "06/05/2026",
       "anno": 2026,
       "vittima": "Inox Market Service S.P.A.",
@@ -8981,6 +9729,7 @@
     },
     {
       "id": "00424",
+      "uid": "2026-00424",
       "data": "06/05/2026",
       "anno": 2026,
       "vittima": "Complastex S.P.A.",
@@ -8993,6 +9742,7 @@
     },
     {
       "id": "00425",
+      "uid": "2026-00425",
       "data": "06/05/2026",
       "anno": 2026,
       "vittima": "Soavegel S.R.L.",
@@ -9005,6 +9755,7 @@
     },
     {
       "id": "00426",
+      "uid": "2026-00426",
       "data": "06/05/2026",
       "anno": 2026,
       "vittima": "Studio Ubertazzi Servizi Legali",
@@ -9017,6 +9768,7 @@
     },
     {
       "id": "00427",
+      "uid": "2026-00427",
       "data": "17/05/2026",
       "anno": 2026,
       "vittima": "Società Produttori Sementi S.P.A.",
@@ -9029,6 +9781,7 @@
     },
     {
       "id": "00428",
+      "uid": "2026-00428",
       "data": "18/05/2026",
       "anno": 2026,
       "vittima": "ABP Autoricambi S.R.L.",
@@ -9041,6 +9794,7 @@
     },
     {
       "id": "00429",
+      "uid": "2026-00429",
       "data": "22/05/2026",
       "anno": 2026,
       "vittima": "GITIS S.R.L.",
@@ -9053,6 +9807,7 @@
     },
     {
       "id": "00430",
+      "uid": "2026-00430",
       "data": "26/05/2026",
       "anno": 2026,
       "vittima": "Base S.P.A.",
@@ -9065,6 +9820,7 @@
     },
     {
       "id": "00431",
+      "uid": "2026-00431",
       "data": "27/05/2026",
       "anno": 2026,
       "vittima": "Pieralisi MAIP S.P.A.",
@@ -9077,6 +9833,7 @@
     },
     {
       "id": "00432",
+      "uid": "2026-00432",
       "data": "28/05/2026",
       "anno": 2026,
       "vittima": "Bencini Giulio Casa Safer",
@@ -9089,6 +9846,7 @@
     },
     {
       "id": "00433",
+      "uid": "2026-00433",
       "data": "28/05/2026",
       "anno": 2026,
       "vittima": "Fonderia Corrà S.P.A.",
@@ -9101,6 +9859,7 @@
     },
     {
       "id": "00434",
+      "uid": "2026-00434",
       "data": "01/06/2026",
       "anno": 2026,
       "vittima": "Soraris S.P.A.",
@@ -9113,6 +9872,7 @@
     },
     {
       "id": "00435",
+      "uid": "2026-00435",
       "data": "01/06/2026",
       "anno": 2026,
       "vittima": "Tavola S.P.A.",
@@ -9125,6 +9885,7 @@
     },
     {
       "id": "00436",
+      "uid": "2026-00436",
       "data": "01/06/2026",
       "anno": 2026,
       "vittima": "Verzolla S.R.L.",
@@ -9137,6 +9898,7 @@
     },
     {
       "id": "00536",
+      "uid": "2026-00536",
       "data": "08/06/2026",
       "anno": 2026,
       "vittima": "ACIL S.R.L.",
@@ -9149,6 +9911,7 @@
     },
     {
       "id": "00437",
+      "uid": "2026-00437",
       "data": "09/06/2026",
       "anno": 2026,
       "vittima": "Trevidea S.R.L.",
@@ -9161,6 +9924,7 @@
     },
     {
       "id": "00438",
+      "uid": "2026-00438",
       "data": "10/06/2026",
       "anno": 2026,
       "vittima": "Cattani S.P.A.",
@@ -9173,6 +9937,7 @@
     },
     {
       "id": "00439",
+      "uid": "2026-00439",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Pattono S.R.L.",
@@ -9185,6 +9950,7 @@
     },
     {
       "id": "00440",
+      "uid": "2026-00440",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Breda Energia S.P.A.",
@@ -9197,6 +9963,7 @@
     },
     {
       "id": "00441",
+      "uid": "2026-00441",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Bridgeport S.P.A.",
@@ -9209,6 +9976,7 @@
     },
     {
       "id": "00442",
+      "uid": "2026-00442",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "CAD 93 S.R.L.",
@@ -9221,6 +9989,7 @@
     },
     {
       "id": "00443",
+      "uid": "2026-00443",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Nippon Express Italia S.P.A.",
@@ -9233,6 +10002,7 @@
     },
     {
       "id": "00444",
+      "uid": "2026-00444",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Nuova Traconf S.R.L.",
@@ -9245,6 +10015,7 @@
     },
     {
       "id": "00445",
+      "uid": "2026-00445",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "WiBeats S.R.L.",
@@ -9257,6 +10028,7 @@
     },
     {
       "id": "00446",
+      "uid": "2026-00446",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "F.lli Zaffrani S.R.L.",
@@ -9269,6 +10041,7 @@
     },
     {
       "id": "00447",
+      "uid": "2026-00447",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Industrie Tecnologiche S.R.L.",
@@ -9281,6 +10054,7 @@
     },
     {
       "id": "00448",
+      "uid": "2026-00448",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "L'Operosa S.P.A.",
@@ -9293,6 +10067,7 @@
     },
     {
       "id": "00449",
+      "uid": "2026-00449",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Integra ERP S.R.L.",
@@ -9305,6 +10080,7 @@
     },
     {
       "id": "00450",
+      "uid": "2026-00450",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "Integra S.R.L.",
@@ -9317,6 +10093,7 @@
     },
     {
       "id": "00451",
+      "uid": "2026-00451",
       "data": "12/06/2026",
       "anno": 2026,
       "vittima": "C.A.A. Giorgio Nicoli S.R.L.",
@@ -9329,6 +10106,7 @@
     },
     {
       "id": "00452",
+      "uid": "2026-00452",
       "data": "15/06/2026",
       "anno": 2026,
       "vittima": "Buratti S.N.C.",
@@ -9341,6 +10119,7 @@
     },
     {
       "id": "00453",
+      "uid": "2026-00453",
       "data": "16/06/2026",
       "anno": 2026,
       "vittima": "Tecfi S.P.A.",
@@ -9353,6 +10132,7 @@
     },
     {
       "id": "00454",
+      "uid": "2026-00454",
       "data": "18/06/2026",
       "anno": 2026,
       "vittima": "SEI NordOvest S.R.L.",
@@ -9365,6 +10145,7 @@
     },
     {
       "id": "00455",
+      "uid": "2026-00455",
       "data": "18/06/2026",
       "anno": 2026,
       "vittima": "B.R.S. Cappuccio S.R.L.",
@@ -9377,6 +10158,7 @@
     },
     {
       "id": "00456",
+      "uid": "2026-00456",
       "data": "20/06/2026",
       "anno": 2026,
       "vittima": "Ravagnan S.P.A.",
@@ -9389,6 +10171,7 @@
     },
     {
       "id": "00457",
+      "uid": "2026-00457",
       "data": "24/06/2026",
       "anno": 2026,
       "vittima": "Meccanica GN S.P.A.",
@@ -9401,6 +10184,7 @@
     },
     {
       "id": "00458",
+      "uid": "2026-00458",
       "data": "24/06/2026",
       "anno": 2026,
       "vittima": "Maglificio Liliana di Lorenzoni Andrea & C. S.N.C.",
@@ -9413,6 +10197,7 @@
     },
     {
       "id": "00459",
+      "uid": "2026-00459",
       "data": "24/06/2026",
       "anno": 2026,
       "vittima": "Lorenzoni Store",
@@ -9425,6 +10210,7 @@
     },
     {
       "id": "00460",
+      "uid": "2026-00460",
       "data": "24/06/2026",
       "anno": 2026,
       "vittima": "Montechiaro Store",
@@ -9437,6 +10223,7 @@
     },
     {
       "id": "00461",
+      "uid": "2026-00461",
       "data": "24/06/2026",
       "anno": 2026,
       "vittima": "Impulso Store",
@@ -9449,6 +10236,7 @@
     },
     {
       "id": "00462",
+      "uid": "2026-00462",
       "data": "28/06/2026",
       "anno": 2026,
       "vittima": "CNA Toscana Centro",
@@ -9461,6 +10249,7 @@
     },
     {
       "id": "00463",
+      "uid": "2026-00463",
       "data": "30/06/2026",
       "anno": 2026,
       "vittima": "SZA Studio Legale",
@@ -9473,6 +10262,7 @@
     },
     {
       "id": "00464",
+      "uid": "2026-00464",
       "data": "30/06/2026",
       "anno": 2026,
       "vittima": "Naturghiaccio S.R.L.",
@@ -9485,6 +10275,7 @@
     },
     {
       "id": "00465",
+      "uid": "2026-00465",
       "data": "01/07/2026",
       "anno": 2026,
       "vittima": "Starpool S.R.L.",
@@ -9497,6 +10288,7 @@
     },
     {
       "id": "00466",
+      "uid": "2026-00466",
       "data": "02/07/2026",
       "anno": 2026,
       "vittima": "Flazio S.R.L.",
@@ -9509,6 +10301,7 @@
     },
     {
       "id": "00467",
+      "uid": "2026-00467",
       "data": "05/07/2026",
       "anno": 2026,
       "vittima": "Vela Film S.R.L.",
@@ -9521,6 +10314,7 @@
     },
     {
       "id": "00475",
+      "uid": "2026-00475",
       "data": "13/07/2026",
       "anno": 2026,
       "vittima": "Casta Diva Group S.P.A.",
@@ -9533,6 +10327,7 @@
     },
     {
       "id": "00469",
+      "uid": "2026-00469",
       "data": "07/07/2026",
       "anno": 2026,
       "vittima": "Matrix Consulting Group S.R.L.",
@@ -9545,6 +10340,7 @@
     },
     {
       "id": "00470",
+      "uid": "2026-00470",
       "data": "07/07/2026",
       "anno": 2026,
       "vittima": "Studio Sardano Rag. Vincenzo",
@@ -9557,6 +10353,7 @@
     },
     {
       "id": "00471",
+      "uid": "2026-00471",
       "data": "08/07/2026",
       "anno": 2026,
       "vittima": "BiesSse Tape Solutions S.P.A.",
@@ -9569,6 +10366,7 @@
     },
     {
       "id": "00472",
+      "uid": "2026-00472",
       "data": "10/07/2026",
       "anno": 2026,
       "vittima": "Vicenzi S.P.A.",
@@ -9581,6 +10379,7 @@
     },
     {
       "id": "00473",
+      "uid": "2026-00473",
       "data": "11/07/2026",
       "anno": 2026,
       "vittima": "Retelit S.P.A.",
@@ -9593,6 +10392,7 @@
     },
     {
       "id": "00474",
+      "uid": "2026-00474",
       "data": "13/07/2026",
       "anno": 2026,
       "vittima": "Sirsa S.P.A.",
@@ -9605,6 +10405,7 @@
     },
     {
       "id": "00476",
+      "uid": "2026-00476",
       "data": "14/07/2026",
       "anno": 2026,
       "vittima": "SITAV Società Italiana Treni Alta Velocità S.P.A.",
@@ -9617,6 +10418,7 @@
     },
     {
       "id": "00477",
+      "uid": "2026-00477",
       "data": "18/07/2026",
       "anno": 2026,
       "vittima": "Sicc S.R.L.",
@@ -9629,6 +10431,7 @@
     },
     {
       "id": "00478",
+      "uid": "2026-00478",
       "data": "23/07/2026",
       "anno": 2026,
       "vittima": "Auto Royal Company S.R.L.",
@@ -9641,6 +10444,7 @@
     },
     {
       "id": "00479",
+      "uid": "2026-00479",
       "data": "25/07/2026",
       "anno": 2026,
       "vittima": "Sistnet Sistemi 3 S.R.L.",
@@ -9653,6 +10457,7 @@
     },
     {
       "id": "00480",
+      "uid": "2026-00480",
       "data": "28/07/2026",
       "anno": 2026,
       "vittima": "Takis S.R.L.",
@@ -9665,6 +10470,7 @@
     },
     {
       "id": "00481",
+      "uid": "2026-00481",
       "data": "28/07/2026",
       "anno": 2026,
       "vittima": "Pasello Trattamenti Termici S.R.L.",
@@ -9677,6 +10483,7 @@
     },
     {
       "id": "00482",
+      "uid": "2026-00482",
       "data": "03/08/2026",
       "anno": 2026,
       "vittima": "New Point S.P.A.",
@@ -9689,6 +10496,7 @@
     },
     {
       "id": "00483",
+      "uid": "2026-00483",
       "data": "07/08/2026",
       "anno": 2026,
       "vittima": "Hiwin S.R.L.",
@@ -9701,6 +10509,7 @@
     },
     {
       "id": "00484",
+      "uid": "2026-00484",
       "data": "07/08/2026",
       "anno": 2026,
       "vittima": "Tesi S.R.L.",
@@ -9713,6 +10522,7 @@
     },
     {
       "id": "00485",
+      "uid": "2026-00485",
       "data": "07/08/2026",
       "anno": 2026,
       "vittima": "Feraboli Zootech S.R.L.",
@@ -9725,6 +10535,7 @@
     },
     {
       "id": "00486",
+      "uid": "2026-00486",
       "data": "07/08/2026",
       "anno": 2026,
       "vittima": "Nobema S.R.L.",
@@ -9737,6 +10548,7 @@
     },
     {
       "id": "00487",
+      "uid": "2026-00487",
       "data": "07/08/2026",
       "anno": 2026,
       "vittima": "Vemec S.R.L.",
@@ -9749,6 +10561,7 @@
     },
     {
       "id": "00488",
+      "uid": "2026-00488",
       "data": "07/08/2026",
       "anno": 2026,
       "vittima": "HTDI S.R.L.",
@@ -9761,6 +10574,7 @@
     },
     {
       "id": "00489",
+      "uid": "2026-00489",
       "data": "09/08/2026",
       "anno": 2026,
       "vittima": "Studio Associato Tibaldi",
@@ -9773,6 +10587,7 @@
     },
     {
       "id": "00490",
+      "uid": "2026-00490",
       "data": "09/08/2026",
       "anno": 2026,
       "vittima": "Marconi Industrial Services S.P.A.",
@@ -9785,6 +10600,7 @@
     },
     {
       "id": "00491",
+      "uid": "2026-00491",
       "data": "10/08/2026",
       "anno": 2026,
       "vittima": "Verona 83 Soc. Cooperativa a r.l.",
@@ -9797,6 +10613,7 @@
     },
     {
       "id": "00492",
+      "uid": "2026-00492",
       "data": "10/08/2026",
       "anno": 2026,
       "vittima": "Elettrica System S.R.L.",
@@ -9809,6 +10626,7 @@
     },
     {
       "id": "00493",
+      "uid": "2026-00493",
       "data": "11/08/2026",
       "anno": 2026,
       "vittima": "GMA Grandi Marche Automobili S.R.L.",
@@ -9821,6 +10639,7 @@
     },
     {
       "id": "00494",
+      "uid": "2026-00494",
       "data": "12/08/2026",
       "anno": 2026,
       "vittima": "Basso Fedele & Figli S.R.L.",
@@ -9833,6 +10652,7 @@
     },
     {
       "id": "00495",
+      "uid": "2026-00495",
       "data": "12/08/2026",
       "anno": 2026,
       "vittima": "Villa Raiano S.R.L.",
@@ -9845,6 +10665,7 @@
     },
     {
       "id": "00496",
+      "uid": "2026-00496",
       "data": "12/08/2026",
       "anno": 2026,
       "vittima": "Goccia S.P.A.",
@@ -9857,6 +10678,7 @@
     },
     {
       "id": "00497",
+      "uid": "2026-00497",
       "data": "12/08/2026",
       "anno": 2026,
       "vittima": "C.D.A. Diagnostica per Immagini S.R.L.",
@@ -9869,6 +10691,7 @@
     },
     {
       "id": "00498",
+      "uid": "2026-00498",
       "data": "12/08/2026",
       "anno": 2026,
       "vittima": "Softech - Software & Technology S.R.L.",
@@ -9881,6 +10704,7 @@
     },
     {
       "id": "00499",
+      "uid": "2026-00499",
       "data": "12/08/2026",
       "anno": 2026,
       "vittima": "Nuova CMM S.R.L.",
@@ -9893,6 +10717,7 @@
     },
     {
       "id": "00501",
+      "uid": "2026-00501",
       "data": "13/08/2026",
       "anno": 2026,
       "vittima": "IPS S.R.L.",
@@ -9905,6 +10730,7 @@
     },
     {
       "id": "00502",
+      "uid": "2026-00502",
       "data": "14/08/2026",
       "anno": 2026,
       "vittima": "Ascom S.P.A.",
@@ -9917,6 +10743,7 @@
     },
     {
       "id": "00503",
+      "uid": "2026-00503",
       "data": "14/08/2026",
       "anno": 2026,
       "vittima": "ACLI Associazioni Cristiane Lavoratori Italiani",
@@ -9929,6 +10756,7 @@
     },
     {
       "id": "00504",
+      "uid": "2026-00504",
       "data": "14/08/2026",
       "anno": 2026,
       "vittima": "Ferrari Mangimi S.R.L.",
@@ -9941,6 +10769,7 @@
     },
     {
       "id": "00505",
+      "uid": "2026-00505",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Gruppo Spaggiari Parma S.P.A.",
@@ -9953,6 +10782,7 @@
     },
     {
       "id": "00506",
+      "uid": "2026-00506",
       "data": "16/08/2026",
       "anno": 2026,
       "vittima": "Agricola Galbusera Orto Brianza S.R.L.",
@@ -9965,6 +10795,7 @@
     },
     {
       "id": "00507",
+      "uid": "2026-00507",
       "data": "16/08/2026",
       "anno": 2026,
       "vittima": "Zanichelli editore S.P.A.",
@@ -9977,6 +10808,7 @@
     },
     {
       "id": "00508",
+      "uid": "2026-00508",
       "data": "16/08/2026",
       "anno": 2026,
       "vittima": "Loescher Editore (Divisione Zanichelli Editore S.P.A.)",
@@ -9989,6 +10821,7 @@
     },
     {
       "id": "00509",
+      "uid": "2026-00509",
       "data": "16/08/2026",
       "anno": 2026,
       "vittima": "Mulino Padano S.P.A.",
@@ -10001,6 +10834,7 @@
     },
     {
       "id": "00510",
+      "uid": "2026-00510",
       "data": "16/08/2026",
       "anno": 2026,
       "vittima": "Coface Italia S.R.L.",
@@ -10013,6 +10847,7 @@
     },
     {
       "id": "00511",
+      "uid": "2026-00511",
       "data": "17/08/2026",
       "anno": 2026,
       "vittima": "Doimo Cucine S.R.L.",
@@ -10025,6 +10860,7 @@
     },
     {
       "id": "00512",
+      "uid": "2026-00512",
       "data": "17/08/2026",
       "anno": 2026,
       "vittima": "Euroscreen S.R.L.",
@@ -10037,6 +10873,7 @@
     },
     {
       "id": "00513",
+      "uid": "2026-00513",
       "data": "19/08/2026",
       "anno": 2026,
       "vittima": "S.I.P.R.E.S. Società italiana progetti ricerche e sviluppo S.R.L.",
@@ -10049,6 +10886,7 @@
     },
     {
       "id": "00514",
+      "uid": "2026-00514",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Elcon Megarad S.P.A.",
@@ -10061,6 +10899,7 @@
     },
     {
       "id": "00515",
+      "uid": "2026-00515",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Tecnologica S.R.L.",
@@ -10073,6 +10912,7 @@
     },
     {
       "id": "00516",
+      "uid": "2026-00516",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Condor S.P.A.",
@@ -10085,6 +10925,7 @@
     },
     {
       "id": "00517",
+      "uid": "2026-00517",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Elbor S.P.A.",
@@ -10097,6 +10938,7 @@
     },
     {
       "id": "00518",
+      "uid": "2026-00518",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "CTP S.R.L.",
@@ -10109,6 +10951,7 @@
     },
     {
       "id": "00519",
+      "uid": "2026-00519",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Alto Calore Servizi S.P.A.",
@@ -10121,6 +10964,7 @@
     },
     {
       "id": "00520",
+      "uid": "2026-00520",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Tedesco & Partners STP S.R.L.",
@@ -10133,6 +10977,7 @@
     },
     {
       "id": "00521",
+      "uid": "2026-00521",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Poema S.R.L.",
@@ -10145,6 +10990,7 @@
     },
     {
       "id": "00522",
+      "uid": "2026-00522",
       "data": "20/08/2026",
       "anno": 2026,
       "vittima": "Termotecnica Industriale S.R.L.",
@@ -10157,6 +11003,7 @@
     },
     {
       "id": "00523",
+      "uid": "2026-00523",
       "data": "21/08/2026",
       "anno": 2026,
       "vittima": "Ariel Energia GDL S.P.A.",
@@ -10169,6 +11016,7 @@
     },
     {
       "id": "00524",
+      "uid": "2026-00524",
       "data": "21/08/2026",
       "anno": 2026,
       "vittima": "NTE Italia (New Technology Engineering Italia) S.R.L.",
@@ -10181,6 +11029,7 @@
     },
     {
       "id": "00525",
+      "uid": "2026-00525",
       "data": "21/08/2026",
       "anno": 2026,
       "vittima": "R.C.F. S.P.A.",
@@ -10193,6 +11042,7 @@
     },
     {
       "id": "00526",
+      "uid": "2026-00526",
       "data": "23/08/2026",
       "anno": 2026,
       "vittima": "Aurore Development S.P.A.",
@@ -10205,6 +11055,7 @@
     },
     {
       "id": "00527",
+      "uid": "2026-00527",
       "data": "23/08/2026",
       "anno": 2026,
       "vittima": "Studio Boldrin S.R.L.",
@@ -10217,6 +11068,7 @@
     },
     {
       "id": "00528",
+      "uid": "2026-00528",
       "data": "23/08/2026",
       "anno": 2026,
       "vittima": "Euroflora S.R.L.",
@@ -10229,6 +11081,7 @@
     },
     {
       "id": "00529",
+      "uid": "2026-00529",
       "data": "23/08/2026",
       "anno": 2026,
       "vittima": "Tecnici Associati S.T.P.",
@@ -10241,6 +11094,7 @@
     },
     {
       "id": "00530",
+      "uid": "2026-00530",
       "data": "23/08/2026",
       "anno": 2026,
       "vittima": "S.E.M.P. S.R.L.",
@@ -10253,6 +11107,7 @@
     },
     {
       "id": "00531",
+      "uid": "2026-00531",
       "data": "24/08/2026",
       "anno": 2026,
       "vittima": "La Ge Gè Pesca S.R.L.",
@@ -10265,6 +11120,7 @@
     },
     {
       "id": "00532",
+      "uid": "2026-00532",
       "data": "25/08/2026",
       "anno": 2026,
       "vittima": "Studio Legale ESE",
@@ -10277,6 +11133,7 @@
     },
     {
       "id": "00533",
+      "uid": "2026-00533",
       "data": "28/08/2026",
       "anno": 2026,
       "vittima": "General S.R.L.",
@@ -10289,6 +11146,7 @@
     },
     {
       "id": "00534",
+      "uid": "2026-00534",
       "data": "28/08/2026",
       "anno": 2026,
       "vittima": "Exacta Labcenter S.P.A.",
@@ -10301,6 +11159,7 @@
     },
     {
       "id": "00537",
+      "uid": "2026-00537",
       "data": "02/09/2026",
       "anno": 2026,
       "vittima": "Policlinico Triestino S.P.A. (Gruppo Policlinico Triestino)",
@@ -10313,6 +11172,7 @@
     },
     {
       "id": "00538",
+      "uid": "2026-00538",
       "data": "03/09/2026",
       "anno": 2026,
       "vittima": "DiaSorin S.P.A.",
@@ -10325,6 +11185,7 @@
     },
     {
       "id": "00539",
+      "uid": "2026-00539",
       "data": "04/09/2026",
       "anno": 2026,
       "vittima": "Studio Oculistico Ciraci S.R.L.",
@@ -10337,6 +11198,7 @@
     },
     {
       "id": "00540",
+      "uid": "2026-00540",
       "data": "04/09/2026",
       "anno": 2026,
       "vittima": "EDIF S.P.A.",
@@ -10349,6 +11211,7 @@
     },
     {
       "id": "00541",
+      "uid": "2026-00541",
       "data": "07/09/2026",
       "anno": 2026,
       "vittima": "Abaco Viaggi S.R.L.",
@@ -10361,6 +11224,7 @@
     },
     {
       "id": "00542",
+      "uid": "2026-00542",
       "data": "08/09/2026",
       "anno": 2026,
       "vittima": "Assiprime 2020 S.R.L.",
@@ -10373,6 +11237,7 @@
     },
     {
       "id": "00543",
+      "uid": "2026-00543",
       "data": "14/09/2026",
       "anno": 2026,
       "vittima": "Comune di Robecco sul Naviglio",
@@ -10385,6 +11250,7 @@
     },
     {
       "id": "00544",
+      "uid": "2026-00544",
       "data": "14/09/2026",
       "anno": 2026,
       "vittima": "A.C.A. S.P.A.",
@@ -10397,6 +11263,7 @@
     },
     {
       "id": "00545",
+      "uid": "2026-00545",
       "data": "14/09/2026",
       "anno": 2026,
       "vittima": "Vittoria Assicurazioni S.P.A. Agenzia Lodi Stazione Garati Massimo",
@@ -10409,6 +11276,7 @@
     },
     {
       "id": "00546",
+      "uid": "2026-00546",
       "data": "15/09/2026",
       "anno": 2026,
       "vittima": "Bravo Group S.P.A.",
@@ -10421,6 +11289,7 @@
     },
     {
       "id": "00547",
+      "uid": "2026-00547",
       "data": "17/09/2026",
       "anno": 2026,
       "vittima": "RDA Motors S.P.A.",
@@ -10433,6 +11302,7 @@
     },
     {
       "id": "00548",
+      "uid": "2026-00548",
       "data": "17/09/2026",
       "anno": 2026,
       "vittima": "STP Fashion Lab",
@@ -10445,6 +11315,7 @@
     },
     {
       "id": "00549",
+      "uid": "2026-00549",
       "data": "19/09/2026",
       "anno": 2026,
       "vittima": "td***up (Target senza nome)",
@@ -10457,6 +11328,7 @@
     },
     {
       "id": "00550",
+      "uid": "2026-00550",
       "data": "20/09/2026",
       "anno": 2026,
       "vittima": "Studio Notarile Associato Salvatore Costantino e Anna Favarato",
@@ -10469,6 +11341,7 @@
     },
     {
       "id": "00551",
+      "uid": "2026-00551",
       "data": "01/10/2026",
       "anno": 2026,
       "vittima": "Steelco S.P.A.",
@@ -10481,6 +11354,7 @@
     },
     {
       "id": "00552",
+      "uid": "2026-00552",
       "data": "21/09/2026",
       "anno": 2026,
       "vittima": "360 Consulenza S.R.L.",
@@ -10493,6 +11367,7 @@
     },
     {
       "id": "00553",
+      "uid": "2026-00553",
       "data": "22/09/2026",
       "anno": 2026,
       "vittima": "Columbus Informatica S.R.L.",
@@ -10505,6 +11380,7 @@
     },
     {
       "id": "00554",
+      "uid": "2026-00554",
       "data": "22/09/2026",
       "anno": 2026,
       "vittima": "DI.C.S.EL. S.R.L.",
@@ -10517,6 +11393,7 @@
     },
     {
       "id": "00556",
+      "uid": "2026-00556",
       "data": "23/09/2026",
       "anno": 2026,
       "vittima": "COSEF Consorzio di Sviluppo Economico del Friuli",
@@ -10529,6 +11406,7 @@
     },
     {
       "id": "00557",
+      "uid": "2026-00557",
       "data": "24/09/2026",
       "anno": 2026,
       "vittima": "CO.R.I.S. S.R.L.",
@@ -10541,6 +11419,7 @@
     },
     {
       "id": "00558",
+      "uid": "2026-00558",
       "data": "24/09/2026",
       "anno": 2026,
       "vittima": "NEAD Pro Professionisti Riuniti",
@@ -10553,6 +11432,7 @@
     },
     {
       "id": "00559",
+      "uid": "2026-00559",
       "data": "24/09/2026",
       "anno": 2026,
       "vittima": "North East Advisor S.R.L.",
@@ -10565,6 +11445,7 @@
     },
     {
       "id": "00560",
+      "uid": "2026-00560",
       "data": "29/09/2026",
       "anno": 2026,
       "vittima": "Quality Sport Italia S.R.L. (Topsport Italia)",
@@ -10577,6 +11458,7 @@
     },
     {
       "id": "00561",
+      "uid": "2026-00561",
       "data": "30/09/2026",
       "anno": 2026,
       "vittima": "Astidental di Sabbione S.P.A.",
@@ -10589,6 +11471,7 @@
     },
     {
       "id": "00562",
+      "uid": "2026-00562",
       "data": "01/10/2026",
       "anno": 2026,
       "vittima": "Promind S.N.C.",
@@ -10601,6 +11484,7 @@
     },
     {
       "id": "00563",
+      "uid": "2026-00563",
       "data": "05/10/2026",
       "anno": 2026,
       "vittima": "WIC - HAL Service S.P.A.",
@@ -10613,6 +11497,7 @@
     },
     {
       "id": "00564",
+      "uid": "2026-00564",
       "data": "06/10/2026",
       "anno": 2026,
       "vittima": "Rino Greggio Argenterie S.P.A.",
@@ -10625,6 +11510,7 @@
     },
     {
       "id": "00565",
+      "uid": "2026-00565",
       "data": "09/10/2026",
       "anno": 2026,
       "vittima": "Valvorobica Industriale S.P.A.",
@@ -10637,6 +11523,7 @@
     },
     {
       "id": "00566",
+      "uid": "2026-00566",
       "data": "09/10/2026",
       "anno": 2026,
       "vittima": "Melchioni S.P.A.",
@@ -10649,6 +11536,7 @@
     },
     {
       "id": "00567",
+      "uid": "2026-00567",
       "data": "10/10/2026",
       "anno": 2026,
       "vittima": "IDI Integratori Dietetici Italiani S.R.L.",
@@ -10661,6 +11549,7 @@
     },
     {
       "id": "00568",
+      "uid": "2026-00568",
       "data": "11/10/2026",
       "anno": 2026,
       "vittima": "HYSYTECH S.R.L.",
@@ -10673,6 +11562,7 @@
     },
     {
       "id": "00569",
+      "uid": "2026-00569",
       "data": "11/10/2026",
       "anno": 2026,
       "vittima": "Albertin Alcide e Figli S.N.C.",
@@ -10685,6 +11575,7 @@
     },
     {
       "id": "00570",
+      "uid": "2026-00570",
       "data": "11/10/2026",
       "anno": 2026,
       "vittima": "Tema Energy S.R.L.",
@@ -10697,6 +11588,7 @@
     },
     {
       "id": "00571",
+      "uid": "2026-00571",
       "data": "12/10/2026",
       "anno": 2026,
       "vittima": "CFG Serramenti S.R.L.",
@@ -10709,6 +11601,7 @@
     },
     {
       "id": "00572",
+      "uid": "2026-00572",
       "data": "23/10/2026",
       "anno": 2026,
       "vittima": "Zena Office S.R.L.",
@@ -10721,6 +11614,7 @@
     },
     {
       "id": "00573",
+      "uid": "2026-00573",
       "data": "15/10/2026",
       "anno": 2026,
       "vittima": "Alma Center Servizi Medicali S.R.L.",
@@ -10733,6 +11627,7 @@
     },
     {
       "id": "00574",
+      "uid": "2026-00574",
       "data": "17/10/2026",
       "anno": 2026,
       "vittima": "Galleria di Base del Brennero",
@@ -10745,6 +11640,7 @@
     },
     {
       "id": "00575",
+      "uid": "2026-00575",
       "data": "18/10/2026",
       "anno": 2026,
       "vittima": "Mastelli S.R.L.",
@@ -10757,6 +11653,7 @@
     },
     {
       "id": "00576",
+      "uid": "2026-00576",
       "data": "23/10/2026",
       "anno": 2026,
       "vittima": "Unicoop Etruria Società Cooperativa",
@@ -10769,6 +11666,7 @@
     },
     {
       "id": "00577",
+      "uid": "2026-00577",
       "data": "23/10/2026",
       "anno": 2026,
       "vittima": "Art School Società Cooperativa Sociale",
@@ -10781,6 +11679,7 @@
     },
     {
       "id": "00578",
+      "uid": "2026-00578",
       "data": "26/10/2026",
       "anno": 2026,
       "vittima": "Ernesto Malvestiti S.P.A.",
@@ -10793,6 +11692,7 @@
     },
     {
       "id": "00579",
+      "uid": "2026-00579",
       "data": "26/10/2026",
       "anno": 2026,
       "vittima": "Spontini Holding S.R.L.",
@@ -10805,6 +11705,7 @@
     },
     {
       "id": "00580",
+      "uid": "2026-00580",
       "data": "26/10/2026",
       "anno": 2026,
       "vittima": "SOME S.R.L.",
@@ -10817,6 +11718,7 @@
     },
     {
       "id": "00581",
+      "uid": "2026-00581",
       "data": "27/10/2026",
       "anno": 2026,
       "vittima": "Natuzzi S.P.A.",
@@ -10829,6 +11731,7 @@
     },
     {
       "id": "00582",
+      "uid": "2026-00582",
       "data": "28/10/2026",
       "anno": 2026,
       "vittima": "Pharma Quality Europe S.R.L.",
@@ -10841,6 +11744,7 @@
     },
     {
       "id": "00583",
+      "uid": "2026-00583",
       "data": "29/10/2026",
       "anno": 2026,
       "vittima": "La Profumeria S.R.L.",
@@ -10853,6 +11757,7 @@
     },
     {
       "id": "00584",
+      "uid": "2026-00584",
       "data": "31/10/2026",
       "anno": 2026,
       "vittima": "Studio Stelitano & Associati",
@@ -10865,6 +11770,7 @@
     },
     {
       "id": "00585",
+      "uid": "2026-00585",
       "data": "05/11/2026",
       "anno": 2026,
       "vittima": "PC Express Multimedia Informatica di Davini Roberto & C.",
@@ -10877,6 +11783,7 @@
     },
     {
       "id": "00586",
+      "uid": "2026-00586",
       "data": "06/11/2026",
       "anno": 2026,
       "vittima": "Dompé Farmaceutici S.P.A.",
@@ -10889,6 +11796,7 @@
     },
     {
       "id": "00587",
+      "uid": "2026-00587",
       "data": "06/11/2026",
       "anno": 2026,
       "vittima": "Istituto Comprensivo di Borgo San Giuseppe",
@@ -10901,6 +11809,7 @@
     },
     {
       "id": "00588",
+      "uid": "2026-00588",
       "data": "07/11/2026",
       "anno": 2026,
       "vittima": "I.M.D. International Medical Devices S.P.A.",
@@ -10913,6 +11822,7 @@
     },
     {
       "id": "00589",
+      "uid": "2026-00589",
       "data": "11/11/2026",
       "anno": 2026,
       "vittima": "Energreen S.P.A.",
@@ -10925,6 +11835,7 @@
     },
     {
       "id": "00590",
+      "uid": "2026-00590",
       "data": "16/11/2026",
       "anno": 2026,
       "vittima": "Chiesi Farmaceutici S.P.A.",
@@ -10937,6 +11848,7 @@
     },
     {
       "id": "00591",
+      "uid": "2026-00591",
       "data": "16/11/2026",
       "anno": 2026,
       "vittima": "Arrigoni S.P.A.",
@@ -10949,6 +11861,7 @@
     },
     {
       "id": "00592",
+      "uid": "2026-00592",
       "data": "17/11/2026",
       "anno": 2026,
       "vittima": "Sice Previt S.P.A.",
@@ -10961,6 +11874,7 @@
     },
     {
       "id": "00593",
+      "uid": "2026-00593",
       "data": "20/11/2026",
       "anno": 2026,
       "vittima": "Tirion Servizi S.R.L.",
@@ -10973,6 +11887,7 @@
     },
     {
       "id": "00594",
+      "uid": "2026-00594",
       "data": "20/11/2026",
       "anno": 2026,
       "vittima": "Trawell Co S.P.A.",
@@ -10985,6 +11900,7 @@
     },
     {
       "id": "00595",
+      "uid": "2026-00595",
       "data": "23/11/2026",
       "anno": 2026,
       "vittima": "Agenzia Agorà Società Cooperativa Sociale",
@@ -10997,6 +11913,7 @@
     },
     {
       "id": "00596",
+      "uid": "2026-00596",
       "data": "23/11/2026",
       "anno": 2026,
       "vittima": "Kopron S.P.A.",
@@ -11009,6 +11926,7 @@
     },
     {
       "id": "00597",
+      "uid": "2026-00597",
       "data": "23/11/2026",
       "anno": 2026,
       "vittima": "Manifattura Foderami Cimmino S.R.L.",
@@ -11021,6 +11939,7 @@
     },
     {
       "id": "00598",
+      "uid": "2026-00598",
       "data": "23/11/2026",
       "anno": 2026,
       "vittima": "Nuova PSC S.R.L.",
@@ -11033,6 +11952,7 @@
     },
     {
       "id": "00599",
+      "uid": "2026-00599",
       "data": "24/11/2026",
       "anno": 2026,
       "vittima": "Rilievi Group S.R.L.",
@@ -11045,6 +11965,7 @@
     },
     {
       "id": "00600",
+      "uid": "2026-00600",
       "data": "25/11/2026",
       "anno": 2026,
       "vittima": "Soluzione Tasse Consulting Company (Allcore S.P.A.)",
@@ -11057,6 +11978,7 @@
     },
     {
       "id": "00601",
+      "uid": "2026-00601",
       "data": "02/12/2026",
       "anno": 2026,
       "vittima": "Comune di Rosignano Marittimo",
@@ -11069,6 +11991,7 @@
     },
     {
       "id": "00602",
+      "uid": "2026-00602",
       "data": "25/11/2026",
       "anno": 2026,
       "vittima": "Tessil Opera S.R.L.",
@@ -11081,6 +12004,7 @@
     },
     {
       "id": "00603",
+      "uid": "2026-00603",
       "data": "27/11/2026",
       "anno": 2026,
       "vittima": "Cineland S.R.L.",
@@ -11093,6 +12017,7 @@
     },
     {
       "id": "00604",
+      "uid": "2026-00604",
       "data": "28/11/2026",
       "anno": 2026,
       "vittima": "Gaia Group S.R.L.",
@@ -11105,6 +12030,7 @@
     },
     {
       "id": "00605",
+      "uid": "2026-00605",
       "data": "29/11/2026",
       "anno": 2026,
       "vittima": "Unknown - Italy (Target senza nome)",
@@ -11117,6 +12043,7 @@
     },
     {
       "id": "00606",
+      "uid": "2026-00606",
       "data": "30/11/2026",
       "anno": 2026,
       "vittima": "Serena S.R.L.",
@@ -11129,6 +12056,7 @@
     },
     {
       "id": "00607",
+      "uid": "2026-00607",
       "data": "30/11/2026",
       "anno": 2026,
       "vittima": "Terme di Salsomaggiore e di Tabiano S.R.L.",
@@ -11141,6 +12069,7 @@
     },
     {
       "id": "00608",
+      "uid": "2026-00608",
       "data": "01/12/2026",
       "anno": 2026,
       "vittima": "S.I.CO.MA. S.R.L.",
@@ -11153,6 +12082,7 @@
     },
     {
       "id": "00609",
+      "uid": "2026-00609",
       "data": "02/12/2026",
       "anno": 2026,
       "vittima": "Proteko S.P.A.",
@@ -11165,6 +12095,7 @@
     },
     {
       "id": "00610",
+      "uid": "2026-00610",
       "data": "02/12/2026",
       "anno": 2026,
       "vittima": "Sareni S.P.A.",
@@ -11177,6 +12108,7 @@
     },
     {
       "id": "00611",
+      "uid": "2026-00611",
       "data": "02/12/2026",
       "anno": 2026,
       "vittima": "Tessival S.R.L.",
@@ -11189,6 +12121,7 @@
     },
     {
       "id": "00612",
+      "uid": "2026-00612",
       "data": "02/12/2026",
       "anno": 2026,
       "vittima": "Granzotto S.R.L.",
@@ -11201,6 +12134,7 @@
     },
     {
       "id": "00613",
+      "uid": "2026-00613",
       "data": "03/12/2026",
       "anno": 2026,
       "vittima": "Cobo Group S.P.A.",
@@ -11213,6 +12147,7 @@
     },
     {
       "id": "00614",
+      "uid": "2026-00614",
       "data": "04/12/2026",
       "anno": 2026,
       "vittima": "Dominio di persona fisica creato il 07/09/2000",
@@ -11225,6 +12160,7 @@
     },
     {
       "id": "00615",
+      "uid": "2026-00615",
       "data": "04/12/2026",
       "anno": 2026,
       "vittima": "Mooney S.P.A.",
@@ -11237,6 +12173,7 @@
     },
     {
       "id": "00616",
+      "uid": "2026-00616",
       "data": "07/12/2026",
       "anno": 2026,
       "vittima": "Termotecnica Industriale S.R.L.",
@@ -11249,6 +12186,7 @@
     },
     {
       "id": "00617",
+      "uid": "2026-00617",
       "data": "07/12/2026",
       "anno": 2026,
       "vittima": "Primadonna Collection S.P.A.",
@@ -11261,6 +12199,7 @@
     },
     {
       "id": "00618",
+      "uid": "2026-00618",
       "data": "08/12/2026",
       "anno": 2026,
       "vittima": "Skynet Italia S.R.L.",
@@ -11273,6 +12212,7 @@
     },
     {
       "id": "00619",
+      "uid": "2026-00619",
       "data": "09/12/2026",
       "anno": 2026,
       "vittima": "Casa Vinicola Zonin S.P.A. (Zonin1821)",
@@ -11285,6 +12225,7 @@
     },
     {
       "id": "00620",
+      "uid": "2026-00620",
       "data": "09/12/2026",
       "anno": 2026,
       "vittima": "Supermercati Tosano Cerea S.R.L.",
@@ -11297,6 +12238,7 @@
     },
     {
       "id": "00621",
+      "uid": "2026-00621",
       "data": "09/12/2026",
       "anno": 2026,
       "vittima": "ASL 2 Area sociosanitaria locale n. 2",
@@ -11309,6 +12251,7 @@
     },
     {
       "id": "00622",
+      "uid": "2026-00622",
       "data": "09/12/2026",
       "anno": 2026,
       "vittima": "Authos S.P.A.",
@@ -11316,6 +12259,19 @@
       "link": "authos.it",
       "provincia": "Torino",
       "regione": "Piemonte",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00623",
+      "uid": "2026-00623",
+      "data": "10/12/2026",
+      "anno": 2026,
+      "vittima": "Smalticeram Unicer S.P.A.",
+      "gruppo": "m3rx",
+      "link": "smalticeram.it",
+      "provincia": "Reggio Emilia",
+      "regione": "Emilia Romagna",
       "dati_gb": 0.0,
       "note": ""
     }
