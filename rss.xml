@@ -6,21 +6,13 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 07:02:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:12:50 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
       <title>ransomNews</title>
       <link>https://ransomnews.github.io/RedACT/</link>
     </image>
-    <item>
-      <title>Smalticeram Unicer S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00623 | Gruppo: m3rx | Data: 10/12/2026 | Provincia: Reggio Emilia | Regione: Emilia Romagna | Zona: Nord-Est | Dati pubblicati: GB 0</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00623</guid>
-      <category>m3rx</category>
-    </item>
     <item>
       <title>Casa Vinicola Zonin S.P.A. (Zonin1821)</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
@@ -172,6 +164,14 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00605</guid>
       <category>vexy</category>
+    </item>
+    <item>
+      <title>Gaia Group S.R.L.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00604 | Gruppo: payload | Data: 28/11/2026 | Provincia: Firenze | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 0</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00604</guid>
+      <category>payload</category>
     </item>
   </channel>
 </rss>

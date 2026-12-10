@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-10T07:02:04.167344+00:00",
-  "total": 944,
+  "generated": "2026-12-10T07:12:50.758409+00:00",
+  "total": 943,
   "records": [
     {
       "id": "00001",
@@ -12259,19 +12259,6 @@
       "link": "authos.it",
       "provincia": "Torino",
       "regione": "Piemonte",
-      "dati_gb": 0.0,
-      "note": ""
-    },
-    {
-      "id": "00623",
-      "uid": "2026-00623",
-      "data": "10/12/2026",
-      "anno": 2026,
-      "vittima": "Smalticeram Unicer S.P.A.",
-      "gruppo": "m3rx",
-      "link": "smalticeram.it",
-      "provincia": "Reggio Emilia",
-      "regione": "Emilia Romagna",
       "dati_gb": 0.0,
       "note": ""
     }
