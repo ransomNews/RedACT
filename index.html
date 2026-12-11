@@ -7846,6 +7846,30 @@ window.lvGo = function(id, tab){
   ['regioneFilter','gruppoFilter','settoreFilter'].forEach(id => { const sel = document.getElementById(id); if (sel) new MutationObserver(aggiorna).observe(sel, { childList:true }); });
 })();
 </script>
+<script>
+/* DS_STABILE_665: "Semestrali" (ultima sezione) a fine pagina non poteva salire fino sotto la barra di ricerca:
+   prima di scorrere aggiunge in fondo lo spazio che manca, poi lo toglie quando si va su un'altra voce */
+(function(){
+  var orig = window.lvGo; if (!orig) return;
+  function spacer(){ var s = document.getElementById('lvEndSpacer');
+    if (!s) { s = document.createElement('div'); s.id = 'lvEndSpacer'; s.setAttribute('aria-hidden','true');
+      var f = document.querySelector('footer.site-footer'); f.parentNode.insertBefore(s, f); }
+    return s; }
+  window.lvGo = function(id, tab){
+    var s = spacer(); s.style.height = '0px';
+    if (id === 'semSection') {
+      var el = document.getElementById(id);
+      if (el) {
+        var off = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+        var top = el.getBoundingClientRect().top + window.scrollY - off;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        if (top > max) s.style.height = Math.ceil(top - max) + 'px';
+      }
+    }
+    return orig.apply(this, arguments);
+  };
+})();
+</script>
 </body>
 </html>
 <!-- EOF -->
