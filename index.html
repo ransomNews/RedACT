@@ -3580,14 +3580,28 @@ html.light .lv-dls a { color:#1a5fb4; }
 .toolbar #tabGruppi.active .cnt { background:rgba(255,255,255,.2) !important; color:#fff !important; }
 .toolbar #tabGruppi .cnt { font-size:12px !important; }
 @media (max-width:768px) { .toolbar #tabGruppi { display:none !important; } }
+/* DS_STABILE_670 · pulsanti della barra uniformi: Catalogo Gruppi, CSV e JSON stessa altezza, stesso carattere, bordo pieno da 1.5px */
+@media (min-width:769px) { .toolbar #tabGruppi, #exportCsvBtn, #exportJsonBtn { box-sizing:border-box !important; height:38px !important; display:inline-flex !important; align-items:center; justify-content:center; border-radius:6px !important; border-width:1.5px !important; border-style:solid !important; } }
+.toolbar #tabGruppi { font-family:var(--sans) !important; font-size:13px !important; font-weight:600 !important; letter-spacing:.04em !important; color:var(--white) !important; border-color:var(--white) !important; background:rgba(255,255,255,.06) !important; }
+.toolbar #tabGruppi:hover { background:rgba(255,255,255,.14) !important; border-color:var(--white) !important; }
+.toolbar #tabGruppi .cnt { color:var(--white) !important; }
+html.light .toolbar #tabGruppi { background:rgba(0,0,0,.04) !important; }
+html.light .toolbar #tabGruppi:hover { background:rgba(0,0,0,.08) !important; }
+.toolbar #tabGruppi.active, .toolbar #tabGruppi.active:hover { color:#fff !important; background:var(--red) !important; border-color:var(--red) !important; }
+.toolbar #tabGruppi.active .cnt { color:#fff !important; }
+#exportJsonBtn { border-color:var(--blue) !important; }
+#lvCatSep { order:-2; width:1px; height:24px; background:var(--border2); flex-shrink:0; }
+@media (max-width:768px) { #lvCatSep { display:none !important; } }
+@media (min-width:769px) and (max-width:1550px) { .toolbar #tabGruppi { letter-spacing:.02em !important; padding:8px 9px !important; gap:5px !important; } }
 @media (min-width:769px) { .toolbar .search-wrap { min-width:150px !important; } .toolbar #tabGruppi { gap:6px; } }
-@media (min-width:769px) and (max-width:1550px) { .toolbar .search-wrap { min-width:125px !important; } .toolbar #tabGruppi { padding:8px 10px !important; } }
+@media (min-width:769px) and (max-width:1550px) { .toolbar .search-wrap { min-width:95px !important; } .toolbar #tabGruppi { padding:8px 10px !important; } }
 /* DS_STABILE_669 (TEST_GRAFICA_66) · linguette Tutti / anni / Cestino allineate a destra */
 @media (min-width:769px) { .tabs #tabAll { margin-left:auto !important; } }
 /* DS_STABILE_669 (TEST_GRAFICA_66) · menu Regioni e Settori della barra di ricerca con la freccia vicina al testo (come TEST_GRAFICA_47) */
 @media (min-width:601px) { #regioneFilter, #settoreFilter { -webkit-appearance:none !important; appearance:none !important; min-width:0 !important; width:auto !important; padding:8px 34px 8px 14px !important; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23909090' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important; background-repeat:no-repeat !important; background-position:right 13px center !important; background-size:12px 8px !important; text-overflow:ellipsis; }
   #regioneFilter { max-width:160px !important; } #settoreFilter { max-width:140px !important; } }
-@media (min-width:601px) and (max-width:1550px) { #regioneFilter { max-width:140px !important; } #settoreFilter { max-width:125px !important; } .toolbar input[type=date] { width:130px !important; } }
+@media (min-width:601px) { #regioneFilter { max-width:130px !important; } #settoreFilter { max-width:115px !important; } }
+@media (min-width:601px) { .toolbar input[type=date] { width:150px !important; } }
 /* TEST_GRAFICA_55 · TELEFONO (≤600 px): pulsante Guida, riepilogo sopra l'archivio, filtri leggibili */
 .nav-guida-mobile, #lvMobSum { display:none !important; }
 @media (max-width:600px) { #lvMobSum { display:block !important; } }
@@ -7970,10 +7984,20 @@ const GROUP_DLS = {"8base":[["http://92.118.36.204",""],["http://xb6q2aggycmlcrj
 (function(){ const t = document.getElementById('tabGruppi'), b = document.querySelector('.toolbar');
   if (t && b) { t.removeAttribute('style'); t.setAttribute('role', 'button'); t.tabIndex = 0;
     t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } });
-    b.appendChild(t); } })();
+    b.appendChild(t);
+    /* DS_STABILE_670: separatore dopo il pulsante e clic che apre/chiude il catalogo (torna alla linguetta di prima) */
+    const sep = document.createElement('div'); sep.id = 'lvCatSep'; b.appendChild(sep);
+    let ultima = 0;
+    const orig = window.switchTab;
+    window.switchTab = function(k){ if (k !== 'gruppi') ultima = k; return orig.apply(this, arguments); };
+    t.removeAttribute('onclick');
+    t.addEventListener('click', () => window.switchTab(t.classList.contains('active') ? ultima : 'gruppi'));
+    t.title = 'Apri / chiudi il Catalogo Gruppi'; } })();
 /* DS_STABILE_669 (TEST_GRAFICA_66) · Regioni e Settori: larghezza del menu pari al testo scelto, così la freccia resta vicina al testo */
 (function(){ const cv = document.createElement('canvas').getContext('2d');
-  function fit(sel){ if (!sel || window.innerWidth <= 600) { if (sel) sel.style.removeProperty('width'); return; }
+  const CORTI = { regioneFilter:'Regioni', settoreFilter:'Settori' };   /* DS_STABILE_670: prima voce breve anche su computer */
+  function fit(sel){ if (sel && sel.options[0] && CORTI[sel.id] && sel.options[0].text !== CORTI[sel.id]) sel.options[0].text = CORTI[sel.id];
+    if (!sel || window.innerWidth <= 600) { if (sel) sel.style.removeProperty('width'); return; }
     const o = sel.options[sel.selectedIndex]; if (!o) return; const cs = getComputedStyle(sel);
     cv.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
     sel.style.setProperty('width', Math.ceil(cv.measureText(o.text).width + 50) + 'px', 'important'); }
@@ -7983,7 +8007,7 @@ const GROUP_DLS = {"8base":[["http://92.118.36.204",""],["http://xb6q2aggycmlcrj
     const d = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value');
     Object.defineProperty(s, 'value', { get(){ return d.get.call(this); }, set(v){ d.set.call(this, v); fit(this); } });
     fit(s); });
-  window.addEventListener('resize', () => ['regioneFilter', 'settoreFilter'].forEach(id => fit(document.getElementById(id))));
+  window.addEventListener('resize', () => setTimeout(() => ['regioneFilter', 'settoreFilter'].forEach(id => fit(document.getElementById(id))), 0));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => ['regioneFilter', 'settoreFilter'].forEach(id => fit(document.getElementById(id))));
 })();
 </script>
