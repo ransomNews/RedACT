@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-11T05:56:51.041814+00:00",
-  "total": 139,
+  "generated": "2026-12-12T09:28:53.752614+00:00",
+  "total": 137,
   "gruppi": [
     {
       "nome": "8base",
@@ -76,15 +76,7 @@
     },
     {
       "nome": "arcus",
-      "rivendicazioni": 1,
-      "dati_gb": 0.0,
-      "anni_attivi": [
-        2025
-      ]
-    },
-    {
-      "nome": "arcusmedia",
-      "rivendicazioni": 3,
+      "rivendicazioni": 4,
       "dati_gb": 0.0,
       "anni_attivi": [
         2024,
@@ -253,9 +245,11 @@
     },
     {
       "nome": "cl0p",
-      "rivendicazioni": 7,
+      "rivendicazioni": 9,
       "dati_gb": 1152.8,
       "anni_attivi": [
+        2022,
+        2023,
         2025,
         2026
       ]
@@ -267,15 +261,6 @@
       "anni_attivi": [
         2023,
         2025
-      ]
-    },
-    {
-      "nome": "clop",
-      "rivendicazioni": 2,
-      "dati_gb": 0.0,
-      "anni_attivi": [
-        2022,
-        2023
       ]
     },
     {

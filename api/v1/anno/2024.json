@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-11T05:56:51.041814+00:00",
+  "generated": "2026-12-12T09:28:53.752614+00:00",
   "anno": 2024,
   "total": 144,
   "records": [
@@ -837,7 +837,7 @@
       "uid": "2024-00070",
       "data": "29/06/2024",
       "vittima": "Clima Lodi",
-      "gruppo": "arcusmedia",
+      "gruppo": "arcus",
       "link": "climalodi.com",
       "provincia": "Lodi",
       "regione": "Lombardia",
@@ -1245,7 +1245,7 @@
       "uid": "2024-00104",
       "data": "15/09/2024",
       "vittima": "Gino Giglio Generation S.P.A.",
-      "gruppo": "arcusmedia",
+      "gruppo": "arcus",
       "link": "gigliospa.com",
       "provincia": "Napoli",
       "regione": "Campania",
