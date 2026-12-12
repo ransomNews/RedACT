@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-12T12:20:50.076014+00:00",
-  "total": 39,
+  "generated": "2026-12-12T13:33:29.972221+00:00",
+  "total": 40,
   "records": [
     {
       "id": "#00001",
@@ -391,6 +391,16 @@
       "provincia": "Roma",
       "regione": "Lazio",
       "fonte": "https://cultura.gov.it/comunicato/avviso-agli-interessati-comunicazione-di-una-violazione-dei-dati-personali-data-breach-incidente-del-24-novembre-2026-ai-sensi-dellart-34-del-regolamento-ue-2016679-gdpr",
+      "note": "Confermato: SI | Attribuito a: —"
+    },
+    {
+      "id": "#00040",
+      "data": "11/12/2026",
+      "vittima": "Provincia autonoma di Bolzano",
+      "link": "provincia.bz.it",
+      "provincia": "Bolzano",
+      "regione": "Trentino-Alto Adige",
+      "fonte": "https://www.ansa.it/trentino/notizie/2026/12/12/attacco-informatico-alla-provincia-di-bolzano-alcuni-servizi-offline_f8b16f73-683d-4d77-9cec-b24e9038a2f0.html",
       "note": "Confermato: SI | Attribuito a: —"
     }
   ]
