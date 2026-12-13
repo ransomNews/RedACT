@@ -6,6 +6,7 @@
 <title>ransomNews · Rivendicazioni Italia</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
+/* DS_STABILE_673 (TEST_GRAFICA_68): pulizia senza effetti visibili — tolte 177 regole CSS che non corrispondevano a nessun elemento (grafica 1.x: kpi-*, ytile-*, bar-*, macro-*, cbv2-item…, vecchi badge) e lo script Cloudflare email-decode. Verificato con confronto pixel per pixel sulla 672. */
 :root {
   --bg: #101010;
   --surface: #1c1c1c;
@@ -74,142 +75,55 @@ html.light .rn-glitch::before, html.light .rn-glitch::after { display: none; }
 /* ── HERO REDESIGN v2 ────────────────────────────────── */
 
 /* KPI strip — 4 box grandi */
-.kpi-wrap, .year-wrap {
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 14px;
-  background: rgba(255,255,255,0.015);
-}
-.kpi-wrap {
-  margin-bottom: 14px;
-}
-.year-wrap {
-  margin-bottom: 0;
-}
-.kpi-strip {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-  margin-bottom: 0;
-}
-.kpi-card {
-  background: var(--surface2);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 22px 16px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  border-top: 2px solid rgba(255,255,255,0.12);
-}
-.kpi-label {
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  color: var(--text-muted);
-  text-transform: uppercase;
-}
-.kpi-val {
-  font-family: var(--mono);
-  font-size: 34px;
-  font-weight: 700;
-  line-height: 1;
-  color: var(--white);
-}
-.kpi-active .kpi-val { color: #00c896; }
-.kpi-active { border-top-color: #00c896; }
-.kpi-gruppi .kpi-val { color: var(--white); }
-.kpi-gruppi { border-top-color: var(--white); }
-.kpi-red .kpi-val    { color: var(--red); }
-.kpi-red             { border-top-color: var(--red); }
-.kpi-yellow .kpi-val { color: #f0b429; }
-.kpi-yellow          { border-top-color: #f0b429; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* Year strip — 7 box uniformi */
-.year-strip {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 10px;
-  margin-bottom: 0;
-}
-.ytile {
-  background: var(--surface2);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 16px 6px 14px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 7px;
-  border-top: 2px solid transparent;
-  transition: border-color 0.2s, opacity 0.2s, transform .2s ease, box-shadow .2s ease;
-}
-.ytile:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 0 24px var(--red-glow);
-}
-html.light .ytile:hover { transform: none; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
-.ytile-year {
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.1em;
-  color: var(--text-muted);
-  text-transform: uppercase;
-}
-.ytile-count {
-  font-family: var(--mono);
-  font-size: 28px;
-  font-weight: 700;
-  line-height: 1;
-}
-.ytile-gb {
-  font-family: var(--mono);
-  font-size: 12px;
-  color: #f0b429;
-  white-space: nowrap;
-  margin-top: 2px;
-}
-.year-note {
-  grid-column: 4 / span 4;
-  background: var(--surface2);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 8px 14px;
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--text-muted);
-  text-align: center;
-  letter-spacing: 0.04em;
-  font-style: italic;
-}
+
+
+
+
+
+
+
+
 
 /* Colori per anno */
-.ytile-old          { opacity: 0.7; }
 
-.ytile-2020 .ytile-count { color: #ff8c69; }
-.ytile-2020 { border-top-color: #ff8c69; }
 
-.ytile-2021 .ytile-count { color: #ffd166; }
-.ytile-2021 { border-top-color: #ffd166; }
 
-.ytile-2022 .ytile-count { color: #a8dadc; }
-.ytile-2022 { border-top-color: #a8dadc; }
 
-.ytile-2023 .ytile-count { color: #ff9f43; }
-.ytile-2023 { border-top-color: #ff9f43; }
 
-.ytile-2024         { border-top-color: #c97aff; }
-.ytile-2024 .ytile-count { color: #c97aff; }
 
-.ytile-2025         { border-top-color: var(--blue); }
-.ytile-2025 .ytile-count { color: var(--blue); }
 
-.ytile-2026         { border-top-color: var(--green); }
-.ytile-2026 .ytile-count { color: var(--green); }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ── NAVBAR ──────────────────────────────── */
 nav {
@@ -225,17 +139,8 @@ nav {
   padding: 0 32px;
   height: 56px;
 }
-.nav-logo {
-  font-family: var(--mono);
-  font-size: 17px;
-  font-weight: 700;
-  color: var(--white);
-  letter-spacing: -0.02em;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.nav-logo .dot { color: var(--red); }
+
+
 .nav-badge {
   font-family: var(--mono);
   font-size: 12px;
@@ -276,16 +181,8 @@ nav {
 }
 .nav-press-btn svg { width: 18px; height: 18px; flex-shrink: 0; }
 .nav-press-btn:hover { color: #e63946; background: rgba(230,57,70,0.1); border-color: rgba(230,57,70,0.25); }
-.nav-link {
-  font-family: var(--mono);
-  font-size: 13px;
-  color: var(--text-dim);
-  text-decoration: none;
-  letter-spacing: 0.06em;
-  text-transform: none;
-  transition: color 0.2s;
-}
-.nav-link:hover { color: var(--white); }
+
+
 .nav-brand {
   font-family: var(--sans);
   font-size: 24px;
@@ -297,15 +194,8 @@ nav {
 .nav-brand-red {
   color: var(--red);
 }
-.theme-btn {
-  display: flex; align-items: center; gap: 6px;
-  background: var(--surface2); border: 1px solid var(--border2);
-  border-radius: 3px; padding: 5px 12px;
-  font-family: var(--mono); font-size: 12px; font-weight: 700;
-  letter-spacing: 0.08em; text-transform: none;
-  color: var(--text-dim); cursor: pointer; transition: all 0.2s;
-}
-.theme-btn:hover { border-color: var(--red); color: var(--text); }
+
+
 
 /* ── Elegant theme toggle switch ─────────── */
 .theme-switch {
@@ -384,24 +274,8 @@ nav {
   );
   pointer-events: none;
 }
-.hero-eyebrow {
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.15em;
-  text-transform: none;
-  color: var(--red);
-  margin-bottom: 16px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.hero-eyebrow::before {
-  content: '';
-  display: inline-block;
-  width: 24px;
-  height: 1px;
-  background: var(--red);
-}
+
+
 .hero h1 {
   font-family: var(--sans);
   font-size: clamp(30px, 4.4vw, 50px);
@@ -416,12 +290,7 @@ nav {
 
 
 /* ── STAT CARDS ──────────────────────────── */
-.stats-row {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 0;
-}
+
 .stat {
   background: var(--surface3);
   border: 1px solid var(--border2);
@@ -449,69 +318,25 @@ html.light .stat:hover { transform: none; box-shadow: 0 2px 12px rgba(0,0,0,0.08
   top: 0; left: 0; right: 0;
   height: 3px;
 }
-.stat.red::before { background: var(--red); }
-.stat.green::before { background: var(--green); }
-.stat.blue::before { background: var(--blue); }
-.stat.yellow::before { background: var(--yellow); }
-.stat-label {
-  font-family: var(--sans);
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--text-dim);
-  margin-bottom: 10px;
-  text-align: center;
-  width: 100%;
-}
-.stat-val {
-  font-family: var(--sans);
-  font-size: 42px;
-  font-weight: 800;
-  line-height: 1;
-  text-align: center;
-  width: 100%;
-  letter-spacing: -0.01em;
-}
-.stat.red .stat-val { color: var(--red); }
-.stat.green .stat-val { color: var(--green); }
-.stat.blue .stat-val { color: var(--blue); }
-.stat.yellow .stat-val { color: #ffffff; }
-.stat.purple::before { background: #c97aff; }
-.stat.purple .stat-val { color: #c97aff; }
-.stat-sub {
-  font-size: 12px;
-  color: var(--text-muted);
-  margin-top: 4px;
-  font-family: var(--mono);
-  text-align: center;
-  width: 100%;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ── YEAR PILLS ──────────────────────────── */
-.year-pills {
-  display: flex;
-  gap: 8px;
-  margin-top: 16px;
-  flex-wrap: wrap;
-}
-.year-pill {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  background: var(--surface2);
-  border: 1px solid var(--border);
-  border-radius: 2px;
-  padding: 6px 10px;
-  font-family: var(--mono);
-  font-size: 13px;
-  color: var(--text-dim);
-  white-space: nowrap;
-  flex: 1;
-  justify-content: center;
-}
-.year-pill strong { color: var(--white); }
-.year-pill span { color: #ffffff; }
+
+
+
+
 
 /* ── TOOLBAR ──────────────────────────────── */
 .toolbar {
@@ -796,7 +621,7 @@ thead .c-dati {
 .dati-low   { color: #ffffff; }
 .dati-zero  { color: var(--text-muted); }
 .dati-zero { color: var(--text-dim); }
-.dati-empty { color: var(--text-dim); }
+
 /* Icona nota inline nella vittima */
 /* Icona nota + tooltip hover */
 .note-wrap {
@@ -892,12 +717,12 @@ thead .c-dati {
 }
 .b-rimossa  { color: #ffffff; border-color: var(--red); background: var(--red); animation: rnPulse 2.2s infinite; }
 html.light .b-rimossa { animation: none; color: var(--red); background: rgba(200,34,46,0.1); }
-.b-nonpub   { color: #9a9a9a; border-color: rgba(154,154,154,0.4); background: rgba(154,154,154,0.08); }
-.b-pubnq    { color: #4d9fff; border-color: rgba(77,159,255,0.4); background: rgba(77,159,255,0.08); }
-.b-chiuso   { color: #f0b429; border-color: rgba(240,180,41,0.4); background: rgba(240,180,41,0.08); }
-.b-hacked   { color: #ff6b6b; border-color: rgba(255,107,107,0.45); background: rgba(255,107,107,0.1); }
+
+
+
+
 .b-compresi { color: #ffffff; border-color: rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); }
-.b-verifica { color: #ffffff; border-color: rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); }
+
 .b-generic  { color: #ffffff; font-weight: 700; border-color: rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); max-width: 100%; white-space: normal; word-break: break-word; font-size: 11px; }
 
 /* No results */
@@ -961,26 +786,11 @@ footer { text-align: center; font-size: 0.95rem;
   padding: 24px 32px;
   gap: 12px;
 }
-.footer-logo {
-  font-family: var(--mono);
-  font-size: 15px;
-  font-weight: 700;
-  color: var(--white);
-}
-.footer-logo .dot { color: var(--red); }
-.footer-meta {
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--text-muted);
-  letter-spacing: 0.06em;
-}
+
+
+
 /* ── Logo image ──────────────────────────── */
-.nav-logo img {
-  height: 30px;
-  /* Invert white bg to transparent-ish, keep colors */
-  
-  transition: filter 0.3s;
-}
+
 /* ── Light mode overrides ──────────────────── */
 html.light {
   --bg:          #f0f0f5;
@@ -1011,11 +821,7 @@ html.light nav {
 html.light .hero {
   background: linear-gradient(180deg, #e8e8f2 0%, #f0f0f5 100%);
 }
-html.light .stat-card {
-  background: #ffffff;
-  border-color: var(--border);
-  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
-}
+
 html.light .chart-box {
   background: linear-gradient(135deg, #ffffff 0%, #f4f4fa 100%);
   border-color: var(--border);
@@ -1049,10 +855,7 @@ html.light .theme-switch .theme-track {
 }
 html.light .theme-switch .theme-thumb { background: var(--text-dim); }
 html.light .theme-switch.active .theme-thumb { background: var(--red); }
-html.light .year-pill {
-  background: var(--surface2);
-  border-color: var(--border);
-}
+
 html.light footer { text-align: center; font-size: 0.95rem; 
   background: var(--surface2);
   border-top-color: var(--border);
@@ -1089,37 +892,23 @@ html.light .nav-rss-btn {
 html.light .nav-rss-btn:hover {
   color: var(--text);
 }
-html.light nav .nav-home-btn {
-  color: var(--text-muted);
-}
-html.light nav .nav-home-btn:hover {
-  color: var(--text);
-}
+
+
 
 /* ── Light mode: ytile year colors ──────── */
-html.light .ytile-v2.ytile-2020-v2 .ytile-count-v2 { color: #c94f2a; }
-html.light .ytile-v2.ytile-2021-v2 .ytile-count-v2 { color: #b08800; }
-html.light .ytile-v2.ytile-2022-v2 .ytile-count-v2 { color: #2a8a8c; }
-html.light .ytile-v2.ytile-2023-v2 .ytile-count-v2 { color: #c96000; }
-html.light .ytile-v2.ytile-2024-v2 .ytile-count-v2 { color: #7a3fb5; }
-html.light .ytile-v2.ytile-2025-v2 .ytile-count-v2 { color: #1a6fcc; }
-html.light .ytile-v2.ytile-2026-v2 .ytile-count-v2 { color: #007a5a; }
+
+
+
+
+
+
+
 html.light .ytile-year-v2 { color: var(--text-muted); }
 html.light .ytile-gb-v2 { color: #b08800; }
 
-html.light .nav-logo img {
-  filter: none;
-}
-.footer-logo img {
-  height: 20px;
-  
-  opacity: 0.5;
-  transition: filter 0.3s;
-}
-html.light .footer-logo img {
-  filter: none;
-  opacity: 0.7;
-}
+
+
+
 
 @media (max-width: 768px) {
   nav, .hero, .toolbar, .tabs, .table-wrapper, footer { text-align: center; font-size: 0.95rem;  padding-left: 16px; padding-right: 16px; }
@@ -1174,12 +963,7 @@ html.light .footer-logo img {
   object-fit: contain;
   border-radius: 10px;
 }
-.hero-text {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-}
+
 .hero-right {
   flex-shrink: 0;
   display: flex;
@@ -1404,12 +1188,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   border-radius: var(--radius) var(--radius) 0 0;
 }
 .chart-box::after { display: none; }
-.chart-title {
-  margin-bottom: 20px;
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-}
+
 .chart-title-label {
   font-family: var(--mono);
   font-size: 13px;
@@ -1418,12 +1197,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   text-transform: none;
   color: var(--white);
 }
-.chart-title-sub {
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--text-muted);
-  letter-spacing: 0.04em;
-}
+
 #top5chart, #top5regioni, #top5gbchart {
   flex: 1;
   display: flex;
@@ -1431,56 +1205,13 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   justify-content: space-between;
   gap: 10px;
 }
-.bar-row {
-  display: grid;
-  grid-template-columns: 18px 100px 1fr 40px;
-  align-items: center;
-  gap: 14px;
-  padding: 4px 0;
-}
-.bar-rank {
-  font-family: var(--mono);
-  font-size: 14px;
-  color: var(--text-muted);
-  text-align: right;
-}
-.bar-name {
-  font-family: var(--mono);
-  font-size: 15px;
-  font-weight: 700;
-  text-transform: none;
-  letter-spacing: 0.06em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.bar-track {
-  height: 28px;
-  background: rgba(255,255,255,0.04);
-  border-radius: 3px;
-  overflow: hidden;
-  position: relative;
-}
-.bar-fill {
-  height: 100%;
-  border-radius: 3px;
-  position: relative;
-  transition: width 1s cubic-bezier(.4,0,.2,1);
-}
-.bar-fill::after {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 50%;
-  background: rgba(255,255,255,0.08);
-  border-radius: 3px 3px 0 0;
-}
-.bar-count {
-  font-family: var(--mono);
-  font-size: 18px;
-  font-weight: 700;
-  text-align: right;
-}
+
+
+
+
+
+
+
 
 @media (max-width: 900px) {
   .hero-inner { flex-direction: column; }
@@ -1750,16 +1481,11 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   .heatmap-section { margin: 28px 32px 28px !important; }
 
 /* === FIX: align yearly summary boxes with stat cards grid === */
-.year-summary {
-  display: grid !important;
-  grid-template-columns: repeat(4, 1fr) !important;
-  gap: 12px !important;
-  width: 100% !important;
-}
 
-.year-summary .year-2024 { grid-column: 1; }
-.year-summary .year-2025 { grid-column: 2; }
-.year-summary .year-2026 { grid-column: 3; }
+
+
+
+
 
 
 /* Redesign Top 5 boxes: name + value on first row, bar below */
@@ -1805,64 +1531,26 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 .chart-box .chart-title-label {
   display: block;
 }
-.chart-box .chart-title-sub {
-  display: block;
-  margin-top: 4px;
-}
+
 
 
 /* Center titles and force uppercase for header line */
-.chart-title{
-  text-align:center !important;
-}
+
 
 .chart-title-label{
   text-align:center !important;
   display:block;
 }
 
-.chart-title-sub{
-  text-align:center !important;
-  text-transform:uppercase !important;
-  letter-spacing:0.06em;
-  display:block;
-  margin-bottom:6px;
-}
+
 
 
 /* Two-row centered headers for Top boxes */
-.chart-title-v2{
-  display:flex !important;
-  flex-direction:column !important;
-  align-items:center !important;
-  justify-content:center !important;
-  text-align:center !important;
-  margin-bottom:18px !important;
-}
 
-.chart-title-v2 .chart-title-sub{
-  order:1;
-  display:block !important;
-  width:100%;
-  text-align:center !important;
-  text-transform:uppercase !important;
-  letter-spacing:0.08em !important;
-  font-size:12px !important;
-  line-height:1.2 !important;
-  color:var(--text-muted) !important;
-  margin:0 0 8px 0 !important;
-}
 
-.chart-title-v2 .chart-title-label{
-  order:2;
-  display:block !important;
-  width:100%;
-  text-align:center !important;
-  font-size:18px !important;
-  font-weight:800 !important;
-  letter-spacing:0.10em !important;
-  line-height:1.15 !important;
-}
+
+
+
 
 /* Small visual polish for redesigned lists */
 .chart-box .topv2-item:first-child{
@@ -1887,9 +1575,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   margin-bottom:18px !important;
 }
 
-.chart-title-v2 .chart-title-sub{
-  letter-spacing:0.12em !important;
-}
+
 
 /* Slightly emphasize first ranked item */
 .chart-box .topv2-item:first-child .topv2-fill{
@@ -1992,9 +1678,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 .hero-left .hero-title-row{
   margin-bottom:0 !important;
 }
-.hero-left .hero-text{
-  margin-top:auto;
-}
+
 .hero-left .hero-sub{
   margin-bottom:0 !important;
   max-width:700px;
@@ -2008,26 +1692,13 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   min-width:0;
   padding-top:6px;
 }
-.hero-right-stats .stats-row{
-  display:grid !important;
-  grid-template-columns:repeat(5,minmax(0,1fr)) !important;
-  gap:12px !important;
-  margin-top:0 !important;
-}
+
 .hero-right-stats .stat{
   min-width:0 !important;
   padding:14px 18px !important;
 }
-.hero-right-stats .year-pills{
-  display:grid !important;
-  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-  gap:12px !important;
-  margin-top:12px !important;
-}
-.hero-right-stats .year-pill{
-  min-width:0 !important;
-  width:100%;
-}
+
+
 .hero-right-stats .impact-legend{
   margin-top:12px !important;
 }
@@ -2053,24 +1724,12 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 .top-section .chart-box{
   min-height:640px;
 }
-.empty-box .empty-box-inner{
-  height:100%;
-  min-height:420px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  color:var(--text-muted);
-  font-family:var(--mono);
-  font-size:15px;
-  letter-spacing:.08em;
-}
+
 @media (max-width: 1600px){
   .hero-inner{
     grid-template-columns:minmax(0,1fr) minmax(760px,1.1fr) !important;
   }
-  .hero-right-stats .stats-row{
-    gap:10px !important;
-  }
+  
 }
 @media (max-width: 1200px){
   .hero{
@@ -2084,9 +1743,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   .hero-left{
     justify-content:flex-start !important;
   }
-  .hero-right-stats .stats-row{
-    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-  }
+  
   .top-grid{
     grid-template-columns:1fr;
   }
@@ -2100,15 +1757,11 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 .hero-right-stats{
   gap: 10px !important;
 }
-.hero-right-stats .stats-row{
-  margin-bottom: 6px !important;
-}
+
 .hero-right-stats .stat{
   padding: 10px 14px !important;
 }
-.hero-right-stats .year-pill{
-  padding: 8px 12px !important;
-}
+
 .hero-right-stats .impact-legend{
   margin-top: 8px !important;
 }
@@ -2132,22 +1785,15 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   gap: 6px !important;
 }
 
-.hero-right-stats .stats-row{
-  gap: 8px !important;
-}
+
 
 .hero-right-stats .stat{
   padding: 8px 12px !important;
 }
 
-.hero-right-stats .year-pills{
-  gap: 8px !important;
-  margin-top: 8px !important;
-}
 
-.hero-right-stats .year-pill{
-  padding: 6px 10px !important;
-}
+
+
 
 .hero-right-stats .impact-legend{
   margin-top: 6px !important;
@@ -2173,13 +1819,9 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   margin-bottom:12px !important;
 }
 
-.chart-box .item{
-  margin-bottom:14px !important;
-}
 
-.empty-box .empty-box-inner{
-  min-height:320px !important;
-}
+
+
 
 
 /* === STABILE_100: rifiniture finali === */
@@ -2193,9 +1835,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 .hero-right-stats .stat{
   border-radius: 8px !important;
 }
-.hero-right-stats .year-pill{
-  border-radius: 6px !important;
-}
+
 .hero-right-stats .impact-legend{
   gap: 16px !important;
 }
@@ -2205,66 +1845,27 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 .top-section .chart-box{
   border-radius: 10px !important;
 }
-.top-section .chart-title-v2{
-  margin-bottom: 14px !important;
-}
+
 .top-section .topv2-item:last-child{
   margin-bottom: 0 !important;
 }
-.empty-box .empty-box-inner{
-  letter-spacing: 0.1em !important;
-  opacity: 0.9;
-}
+
 
 
 /* === Box Suddivisione Geografica === */
-.macro-box-list{
-  display:flex;
-  flex-direction:column;
-  gap:24px;
-  margin-top:18px;
-}
-.macro-item{
-  margin:0;
-}
-.macro-head{
-  display:flex;
-  align-items:baseline;
-  justify-content:space-between;
-  gap:14px;
-  margin-bottom:10px;
-}
-.macro-name{
-  font-family: var(--mono);
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 0.03em;
-  color: var(--white);
-}
-.macro-value{
-  font-family: var(--mono);
-  font-size: 18px;
-  font-weight: 800;
-  color: var(--text-dim);
-}
-.macro-track{
-  width:100%;
-  height:20px;
-  background: rgba(255,255,255,0.05);
-  border-radius:6px;
-  overflow:hidden;
-  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
-}
-.macro-fill{
-  height:100%;
-  border-radius:6px;
-}
-.macro-item.nord-ovest .macro-fill{ background: linear-gradient(90deg, #ff0000, #ff4444); }
-.macro-item.nord-est .macro-fill{ background: linear-gradient(90deg, #ff6600, #ff9944); }
-.macro-item.centro .macro-fill{ background: linear-gradient(90deg, var(--yellow), #d7a64c); }
-.macro-item.sud .macro-fill{ background: linear-gradient(90deg, var(--blue), #6faeff); }
-.macro-item.isole .macro-fill{ background: linear-gradient(90deg, #c97aff, #d89cff); }
-.macro-item.sconosciuta .macro-fill{ background: linear-gradient(90deg, #ff8a8a, #ffb0b0); }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* === OTTIMIZZAZIONI === */
@@ -2305,9 +1906,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   align-items:center;
   gap:6px;
 }
-.tabs .impact-legend .legend-label{
-  color: #8b93b3 !important;
-}
+
 
 
 /* === MATCH ESATTO HEADER TABLE === */
@@ -2321,9 +1920,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   opacity: 1 !important;
 }
 
-.tabs .impact-legend .legend-label{
-  color: #6f7899 !important;
-}
+
 
 
 /* === Allineamento legenda percentuali in fondo: tutti i moduli Top5 === */
@@ -2388,55 +1985,28 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 
 
 /* AUTO: uppercase stat labels */
-.stat-label { text-transform: uppercase; }
+
 
 
 
 
 
 /* === CLEAN: griglia box superiori con Totali Gruppi incluso === */
-.hero-right-stats .stats-row{
-  grid-template-columns: repeat(6, minmax(0,1fr)) !important;
-}
-@media (max-width: 1600px){
-  .hero-right-stats .stats-row{
-    grid-template-columns: repeat(3, minmax(0,1fr)) !important;
-  }
-}
-@media (max-width: 1200px){
-  .hero-right-stats .stats-row{
-    grid-template-columns: repeat(2, minmax(0,1fr)) !important;
-  }
-}
+
+
+
 
 
 
 /* === CLEAN: box Totali Gruppi allineato e coerente con gli altri stat === */
-.hero-right-stats .stat.total-groups-stat{
-  min-width: 0 !important;
-  position: relative;
-}
-.hero-right-stats .stat.total-groups-stat .stat-val{
-  color: #ffffff !important;
-}
-.hero-right-stats .stat.total-groups-stat .stat-sub{
-  visibility: hidden;
-}
-.hero-right-stats .stat.total-groups-stat::before{
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: #ffffff;
-}
+
+
+
+
 
 
 /* === FIX: ripristino colore originale numero TOTALE DATI GB dalla versione stabile === */
-.hero-right-stats .stat.yellow .stat-val{
-  color: var(--yellow) !important;
-}
+
 
 
 /* === TEST V2 intelligente: gruppi fuori catalogo === */
@@ -2463,13 +2033,7 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 
 /* === CLEANUP: CSS consolidato senza cambiare la logica applicativa === */
 
-.stat-box {
-    display: flex !important;
-    flex-direction: column;
-    justify-content: center !important;
-    align-items: center !important;
-    text-align: center;
-}
+
 
 
 /* === FIX: centratura reale contenuto box KPI === */
@@ -2482,22 +2046,10 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
   text-align: center !important;
   gap: 8px !important;
 }
-.hero-right-stats .stat-label{
-  margin: 0 !important;
-  line-height: 1.1 !important;
-}
-.hero-right-stats .stat-val{
-  margin: 0 !important;
-  line-height: 1 !important;
-}
-.hero-right-stats .stat-sub{
-  margin: 0 !important;
-  min-height: 0 !important;
-  line-height: 1 !important;
-}
-.hero-right-stats .stat-sub:empty{
-  display: none !important;
-}
+
+
+
+
 
 
 /* === FIX: riduzione altezza box KPI === */
@@ -2508,26 +2060,11 @@ html.light .chart-box:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform
 
 
 /* === TEST OVERRIDE: linea box GRUPPI con stessa geometria delle altre === */
-.hero-right-stats .stat.total-groups-stat::before{
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: #ffffff;
-}
+
 
 
 /* === TEST V3: linea box GRUPPI identica alle altre, cambia solo il colore === */
-.hero-right-stats .stat.total-groups-stat::before{
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  height: 2px !important;
-  border-radius: 0 !important;
-  background: #ffffff !important;
-}
+
 
 
 /* TEST: centra solo i titoli dell'header tabella */
@@ -2686,66 +2223,15 @@ html.light .chart-box-v2:hover { transform: none; box-shadow: 0 2px 12px rgba(0,
   gap: 10px;
   flex: 1;
 }
-.chart-box-v2 .cbv2-item {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-.chart-box-v2 .cbv2-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px;
-}
-.chart-box-v2 .cbv2-name {
-  font-family: var(--mono);
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--white);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  flex: 1;
-}
-.chart-box-v2 .cbv2-count {
-  font-family: var(--mono);
-  font-size: 14px;
-  font-weight: 800;
-  flex-shrink: 0;
-}
-.chart-box-v2 .cbv2-track {
-  width: 100%;
-  height: 6px;
-  background: rgba(255,255,255,0.06);
-  border-radius: 4px;
-  overflow: hidden;
-}
-.chart-box-v2 .cbv2-fill {
-  height: 100%;
-  border-radius: 4px;
-}
-.chart-box-v2 .cbv2-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  padding-top: 8px;
-  border-top: 1px solid var(--border);
-  margin-top: auto;
-}
-.chart-box-v2 .cbv2-leg-item {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  font-family: var(--mono);
-  font-size: 10px;
-  color: var(--text-muted);
-}
-.chart-box-v2 .cbv2-leg-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 2px;
-  flex-shrink: 0;
-}
+
+
+
+
+
+
+
+
+
 
 /* ── chart-box-v2: override topv2 interni ───────────────────── */
 .chart-box-v2 .topv2-item {
@@ -2796,9 +2282,7 @@ html.light .chart-box-v2:hover { transform: none; box-shadow: 0 2px 12px rgba(0,
   margin-top: auto !important;
   gap: 8px 14px !important;
 }
-.chart-box-v2 .impact-legend .leg-item {
-  font-size: 10px !important;
-}
+
 
 /* ── KPI v2 + Year strip v2: stile card rivendicazioni ─────── */
 .kpi-wrap-v2, .year-wrap-v2 {
@@ -2905,20 +2389,20 @@ html.light .ytile-v2:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
   color: #f0b429;
   white-space: nowrap;
 }
-.ytile-v2.ytile-old-v2 { opacity: 1; }
-.ytile-v2.ytile-2020-v2 .ytile-count-v2 { color: #ff8c69; }
 
-.ytile-v2.ytile-2021-v2 .ytile-count-v2 { color: #ffd166; }
 
-.ytile-v2.ytile-2022-v2 .ytile-count-v2 { color: #a8dadc; }
 
-.ytile-v2.ytile-2023-v2 .ytile-count-v2 { color: #ff9f43; }
 
-.ytile-v2.ytile-2024-v2 .ytile-count-v2 { color: #c97aff; }
 
-.ytile-v2.ytile-2025-v2 .ytile-count-v2 { color: var(--blue); }
 
-.ytile-v2.ytile-2026-v2 .ytile-count-v2 { color: var(--green); }
+
+
+
+
+
+
+
+
 
 
 /* ── Hero: KPI+anni allineati in basso ── */
@@ -2975,12 +2459,7 @@ html.light .ytile-v2:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
   text-align: center !important;
   margin: 0 !important;
 }
-.hero-text {
-  width: 100% !important;
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-}
+
 .hero-sub {
   white-space: nowrap !important;
   text-align: left !important;
@@ -3181,7 +2660,7 @@ nav { position:sticky !important; top:0; z-index:900; backdrop-filter:blur(10px)
 .lv-chg.up { color:#ff5c5c; background:rgba(255,92,92,.1); }
 .lv-chg.dn { color:var(--green); background:rgba(0,200,150,.1); }
 .lv-chg.eq { color:var(--text-muted); background:var(--surface2); }
-.lv-new { color:var(--red); font-weight:700; font-size:10.5px; letter-spacing:.5px; }
+
 
 /* Feed + classifiche */
 .lv-grid { display:grid; grid-template-columns:1.6fr 1fr; gap:22px; }
@@ -3602,6 +3081,24 @@ html.light .toolbar #tabGruppi:hover { background:rgba(0,0,0,.08) !important; }
   #regioneFilter { max-width:160px !important; } #settoreFilter { max-width:140px !important; } }
 @media (min-width:601px) { #regioneFilter { max-width:130px !important; } #settoreFilter { max-width:115px !important; } }
 @media (min-width:601px) { .toolbar input[type=date] { width:150px !important; } }
+/* DS_STABILE_672 (TEST_GRAFICA_67) · Province colpite sotto la mappa (7 righe, selettori propri) + filtro provincia nell'archivio */
+#lvProv li .nm, #lvGpS .lv-sc-lnk { cursor:pointer; } #lvProv li .nm:hover, #lvGpS .lv-sc-lnk:hover { text-decoration:underline; }
+#lvProvBox .lv-map-tg, .lv-tg2 { padding:12px 18px; border-bottom:1px solid var(--border); }
+#lvProvBadge { display:none; margin:8px 32px 0; }
+#lvProvBadge.on { display:block; }
+#lvProvBadge span { display:inline-flex; align-items:center; gap:10px; background:rgba(230,57,70,0.12); border:1px solid rgba(230,57,70,0.3); border-radius:6px; padding:6px 12px; font-size:13px; color:var(--red); }
+#lvProvBadge button { background:none; border:none; color:var(--red); cursor:pointer; font-size:14px; padding:0 2px; }
+@media (min-width:1505px) { #lvProvBadge { margin-left:auto; margin-right:auto; max-width:calc(var(--lv-w) - 64px); } }
+/* DS_STABILE_672 (TEST_GRAFICA_67) · intestazioni dei box a destra: periodo accanto al titolo, link "Mostra tutte/i →" */
+.lv-side .lv-bh h2 .lv-bh-per { font-size:12px !important; font-weight:400; color:var(--text-muted); margin-left:6px; letter-spacing:0; }
+.lv-side .lv-bh h2 .lv-bh-per::before { content:'· '; }
+.lv-side .lv-bh h2 { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.lv-bh .lv-bh-all { flex-shrink:0; margin-left:12px; cursor:pointer; }
+#lvMt2L li .nm { cursor:pointer; } #lvMt2L li .nm:hover { text-decoration:underline; } #lvMt2L li.zero .nm { cursor:default; text-decoration:none; }
+/* DS_STABILE_672 (TEST_TEST) · Statistiche senza doppioni + quota nella finestra Mostra tutte/i */
+#lvMt2L .lv-pct { flex:0 0 58px; text-align:right; font-size:12px; color:var(--text-muted); }
+.chart-box-v2:has(#top5chart), .chart-box-v2:has(#top5regioni), .chart-box-v2:has(#top5settori),
+.chart-box-v2:has(#cy-top5gruppi), .chart-box-v2:has(#cy-top5regioni), .chart-box-v2:has(#cy-top5settori) { display:none !important; }
 /* TEST_GRAFICA_55 · TELEFONO (≤600 px): pulsante Guida, riepilogo sopra l'archivio, filtri leggibili */
 .nav-guida-mobile, #lvMobSum { display:none !important; }
 @media (max-width:600px) { #lvMobSum { display:block !important; } }
@@ -3854,7 +3351,7 @@ html.light mark.lv-hl { background:rgba(255,190,0,.45); box-shadow:none; }
   </div>
 </section>
 
-<div class="lv-sec-h" id="lv-stat"><span class="lv-eyebrow">Statistiche</span><h2>Dal 2020 a oggi</h2></div>
+<div class="lv-sec-h" id="lv-stat"><span class="lv-eyebrow">Statistiche</span><h2>Anni, aree e dati pubblicati</h2></div>
 <div class="lv-anni" id="lvAnni"><div class="year-wrap-v2">
       <div class="year-strip-v2" id="yearStrip"></div>
       </div></div>
@@ -4064,7 +3561,7 @@ html.light mark.lv-hl { background:rgba(255,190,0,.45); box-shadow:none; }
 <!-- FOOTER -->
 
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 const DATA_2024 = [{"P": "1", "ANNO": "1", "ID": "00001", "DATA": "12/01/2024", "VITTIMA": "Former S.P.A.", "GRUPPO": "8base", "LINK": "former.it", "PROVINCIA": "Como", "REGIONE": "Lombardia", "DATI": "1.4", "NOTE": "", "SETTORE": "C"}, {"P": "2", "ANNO": "2", "ID": "00002", "DATA": "17/01/2024", "VITTIMA": "SIVAM Coatings S.R.L.", "GRUPPO": "8base", "LINK": "sivam.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "12.7", "NOTE": "", "SETTORE": "C"}, {"P": "3", "ANNO": "3", "ID": "00003", "DATA": "22/01/2024", "VITTIMA": "Pozzi Leopoldo S.R.L.", "GRUPPO": "medusa", "LINK": "pozzi.it", "PROVINCIA": "Monza e della Brianza", "REGIONE": "Lombardia", "DATI": "167.2", "NOTE": "", "SETTORE": "C"}, {"P": "4", "ANNO": "4", "ID": "00004", "DATA": "25/01/2024", "VITTIMA": "Cloudfire S.R.L.", "GRUPPO": "medusa", "LINK": "cloudfire.it", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "334.5", "NOTE": "", "SETTORE": "K"}, {"P": "5", "ANNO": "5", "ID": "00005", "DATA": "25/01/2024", "VITTIMA": "Neafidi Soc. Coop.", "GRUPPO": "qilin", "LINK": "neafidi.it", "PROVINCIA": "Vicenza", "REGIONE": "Veneto", "DATI": "68.4", "NOTE": "", "SETTORE": "L"}, {"P": "6", "ANNO": "6", "ID": "00006", "DATA": "31/01/2024", "VITTIMA": "Sefin S.P.A.", "GRUPPO": "akira", "LINK": "sefin.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "7", "ANNO": "7", "ID": "00007", "DATA": "31/01/2024", "VITTIMA": "V.V.D. Elettrotecnica S.R.L.", "GRUPPO": "8base", "LINK": "vvdelettrotecnica.it", "PROVINCIA": "Belluno", "REGIONE": "Veneto", "DATI": "15.5", "NOTE": "", "SETTORE": "F"}, {"P": "8", "ANNO": "8", "ID": "00008", "DATA": "05/02/2024", "VITTIMA": "Philogen S.P.A.", "GRUPPO": "lockbit3", "LINK": "philogen.com", "PROVINCIA": "Siena", "REGIONE": "Toscana", "DATI": "50.84", "NOTE": "", "SETTORE": "C"}, {"P": "9", "ANNO": "9", "ID": "00009", "DATA": "05/02/2024", "VITTIMA": "Logtainer S.R.L.", "GRUPPO": "lockbit3", "LINK": "logtainer.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "2.66", "NOTE": "", "SETTORE": "H"}, {"P": "10", "ANNO": "10", "ID": "00010", "DATA": "12/02/2024", "VITTIMA": "TE.CA. Termica Caronte S.R.L.", "GRUPPO": "lockbit3", "LINK": "tecasrl.it", "PROVINCIA": "Catanzaro", "REGIONE": "Calabria", "DATI": "16.7", "NOTE": "", "SETTORE": "G"}, {"P": "11", "ANNO": "11", "ID": "00011", "DATA": "12/02/2024", "VITTIMA": "Disaronno S.P.A.", "GRUPPO": "meow", "LINK": "disaronno.com", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "112", "NOTE": "", "SETTORE": "C"}, {"P": "12", "ANNO": "12", "ID": "00012", "DATA": "12/02/2024", "VITTIMA": "Gruppo Camarotto", "GRUPPO": "lockbit3", "LINK": "camarotto.it", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "M"}, {"P": "13", "ANNO": "13", "ID": "00013", "DATA": "13/02/2024", "VITTIMA": "Patrizia Pepe S.R.L.", "GRUPPO": "blackbasta", "LINK": "patriziapepe.com", "PROVINCIA": "Firenze", "REGIONE": "Toscana", "DATI": "577", "NOTE": "", "SETTORE": "C"}, {"P": "14", "ANNO": "14", "ID": "00014", "DATA": "14/02/2024", "VITTIMA": "Studio Galbusera", "GRUPPO": "lockbit3", "LINK": "studiogalbusera.com", "PROVINCIA": "Lecco", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "15", "ANNO": "15", "ID": "00015", "DATA": "15/02/2024", "VITTIMA": "ASP Basilicata - ASM Matera - IRCCS Crob", "GRUPPO": "rhysida", "LINK": "aspbasilicata.it", "PROVINCIA": "Matera", "REGIONE": "Basilicata", "DATI": "222", "NOTE": "", "SETTORE": "R"}, {"P": "16", "ANNO": "16", "ID": "00016", "DATA": "19/02/2024", "VITTIMA": "Loran S.R.L.", "GRUPPO": "qilin", "LINK": "loran.it", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "19.5", "NOTE": "", "SETTORE": "C"}, {"P": "17", "ANNO": "17", "ID": "00017", "DATA": "19/02/2024", "VITTIMA": "A.I.V.I. Associazione Italiana Veterinari Igienisti", "GRUPPO": "trisec", "LINK": "aivi.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "18", "ANNO": "18", "ID": "00018", "DATA": "28/02/2024", "VITTIMA": "Dinamic Oil S.P.A.", "GRUPPO": "trigona", "LINK": "dinamicoil.it", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "19", "ANNO": "19", "ID": "00019", "DATA": "28/02/2024", "VITTIMA": "Bertani Trasporti S.P.A.", "GRUPPO": "8base", "LINK": "bertanitrasporti.it", "PROVINCIA": "Mantova", "REGIONE": "Lombardia", "DATI": "80.6", "NOTE": "", "SETTORE": "H"}, {"P": "20", "ANNO": "20", "ID": "00020", "DATA": "28/02/2024", "VITTIMA": "Acies S.R.L.", "GRUPPO": "8base", "LINK": "aciesinstruments.com", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "10.8", "NOTE": "", "SETTORE": "C"}, {"P": "21", "ANNO": "21", "ID": "00021", "DATA": "08/03/2024", "VITTIMA": "Elsap S.P.A.", "GRUPPO": "donex", "LINK": "elsap.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "49", "NOTE": "", "SETTORE": "G"}, {"P": "22", "ANNO": "22", "ID": "00022", "DATA": "09/03/2024", "VITTIMA": "Consorzio Innova", "GRUPPO": "mydata", "LINK": "consorzioinnova.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "225", "NOTE": "", "SETTORE": "F"}, {"P": "23", "ANNO": "23", "ID": "00023", "DATA": "12/03/2024", "VITTIMA": "Federchimica Confindustria", "GRUPPO": "8base", "LINK": "federchimica.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "63.9", "NOTE": "", "SETTORE": "N"}, {"P": "24", "ANNO": "24", "ID": "00024", "DATA": "14/03/2024", "VITTIMA": "Iam Design S.R.L.", "GRUPPO": "abyss", "LINK": "iamdesign.com", "PROVINCIA": "Vicenza", "REGIONE": "Veneto", "DATI": "78", "NOTE": "", "SETTORE": "C"}, {"P": "25", "ANNO": "25", "ID": "00025", "DATA": "16/03/2024", "VITTIMA": "Bergmeister S.R.L.", "GRUPPO": "lockbit3", "LINK": "bergmeister.eu", "PROVINCIA": "Bolzano", "REGIONE": "Trentino Alto Adige", "DATI": "0", "NOTE": "", "SETTORE": "M"}, {"P": "26", "ANNO": "26", "ID": "00026", "DATA": "17/03/2024", "VITTIMA": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale", "GRUPPO": "medusa", "LINK": "portidelsistema.it", "PROVINCIA": "Livorno", "REGIONE": "Toscana", "DATI": "338.2", "NOTE": "", "SETTORE": "P"}, {"P": "27", "ANNO": "27", "ID": "00027", "DATA": "18/03/2024", "VITTIMA": "PagineSI S.P.A.", "GRUPPO": "stormous", "LINK": "paginesi.it", "PROVINCIA": "Terni", "REGIONE": "Umbria", "DATI": "170", "NOTE": "", "SETTORE": "J"}, {"P": "28", "ANNO": "28", "ID": "00028", "DATA": "19/03/2024", "VITTIMA": "Panzeri e Cattaneo Notai Associati", "GRUPPO": "hunters", "LINK": "panzericattaneonotai.it", "PROVINCIA": "Lecco", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "29", "ANNO": "29", "ID": "00029", "DATA": "03/04/2024", "VITTIMA": "Olimpias Group S.R.L.", "GRUPPO": "hunters", "LINK": "olimpiasgroup.com", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "433.7", "NOTE": "", "SETTORE": "C"}, {"P": "30", "ANNO": "30", "ID": "00030", "DATA": "06/04/2024", "VITTIMA": "Carrozzeria Aretusa S.R.L.", "GRUPPO": "ransomhub", "LINK": "aretusamilano.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "90", "NOTE": "", "SETTORE": "G"}, {"P": "31", "ANNO": "31", "ID": "00031", "DATA": "06/04/2024", "VITTIMA": "Termoplastic S.R.L.", "GRUPPO": "ciphbit", "LINK": "termoplastic.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "28.26", "NOTE": "", "SETTORE": "C"}, {"P": "32", "ANNO": "32", "ID": "00032", "DATA": "08/04/2024", "VITTIMA": "Farmacia Ettore Florio S.N.C.", "GRUPPO": "ransomhub", "LINK": "farmaciaflorio.com", "PROVINCIA": "Napoli", "REGIONE": "Campania", "DATI": "200", "NOTE": "", "SETTORE": "G"}, {"P": "33", "ANNO": "33", "ID": "00033", "DATA": "09/04/2024", "VITTIMA": "New Production Concept S.R.L.", "GRUPPO": "dragonforce", "LINK": "npcitaly.com", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "19.23", "NOTE": "", "SETTORE": "C"}, {"P": "34", "ANNO": "34", "ID": "00034", "DATA": "09/04/2024", "VITTIMA": "MACUZ S.R.L.", "GRUPPO": "ciphbit", "LINK": "macuz.it", "PROVINCIA": "Firenze", "REGIONE": "Toscana", "DATI": "87.14", "NOTE": "", "SETTORE": "C"}, {"P": "35", "ANNO": "35", "ID": "00035", "DATA": "09/04/2024", "VITTIMA": "Maccarinelli Luciano & F.lli  S.R.L.", "GRUPPO": "qilin", "LINK": "maccarinelli.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "29", "NOTE": "", "SETTORE": "C"}, {"P": "36", "ANNO": "36", "ID": "00036", "DATA": "16/04/2024", "VITTIMA": "Studio LAMBDA S.R.L.", "GRUPPO": "akira", "LINK": "studiolambda.net", "PROVINCIA": "Matera", "REGIONE": "Basilicata", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "37", "ANNO": "37", "ID": "00037", "DATA": "18/04/2024", "VITTIMA": "Mercatino S.R.L.", "GRUPPO": "ransomhub", "LINK": "mercatinousato.com", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "1500", "NOTE": "", "SETTORE": "G"}, {"P": "38", "ANNO": "38", "ID": "00038", "DATA": "22/04/2024", "VITTIMA": "Feb31ST", "GRUPPO": "8base", "LINK": "feb31st.it", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "39", "ANNO": "39", "ID": "00039", "DATA": "25/04/2024", "VITTIMA": "CDS Hotels S.P.A.", "GRUPPO": "rhysida", "LINK": "cdshotels.it", "PROVINCIA": "Lecce", "REGIONE": "Puglia", "DATI": "237", "NOTE": "", "SETTORE": "I"}, {"P": "40", "ANNO": "40", "ID": "00040", "DATA": "04/05/2024", "VITTIMA": "Tea S.P.A.", "GRUPPO": "blackbasta", "LINK": "teaspa.it", "PROVINCIA": "Mantova", "REGIONE": "Lombardia", "DATI": "1000", "NOTE": "", "SETTORE": "D"}, {"P": "41", "ANNO": "41", "ID": "00041", "DATA": "04/05/2024", "VITTIMA": "Synlab Italia", "GRUPPO": "blackbasta", "LINK": "synlab.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "1500", "NOTE": "", "SETTORE": "R"}, {"P": "42", "ANNO": "42", "ID": "00042", "DATA": "04/05/2024", "VITTIMA": "Gai Macchine S.P.A.", "GRUPPO": "blackbasta", "LINK": "gai-it.com", "PROVINCIA": "Cuneo", "REGIONE": "Piemonte", "DATI": "750", "NOTE": "", "SETTORE": "C"}, {"P": "43", "ANNO": "43", "ID": "00043", "DATA": "09/05/2024", "VITTIMA": "Interfashion S.P.A.", "GRUPPO": "lockbit3", "LINK": "interfashion.it", "PROVINCIA": "Rimini", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "44", "ANNO": "44", "ID": "00044", "DATA": "09/05/2024", "VITTIMA": "Agencavi Systems S.R.L.", "GRUPPO": "lockbit3", "LINK": "agencavisystems.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "45", "ANNO": "45", "ID": "00045", "DATA": "09/05/2024", "VITTIMA": "Giovanni Randi S.P.A.", "GRUPPO": "lockbit3", "LINK": "randi-group.com", "PROVINCIA": "Ravenna", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "46", "ANNO": "46", "ID": "00046", "DATA": "09/05/2024", "VITTIMA": "Orsini Group Divisione Imballaggi S.R.L.", "GRUPPO": "lockbit3", "LINK": "orsiniimballaggi.com", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "47", "ANNO": "47", "ID": "00047", "DATA": "13/05/2024", "VITTIMA": "Costa Edutainment S.P.A.", "GRUPPO": "8base", "LINK": "costaedutainment.com", "PROVINCIA": "Genova", "REGIONE": "Liguria", "DATI": "147.4", "NOTE": "", "SETTORE": "S"}, {"P": "48", "ANNO": "48", "ID": "00048", "DATA": "13/05/2024", "VITTIMA": "Brovedani Group S.P.A.", "GRUPPO": "8base", "LINK": "brovedanigroup.com", "PROVINCIA": "Pordenone", "REGIONE": "Friuli Venezia Giulia", "DATI": "72.7", "NOTE": "", "SETTORE": "C"}, {"P": "49", "ANNO": "49", "ID": "00049", "DATA": "14/05/2024", "VITTIMA": "Bruno S.R.L.", "GRUPPO": "akira", "LINK": "brunogenerators.it", "PROVINCIA": "Avellino", "REGIONE": "Campania", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "50", "ANNO": "50", "ID": "00050", "DATA": "15/05/2024", "VITTIMA": "Fiab S.P.A.", "GRUPPO": "qilin", "LINK": "fiab.it", "PROVINCIA": "Firenze", "REGIONE": "Toscana", "DATI": "118", "NOTE": "", "SETTORE": "C"}, {"P": "51", "ANNO": "51", "ID": "00051", "DATA": "18/05/2024", "VITTIMA": "Università degli Studi Di Siena", "GRUPPO": "lockbit3", "LINK": "unisi.it", "PROVINCIA": "Siena", "REGIONE": "Toscana", "DATI": "514", "NOTE": "", "SETTORE": "Q"}, {"P": "52", "ANNO": "52", "ID": "00052", "DATA": "21/05/2024", "VITTIMA": "MF Group S.R.L.", "GRUPPO": "blackbasta", "LINK": "mfgroup.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "200", "NOTE": "", "SETTORE": "C"}, {"P": "53", "ANNO": "53", "ID": "00053", "DATA": "25/05/2024", "VITTIMA": "Assist Informatica S.R.L.", "GRUPPO": "mallox", "LINK": "assistinformatica.com", "PROVINCIA": "Perugia", "REGIONE": "Umbria", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "54", "ANNO": "54", "ID": "00054", "DATA": "27/05/2024", "VITTIMA": "Siaed S.P.A.", "GRUPPO": "ransomhub", "LINK": "siaed.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "55", "ANNO": "55", "ID": "00055", "DATA": "30/05/2024", "VITTIMA": "Magicland S.P.A.", "GRUPPO": "akira", "LINK": "magicland.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "S"}, {"P": "56", "ANNO": "56", "ID": "00056", "DATA": "31/05/2024", "VITTIMA": "Dollmar S.P.A.", "GRUPPO": "cactus", "LINK": "dollmar.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "127", "NOTE": "Vedi anche 00132 del 18/10/2022, di ragnarlocker", "SETTORE": "G"}, {"P": "57", "ANNO": "57", "ID": "00057", "DATA": "04/06/2024", "VITTIMA": "Vimer IS.R.L.", "GRUPPO": "sensayq", "LINK": "vimer.it", "PROVINCIA": "Perugia", "REGIONE": "Umbria", "DATI": "200", "NOTE": "", "SETTORE": "C"}, {"P": "58", "ANNO": "58", "ID": "00058", "DATA": "06/06/2024", "VITTIMA": "Istituto di Istruzione Superiore Giulio Natta", "GRUPPO": "eldorado", "LINK": "itasnatta.edu.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "40.5", "NOTE": "", "SETTORE": "Q"}, {"P": "59", "ANNO": "59", "ID": "00059", "DATA": "06/06/2024", "VITTIMA": "Lindostar", "GRUPPO": "eldorado", "LINK": "lindostar.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "2.7", "NOTE": "", "SETTORE": "N"}, {"P": "60", "ANNO": "60", "ID": "00060", "DATA": "12/06/2024", "VITTIMA": "Novabit S.R.L.", "GRUPPO": "ransomhub", "LINK": "novabitsrl.it", "PROVINCIA": "Monza e della Brianza", "REGIONE": "Lombardia", "DATI": "13", "NOTE": "", "SETTORE": "C"}, {"P": "61", "ANNO": "61", "ID": "00061", "DATA": "13/06/2024", "VITTIMA": "Diogenet S.R.L.", "GRUPPO": "everest", "LINK": "diogenet.it", "PROVINCIA": "Padova", "REGIONE": "Veneto", "DATI": "115", "NOTE": "", "SETTORE": "K"}, {"P": "62", "ANNO": "62", "ID": "00062", "DATA": "18/06/2024", "VITTIMA": "Sofidel S.P.A.", "GRUPPO": "cactus", "LINK": "sofidel.com", "PROVINCIA": "Lucca", "REGIONE": "Toscana", "DATI": "74", "NOTE": "", "SETTORE": "C"}, {"P": "63", "ANNO": "63", "ID": "00063", "DATA": "18/06/2024", "VITTIMA": "GB Ricambi S.P.A.", "GRUPPO": "ransomhub", "LINK": "gbricambi.it", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "400", "NOTE": "", "SETTORE": "G"}, {"P": "64", "ANNO": "64", "ID": "00064", "DATA": "18/06/2024", "VITTIMA": "Cuccuini S.P.A.", "GRUPPO": "spacebears", "LINK": "cuccuini.it", "PROVINCIA": "Livorno", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "65", "ANNO": "65", "ID": "00065", "DATA": "20/06/2024", "VITTIMA": "ASST Rhodense", "GRUPPO": "cicada3301", "LINK": "asst-rhodense.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "1000", "NOTE": "", "SETTORE": "R"}, {"P": "66", "ANNO": "66", "ID": "00066", "DATA": "24/06/2024", "VITTIMA": "Compagnia Trasporti Integrati S.R.L.", "GRUPPO": "monti", "LINK": "ctilog.it", "PROVINCIA": "Livorno", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "H"}, {"P": "67", "ANNO": "67", "ID": "00067", "DATA": "27/06/2024", "VITTIMA": "Fusco S.R.L.", "GRUPPO": "ransomhub", "LINK": "mangimifusco.it", "PROVINCIA": "Caserta", "REGIONE": "Campania", "DATI": "490", "NOTE": "", "SETTORE": "A"}, {"P": "68", "ANNO": "68", "ID": "00068", "DATA": "27/06/2024", "VITTIMA": "Cloud Europe (Mediterra ROM O1)", "GRUPPO": "ransomhub", "LINK": "cloudeurope.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "541.46", "NOTE": "", "SETTORE": "K"}, {"P": "69", "ANNO": "69", "ID": "00069", "DATA": "28/06/2024", "VITTIMA": "Francesco Parisi S.P.A.", "GRUPPO": "ransomhouse", "LINK": "www.francescoparisi.com", "PROVINCIA": "Trieste", "REGIONE": "Friuli Venezia Giulia", "DATI": "150", "NOTE": "", "SETTORE": "H"}, {"P": "70", "ANNO": "70", "ID": "00070", "DATA": "29/06/2024", "VITTIMA": "Clima Lodi", "GRUPPO": "arcus", "LINK": "climalodi.com", "PROVINCIA": "Lodi", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "F"}, {"P": "71", "ANNO": "71", "ID": "00071", "DATA": "02/07/2024", "VITTIMA": "F.IN.E.CO S.R.L.", "GRUPPO": "ransomhub", "LINK": "finecopneumatica.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "72", "ANNO": "72", "ID": "00072", "DATA": "03/07/2024", "VITTIMA": "Alimac S.R.L.", "GRUPPO": "akira", "LINK": "alimacgroup.com", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "73", "ANNO": "73", "ID": "00073", "DATA": "08/07/2024", "VITTIMA": "Esedra SR.L.", "GRUPPO": "akira", "LINK": "esedrascuole.it", "PROVINCIA": "Lucca", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "P"}, {"P": "74", "ANNO": "74", "ID": "00074", "DATA": "08/07/2024", "VITTIMA": "Raffmetal S.P.A.", "GRUPPO": "dragonforce", "LINK": "raffmetal.com", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "149.71", "NOTE": "", "SETTORE": "C"}, {"P": "75", "ANNO": "75", "ID": "00075", "DATA": "10/07/2024", "VITTIMA": "P448", "GRUPPO": "akira", "LINK": "p448.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "76", "ANNO": "76", "ID": "00076", "DATA": "15/07/2024", "VITTIMA": "Atos Group", "GRUPPO": "blackbasta", "LINK": "atos.com", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "710", "NOTE": "", "SETTORE": "K"}, {"P": "77", "ANNO": "77", "ID": "00077", "DATA": "17/07/2024", "VITTIMA": "Diatech Lab Line S.R.L.", "GRUPPO": "donutleaks", "LINK": "labline.it", "PROVINCIA": "Ancona", "REGIONE": "Marche", "DATI": "1200", "NOTE": "", "SETTORE": "G"}, {"P": "78", "ANNO": "78", "ID": "00078", "DATA": "17/07/2024", "VITTIMA": "Ministero Della Cultura", "GRUPPO": "madliberator", "LINK": "cultura.gov.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "P"}, {"P": "79", "ANNO": "79", "ID": "00079", "DATA": "17/07/2024", "VITTIMA": "Bucci – Olmi Studio Notarile", "GRUPPO": "everest", "LINK": "studionotarilebucciolmi.it", "PROVINCIA": "Ancona", "REGIONE": "Marche", "DATI": "400", "NOTE": "", "SETTORE": "N"}, {"P": "80", "ANNO": "80", "ID": "00080", "DATA": "18/07/2024", "VITTIMA": "Erma Rtmo S.P.A.", "GRUPPO": "ransomhub", "LINK": "erma-group.com", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "350", "NOTE": "", "SETTORE": "G"}, {"P": "81", "ANNO": "81", "ID": "00081", "DATA": "24/07/2024", "VITTIMA": "Regas S.P.A.", "GRUPPO": "monti", "LINK": "regasenergy.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "D"}, {"P": "82", "ANNO": "82", "ID": "00082", "DATA": "26/07/2024", "VITTIMA": "Nuova Castelli S.P.A.", "GRUPPO": "ransomhub", "LINK": "castelligroup.com", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "300", "NOTE": "", "SETTORE": "C"}, {"P": "83", "ANNO": "83", "ID": "00083", "DATA": "26/07/2024", "VITTIMA": "Lago S.P.A.", "GRUPPO": "ransomhouse", "LINK": "lagodesign.com", "PROVINCIA": "Padova", "REGIONE": "Veneto", "DATI": "450", "NOTE": "", "SETTORE": "C"}, {"P": "84", "ANNO": "84", "ID": "00084", "DATA": "02/08/2024", "VITTIMA": "ENEA Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile", "GRUPPO": "hunters", "LINK": "enea.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "219", "NOTE": "", "SETTORE": "N"}, {"P": "85", "ANNO": "85", "ID": "00085", "DATA": "13/08/2024", "VITTIMA": "FOR REC S.P.A.", "GRUPPO": "blacksuit", "LINK": "forrec.it", "PROVINCIA": "Padova", "REGIONE": "Veneto", "DATI": "236", "NOTE": "", "SETTORE": "C"}, {"P": "86", "ANNO": "86", "ID": "00086", "DATA": "13/08/2024", "VITTIMA": "Azienda Trasporti Pubblici S.P.A. - Sassari", "GRUPPO": "helldown", "LINK": "atpsassari.it", "PROVINCIA": "Sassari", "REGIONE": "Sardegna", "DATI": "65", "NOTE": "", "SETTORE": "H"}, {"P": "87", "ANNO": "87", "ID": "00087", "DATA": "13/08/2024", "VITTIMA": "Albatros S.R.L.", "GRUPPO": "helldown", "LINK": "albatrossrl.com", "PROVINCIA": "Padova", "REGIONE": "Veneto", "DATI": "23", "NOTE": "", "SETTORE": "C"}, {"P": "88", "ANNO": "88", "ID": "00088", "DATA": "15/08/2024", "VITTIMA": "IS.NA.R.T. Istituto Nazionale Ricerche Turistiche S.C.P.A.", "GRUPPO": "ransomhub", "LINK": "isnart.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "10", "NOTE": "", "SETTORE": "N"}, {"P": "89", "ANNO": "89", "ID": "00089", "DATA": "15/08/2024", "VITTIMA": "FD S.R.L.", "GRUPPO": "ciphbit", "LINK": "fdsrl.it", "PROVINCIA": "Taranto", "REGIONE": "Puglia", "DATI": "0", "NOTE": "", "SETTORE": "F"}, {"P": "90", "ANNO": "90", "ID": "00090", "DATA": "16/08/2024", "VITTIMA": "Keios S.R.L", "GRUPPO": "ciphbit", "LINK": "keios.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "167.4", "NOTE": "", "SETTORE": "M"}, {"P": "91", "ANNO": "91", "ID": "00091", "DATA": "16/08/2024", "VITTIMA": "BTS Biogas S.R.L.", "GRUPPO": "hunters", "LINK": "bts-biogas.com", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "D"}, {"P": "92", "ANNO": "92", "ID": "00092", "DATA": "17/08/2024", "VITTIMA": "Teleco SR.L.", "GRUPPO": "stormous", "LINK": "teleco.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "33", "NOTE": "", "SETTORE": "C"}, {"P": "93", "ANNO": "93", "ID": "00093", "DATA": "19/08/2024", "VITTIMA": "Ferraro Group S.P.A.", "GRUPPO": "hunters", "LINK": "ferrarogroup.it", "PROVINCIA": "Vicenza", "REGIONE": "Veneto", "DATI": "210", "NOTE": "", "SETTORE": "C"}, {"P": "94", "ANNO": "94", "ID": "00094", "DATA": "21/08/2024", "VITTIMA": "Luigi Convertini", "GRUPPO": "ciphbit", "LINK": "luigiconvertini.it", "PROVINCIA": "Taranto", "REGIONE": "Puglia", "DATI": "134.55", "NOTE": "", "SETTORE": "C"}, {"P": "95", "ANNO": "95", "ID": "00095", "DATA": "24/08/2024", "VITTIMA": "Studio Legale Associato Isolabella", "GRUPPO": "bianlian", "LINK": "studioisolabella.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "1300", "NOTE": "", "SETTORE": "N"}, {"P": "96", "ANNO": "96", "ID": "00096", "DATA": "27/08/2024", "VITTIMA": "Gruppo Finlogic S.P.A.", "GRUPPO": "meow", "LINK": "finlogic.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "97", "ANNO": "97", "ID": "00097", "DATA": "31/08/2024", "VITTIMA": "Caseificio Alta Valsesia", "GRUPPO": "meow", "LINK": "caseificioaltavalsesia.it", "PROVINCIA": "Vercelli", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "98", "ANNO": "98", "ID": "00098", "DATA": "02/09/2024", "VITTIMA": "Poker S.P.A.", "GRUPPO": "ransomhub", "LINK": "pokerspa.it", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "7", "NOTE": "", "SETTORE": "K"}, {"P": "99", "ANNO": "99", "ID": "00099", "DATA": "06/09/2024", "VITTIMA": "CTE S.P.A.", "GRUPPO": "madliberator", "LINK": "ctelift.com", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "100", "ANNO": "100", "ID": "00100", "DATA": "07/09/2024", "VITTIMA": "Nocciole Marchisio", "GRUPPO": "meow", "LINK": "nocciolemarchisio.it", "PROVINCIA": "Cuneo", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "101", "ANNO": "101", "ID": "00101", "DATA": "09/09/2024", "VITTIMA": "Università degli Studi di Genova", "GRUPPO": "ransomhub", "LINK": "unige.it", "PROVINCIA": "Genova", "REGIONE": "Liguria", "DATI": "18", "NOTE": "", "SETTORE": "Q"}, {"P": "102", "ANNO": "102", "ID": "00102", "DATA": "14/09/2024", "VITTIMA": "Technolog S.R.L.", "GRUPPO": "medusa", "LINK": "technolog.it", "PROVINCIA": "Parma", "REGIONE": "Emilia Romagna", "DATI": "439.4", "NOTE": "", "SETTORE": "K"}, {"P": "103", "ANNO": "103", "ID": "00103", "DATA": "15/09/2024", "VITTIMA": "La Futura S.R.L.", "GRUPPO": "ransomhub", "LINK": "lafuturasrl.it", "PROVINCIA": "Ferrara", "REGIONE": "Emilia Romagna", "DATI": "50", "NOTE": "", "SETTORE": "G"}, {"P": "104", "ANNO": "104", "ID": "00104", "DATA": "15/09/2024", "VITTIMA": "Gino Giglio Generation S.P.A.", "GRUPPO": "arcus", "LINK": "gigliospa.com", "PROVINCIA": "Napoli", "REGIONE": "Campania", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "105", "ANNO": "105", "ID": "00105", "DATA": "19/09/2024", "VITTIMA": "Yesmoke Italy S.R.L.", "GRUPPO": "lockbit3", "LINK": "yesmoke.eu", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "106", "ANNO": "106", "ID": "00106", "DATA": "06/10/2024", "VITTIMA": "Office Group", "GRUPPO": "stormous", "LINK": "officegroup.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "1", "NOTE": "", "SETTORE": "K"}, {"P": "107", "ANNO": "107", "ID": "00107", "DATA": "08/10/2024", "VITTIMA": "Avio e Sforza Amministrazioni Immobiliari", "GRUPPO": "eldorado", "LINK": "avioesforza.it", "PROVINCIA": "Genova", "REGIONE": "Liguria", "DATI": "57.69", "NOTE": "", "SETTORE": "M"}, {"P": "108", "ANNO": "108", "ID": "00108", "DATA": "09/10/2024", "VITTIMA": "Daldoss Elevetronic S.P.A.", "GRUPPO": "8base", "LINK": "daldoss.com", "PROVINCIA": "Trento", "REGIONE": "Trentino Alto Adige", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "109", "ANNO": "109", "ID": "00109", "DATA": "09/10/2024", "VITTIMA": "Studio Navarra & Marzano", "GRUPPO": "sarcoma", "LINK": "studionamar.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "21.8", "NOTE": "", "SETTORE": "N"}, {"P": "110", "ANNO": "110", "ID": "00110", "DATA": "10/10/2024", "VITTIMA": "La Futura S.R.L.", "GRUPPO": "meow", "LINK": "lafuturasrl.it", "PROVINCIA": "Ferrara", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "Vedi anche 00428 del 15/09/2024, di ransomhub", "SETTORE": "G"}, {"P": "111", "ANNO": "111", "ID": "00111", "DATA": "17/10/2024", "VITTIMA": "Auxit S.R.L.", "GRUPPO": "sarcoma", "LINK": "None", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "112", "ANNO": "112", "ID": "00112", "DATA": "20/10/2024", "VITTIMA": "QS Group S.P.A.", "GRUPPO": "ransomhub", "LINK": "qs-group.com", "PROVINCIA": "Ancona", "REGIONE": "Marche", "DATI": "45", "NOTE": "", "SETTORE": "C"}, {"P": "113", "ANNO": "113", "ID": "00113", "DATA": "21/10/2024", "VITTIMA": "La Tazza d'oro S.R.L.", "GRUPPO": "monti", "LINK": "latazzadoro.it", "PROVINCIA": "Cagliari", "REGIONE": "Sardegna", "DATI": "0", "NOTE": "", "SETTORE": "I"}, {"P": "114", "ANNO": "114", "ID": "00114", "DATA": "21/10/2024", "VITTIMA": "Teddy S.P.A.", "GRUPPO": "blacksuit", "LINK": "teddygroup.com", "PROVINCIA": "Rimini", "REGIONE": "Emilia Romagna", "DATI": "1141", "NOTE": "", "SETTORE": "G"}, {"P": "115", "ANNO": "115", "ID": "00115", "DATA": "22/10/2024", "VITTIMA": "Automha S.P.A.", "GRUPPO": "medusa", "LINK": "automha.com", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "308.9", "NOTE": "", "SETTORE": "C"}, {"P": "116", "ANNO": "116", "ID": "00116", "DATA": "24/10/2024", "VITTIMA": "SMEG S.P.A.", "GRUPPO": "interlock", "LINK": "smeg.com", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "710", "NOTE": "", "SETTORE": "C"}, {"P": "117", "ANNO": "117", "ID": "00117", "DATA": "31/10/2024", "VITTIMA": "Bullonerie Galvit S.R.L.", "GRUPPO": "raworld", "LINK": "bulloneriegalvit.it", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "60", "NOTE": "", "SETTORE": "G"}, {"P": "118", "ANNO": "118", "ID": "00118", "DATA": "31/10/2024", "VITTIMA": "Brancaia S.A.R.L.", "GRUPPO": "sarcoma", "LINK": "brancaia.com", "PROVINCIA": "Siena", "REGIONE": "Toscana", "DATI": "12.2", "NOTE": "", "SETTORE": "C"}, {"P": "119", "ANNO": "119", "ID": "00119", "DATA": "05/11/2024", "VITTIMA": "Scolari S.R.L.", "GRUPPO": "dragonforce", "LINK": "scolarisrl.com", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "89.64", "NOTE": "", "SETTORE": "C"}, {"P": "120", "ANNO": "120", "ID": "00120", "DATA": "15/11/2024", "VITTIMA": "Bio-Clima Service S.R.L.", "GRUPPO": "everest", "LINK": "bioclimaservice.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "30.2", "NOTE": "", "SETTORE": "N"}, {"P": "121", "ANNO": "121", "ID": "00121", "DATA": "16/11/2024", "VITTIMA": "Nunziaplast S.R.L.", "GRUPPO": "dragonforce", "LINK": "nunziaplast.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "73.8", "NOTE": "", "SETTORE": "C"}, {"P": "122", "ANNO": "122", "ID": "00122", "DATA": "16/11/2024", "VITTIMA": "Manens S.P.A.", "GRUPPO": "medusa", "LINK": "manens-tifs.com", "PROVINCIA": "Padova", "REGIONE": "Veneto", "DATI": "22.2", "NOTE": "", "SETTORE": "M"}, {"P": "123", "ANNO": "123", "ID": "00123", "DATA": "18/11/2024", "VITTIMA": "Susta S.R.L.", "GRUPPO": "dragonforce", "LINK": "susta-stampi.com", "PROVINCIA": "Teramo", "REGIONE": "Abruzzo", "DATI": "331.87", "NOTE": "", "SETTORE": "C"}, {"P": "124", "ANNO": "124", "ID": "00124", "DATA": "19/11/2024", "VITTIMA": "Onnicar S.R.L.", "GRUPPO": "safepay", "LINK": "onnicar.it", "PROVINCIA": "Cuneo", "REGIONE": "Piemonte", "DATI": "127", "NOTE": "", "SETTORE": "C"}, {"P": "125", "ANNO": "125", "ID": "00125", "DATA": "19/11/2024", "VITTIMA": "ISA S.P.A.", "GRUPPO": "blackbasta", "LINK": "isaitaly.com", "PROVINCIA": "Perugia", "REGIONE": "Umbria", "DATI": "1500", "NOTE": "", "SETTORE": "C"}, {"P": "126", "ANNO": "126", "ID": "00126", "DATA": "26/11/2024", "VITTIMA": "SCM Group", "GRUPPO": "lynx", "LINK": "scmgroup.com", "PROVINCIA": "Rimini", "REGIONE": "Emilia Romagna", "DATI": "700", "NOTE": "", "SETTORE": "C"}, {"P": "127", "ANNO": "127", "ID": "00127", "DATA": "27/11/2024", "VITTIMA": "Bocchi S.R.L.", "GRUPPO": "argonauts", "LINK": "bocchi.it", "PROVINCIA": "Pordenone", "REGIONE": "Friuli Venezia Giulia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "128", "ANNO": "128", "ID": "00128", "DATA": "27/11/2024", "VITTIMA": "Contact S.R.L.", "GRUPPO": "argonauts", "LINK": "contactsrl.eu", "PROVINCIA": "Cagliari", "REGIONE": "Sardegna", "DATI": "100", "NOTE": "", "SETTORE": "C"}, {"P": "129", "ANNO": "129", "ID": "00129", "DATA": "27/11/2024", "VITTIMA": "Avis Intercomunale Arnaldo Colombo", "GRUPPO": "argonauts", "LINK": "avisinterac.it", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "2", "NOTE": "", "SETTORE": "R"}, {"P": "130", "ANNO": "130", "ID": "00130", "DATA": "27/11/2024", "VITTIMA": "AIAD - Federazione Aziende Italiane per l'aerospazio, la Difesa e La Sicurezza", "GRUPPO": "argonauts", "LINK": "aiad.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "300", "NOTE": "", "SETTORE": "N"}, {"P": "131", "ANNO": "131", "ID": "00131", "DATA": "27/11/2024", "VITTIMA": "Crolla Sistemi S.R.L.", "GRUPPO": "argonauts", "LINK": "crollatelecom.it", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "132", "ANNO": "132", "ID": "00132", "DATA": "27/11/2024", "VITTIMA": "FIT-CISL Federazione Italiana Trasporti", "GRUPPO": "argonauts", "LINK": "fitcisl.org", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "133", "ANNO": "133", "ID": "00133", "DATA": "27/11/2024", "VITTIMA": "Bologna FC 1909 S.P.A.", "GRUPPO": "ransomhub", "LINK": "bolognafc.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "200", "NOTE": "", "SETTORE": "S"}, {"P": "134", "ANNO": "134", "ID": "00134", "DATA": "29/11/2024", "VITTIMA": "Coopbox Group S.P.A.", "GRUPPO": "hunters", "LINK": "coopbox.com", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "132", "NOTE": "", "SETTORE": "C"}, {"P": "135", "ANNO": "135", "ID": "00135", "DATA": "30/11/2024", "VITTIMA": "San Siro Stadium", "GRUPPO": "apt73/bashe", "LINK": "sansirostadium.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "1000", "NOTE": "", "SETTORE": "S"}, {"P": "136", "ANNO": "136", "ID": "00136", "DATA": "03/12/2024", "VITTIMA": "Trafilerie Alluminio Alexia S.P.A.", "GRUPPO": "8base", "LINK": "alluminioalexia.com", "PROVINCIA": "Sondrio", "REGIONE": "Lombardia", "DATI": "74", "NOTE": "", "SETTORE": "C"}, {"P": "137", "ANNO": "137", "ID": "00137", "DATA": "03/12/2024", "VITTIMA": "Giorgio Visconti S.P.A.", "GRUPPO": "ransomhub", "LINK": "giorgiovisconti.it", "PROVINCIA": "Alessandria", "REGIONE": "Piemonte", "DATI": "40", "NOTE": "", "SETTORE": "G"}, {"P": "138", "ANNO": "138", "ID": "00138", "DATA": "04/12/2024", "VITTIMA": "NIER Ingegneria S.P.A.", "GRUPPO": "blackbasta", "LINK": "nier.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "1500", "NOTE": "", "SETTORE": "M"}, {"P": "139", "ANNO": "139", "ID": "00139", "DATA": "04/12/2024", "VITTIMA": "SNATT Logistica S.P.A.", "GRUPPO": "blackbasta", "LINK": "snatt.it", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "1500", "NOTE": "", "SETTORE": "H"}, {"P": "140", "ANNO": "140", "ID": "00140", "DATA": "07/12/2024", "VITTIMA": "CO-VER Power Technology S.P.A.", "GRUPPO": "everest", "LINK": "co-ver.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "93", "NOTE": "", "SETTORE": "D"}, {"P": "141", "ANNO": "141", "ID": "00141", "DATA": "11/12/2024", "VITTIMA": "Renée Blanche", "GRUPPO": "akira", "LINK": "reneeblanche.it", "PROVINCIA": "Salerno", "REGIONE": "Campania", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "142", "ANNO": "142", "ID": "00142", "DATA": "16/12/2024", "VITTIMA": "Base Isapis S.R.L.", "GRUPPO": "argonauts", "LINK": "baseisapis.it", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "143", "ANNO": "143", "ID": "00143", "DATA": "18/12/2024", "VITTIMA": "Grimaldi Alliance", "GRUPPO": "blackbasta", "LINK": "grimaldialliance.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "1500", "NOTE": "", "SETTORE": "N"}, {"P": "144", "ANNO": "144", "ID": "00144", "DATA": "28/12/2024", "VITTIMA": "Ire-omba S.P.A.", "GRUPPO": "raworld", "LINK": "ire-omba.it", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "300", "NOTE": "", "SETTORE": "C"}];
 
 const DATA_2025 = [{"P": "145", "ANNO": "1", "ID": "00145", "DATA": "07/01/2025", "VITTIMA": "Ascom S.P.A.", "GRUPPO": "8base", "LINK": "ascom-italy.it", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "156.4", "NOTE": "", "SETTORE": "C"}, {"P": "146", "ANNO": "2", "ID": "00146", "DATA": "11/01/2025", "VITTIMA": "Corob S.P.A.", "GRUPPO": "hunters", "LINK": "corob.com", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "4300", "NOTE": "", "SETTORE": "C"}, {"P": "147", "ANNO": "3", "ID": "00147", "DATA": "13/01/2025", "VITTIMA": "Conad Soc. Coop.", "GRUPPO": "lynx", "LINK": "conad.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "119.32", "NOTE": "", "SETTORE": "G"}, {"P": "148", "ANNO": "4", "ID": "00148", "DATA": "14/01/2025", "VITTIMA": "Boart & Wire S.R.L.", "GRUPPO": "sarcoma", "LINK": "boartandwire.com", "PROVINCIA": "Vicenza", "REGIONE": "Veneto", "DATI": "17", "NOTE": "", "SETTORE": "C"}, {"P": "149", "ANNO": "5", "ID": "00149", "DATA": "16/01/2025", "VITTIMA": "BSE Group S.R.L.", "GRUPPO": "ransomhub", "LINK": "bsegroup.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "108", "NOTE": "", "SETTORE": "F"}, {"P": "150", "ANNO": "6", "ID": "00150", "DATA": "16/01/2025", "VITTIMA": "Volt Infrastructure S.R.L.", "GRUPPO": "everest", "LINK": "voltinfra.com", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "D"}, {"P": "151", "ANNO": "7", "ID": "00151", "DATA": "17/01/2025", "VITTIMA": "Lynx S.P.A.", "GRUPPO": "morpheus", "LINK": "lynxspa.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "152", "ANNO": "8", "ID": "00152", "DATA": "17/01/2025", "VITTIMA": "Divimast S.R.L.", "GRUPPO": "akira", "LINK": "divimast.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "4.1", "NOTE": "", "SETTORE": "K"}, {"P": "153", "ANNO": "9", "ID": "00153", "DATA": "21/01/2025", "VITTIMA": "ge*******.com", "GRUPPO": "cloak", "LINK": "", "PROVINCIA": "Sconosciuta", "REGIONE": "Sconosciuta", "DATI": "0", "NOTE": ""}, {"P": "154", "ANNO": "10", "ID": "00154", "DATA": "24/01/2025", "VITTIMA": "Eltek Group S.P.A.", "GRUPPO": "fog", "LINK": "eltekgroup.com", "PROVINCIA": "Alessandria", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "155", "ANNO": "11", "ID": "00155", "DATA": "29/01/2025", "VITTIMA": "Studio Dati Aziendali S.A.S.", "GRUPPO": "dragonforce", "LINK": "studiomontanini.com", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "135", "NOTE": "", "SETTORE": "N"}, {"P": "156", "ANNO": "12", "ID": "00156", "DATA": "31/01/2025", "VITTIMA": "Akran Intellectual Property S.R.L.", "GRUPPO": "qilin", "LINK": "akran.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "339", "NOTE": "", "SETTORE": "N"}, {"P": "157", "ANNO": "13", "ID": "00157", "DATA": "01/02/2025", "VITTIMA": "Gattelli S.P.A.", "GRUPPO": "arcus", "LINK": "gattelli.it", "PROVINCIA": "Ravenna", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "158", "ANNO": "14", "ID": "00158", "DATA": "03/02/2025", "VITTIMA": "Gruppo Zaccaria EdilZeta S.P.A.", "GRUPPO": "lockbit3", "LINK": "gruppozaccaria.it", "PROVINCIA": "Ragusa", "REGIONE": "Sicilia", "DATI": "33.1", "NOTE": "", "SETTORE": "F"}, {"P": "159", "ANNO": "15", "ID": "00159", "DATA": "06/02/2025", "VITTIMA": "DIEM Università di Salerno", "GRUPPO": "fog", "LINK": "diem.unisa.it", "PROVINCIA": "Salerno", "REGIONE": "Campania", "DATI": "5", "NOTE": "", "SETTORE": "Q"}, {"P": "160", "ANNO": "16", "ID": "00160", "DATA": "11/02/2025", "VITTIMA": "I.B.G S.P.A.", "GRUPPO": "sarcoma", "LINK": "ibgspa.com", "PROVINCIA": "Caserta", "REGIONE": "Campania", "DATI": "149", "NOTE": "", "SETTORE": "C"}, {"P": "161", "ANNO": "17", "ID": "00161", "DATA": "12/02/2025", "VITTIMA": "INGV Istituto Nazionale di Geofisica e Vulcanologia", "GRUPPO": "fog", "LINK": "ingv.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "7", "NOTE": "", "SETTORE": "N"}, {"P": "162", "ANNO": "18", "ID": "00162", "DATA": "13/02/2025", "VITTIMA": "Rotorsim S.R.L. (CAE) - (Leonardo S.P.A.)", "GRUPPO": "threeam", "LINK": "cae.com (leonardo.com)", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "30", "NOTE": "", "SETTORE": "C"}, {"P": "163", "ANNO": "19", "ID": "00163", "DATA": "14/02/2025", "VITTIMA": "Concessioni Autostradali Lombarde S.p.A.", "GRUPPO": "ransomhub", "LINK": "calspa.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "37.1", "NOTE": "", "SETTORE": "H"}, {"P": "164", "ANNO": "20", "ID": "00164", "DATA": "17/02/2025", "VITTIMA": "Cosmed S.R.L.", "GRUPPO": "akira", "LINK": "cosmed.com", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "165", "ANNO": "21", "ID": "00165", "DATA": "20/02/2025", "VITTIMA": "SELT S.R.L. (Aerospace & Defence)", "GRUPPO": "kraken", "LINK": "selt-sistemi.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "166", "ANNO": "22", "ID": "00166", "DATA": "24/02/2025", "VITTIMA": "Everel Group S.p.A.", "GRUPPO": "cactus", "LINK": "everelgroup.com", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "440", "NOTE": "", "SETTORE": "C"}, {"P": "167", "ANNO": "23", "ID": "00167", "DATA": "24/02/2025", "VITTIMA": "Tesi Square S.P.A.", "GRUPPO": "cl0p", "LINK": "tesisquare.com", "PROVINCIA": "Cuneo", "REGIONE": "Piemonte", "DATI": "860.6", "NOTE": "", "SETTORE": "K"}, {"P": "168", "ANNO": "24", "ID": "00168", "DATA": "02/03/2025", "VITTIMA": "Cogesi S.R.L.", "GRUPPO": "lockbit3", "LINK": "gruppocogesi.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "272.9", "NOTE": "", "SETTORE": "N"}, {"P": "169", "ANNO": "25", "ID": "00169", "DATA": "04/03/2025", "VITTIMA": "Fantin Group", "GRUPPO": "akira", "LINK": "fantin.tv", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "170", "ANNO": "26", "ID": "00170", "DATA": "05/03/2025", "VITTIMA": "Piuadrenalina", "GRUPPO": "akira", "LINK": "piuadrenalina.com", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "171", "ANNO": "27", "ID": "00171", "DATA": "06/03/2025", "VITTIMA": "Engicam S.R.L.", "GRUPPO": "fog", "LINK": "engicam.com", "PROVINCIA": "Firenze", "REGIONE": "Toscana", "DATI": "59", "NOTE": "", "SETTORE": "C"}, {"P": "172", "ANNO": "28", "ID": "00172", "DATA": "06/03/2025", "VITTIMA": "Bizcode S.R.L.", "GRUPPO": "fog", "LINK": "bizcode.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "54.5", "NOTE": "", "SETTORE": "K"}, {"P": "173", "ANNO": "29", "ID": "00173", "DATA": "06/03/2025", "VITTIMA": "Fragola S.p.A", "GRUPPO": "weyhro", "LINK": "fragolaspa.com", "PROVINCIA": "Perugia", "REGIONE": "Umbria", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "174", "ANNO": "30", "ID": "00174", "DATA": "11/03/2025", "VITTIMA": "Target senza nome - Italy (42 GB)", "GRUPPO": "sarcoma", "LINK": "", "PROVINCIA": "Sconosciuta", "REGIONE": "Sconosciuta", "DATI": "0", "NOTE": ""}, {"P": "175", "ANNO": "31", "ID": "00175", "DATA": "11/03/2025", "VITTIMA": "Sirius S.R.L.", "GRUPPO": "nitrogen", "LINK": "sirius.to.it", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "542", "NOTE": "", "SETTORE": "K"}, {"P": "176", "ANNO": "32", "ID": "00176", "DATA": "14/03/2025", "VITTIMA": "Tryon S.R.L.", "GRUPPO": "lynx", "LINK": "tryonclima.it", "PROVINCIA": "Vicenza", "REGIONE": "Veneto", "DATI": "8", "NOTE": "", "SETTORE": "F"}, {"P": "177", "ANNO": "33", "ID": "00177", "DATA": "15/03/2025", "VITTIMA": "Casale del Giglio Società Agricola S.R.L.", "GRUPPO": "orca", "LINK": "casaledelgiglio.it", "PROVINCIA": "Latina", "REGIONE": "Lazio", "DATI": "253", "NOTE": "", "SETTORE": "A"}, {"P": "178", "ANNO": "34", "ID": "00178", "DATA": "16/03/2025", "VITTIMA": "Terre Cortesi Moncaro Soc. Coop.", "GRUPPO": "dragonforce", "LINK": "moncaro.com", "PROVINCIA": "Ancona", "REGIONE": "Marche", "DATI": "193.5", "NOTE": "", "SETTORE": "C"}, {"P": "179", "ANNO": "35", "ID": "00179", "DATA": "16/03/2025", "VITTIMA": "MESS Sales S.R.L.", "GRUPPO": "sarcoma", "LINK": "messales.it", "PROVINCIA": "Genova", "REGIONE": "Liguria", "DATI": "36", "NOTE": "", "SETTORE": "C"}, {"P": "180", "ANNO": "36", "ID": "00180", "DATA": "24/03/2025", "VITTIMA": "Solid World Group S.P.A.", "GRUPPO": "ransomhub", "LINK": "solidworld.it", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "103", "NOTE": "", "SETTORE": "K"}, {"P": "181", "ANNO": "37", "ID": "00181", "DATA": "24/03/2025", "VITTIMA": "Studio Marco Vallone", "GRUPPO": "vanhelsing", "LINK": "studiocdlvallone.it", "PROVINCIA": "Monza e della Brianza", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "182", "ANNO": "38", "ID": "00182", "DATA": "24/03/2025", "VITTIMA": "Exemplar S.R.L.", "GRUPPO": "ransomhub", "LINK": "exemplar.com", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "846", "NOTE": "", "SETTORE": "K"}, {"P": "183", "ANNO": "39", "ID": "00183", "DATA": "25/03/2025", "VITTIMA": "Bio-Clima Service S.R.L.", "GRUPPO": "lockbit3", "LINK": "bioclimaservice.it", "PROVINCIA": "Monza e della Brianza", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "Vedi anche 00445 del 15/11/2024, di everest", "SETTORE": "N"}, {"P": "184", "ANNO": "40", "ID": "00184", "DATA": "28/03/2025", "VITTIMA": "Bassi Gianfranco S.R.L.", "GRUPPO": "ransomhub", "LINK": "www.bassi.it", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "185", "ANNO": "41", "ID": "00185", "DATA": "29/03/2025", "VITTIMA": "Geass S.R.L.", "GRUPPO": "sarcoma", "LINK": "geass.it", "PROVINCIA": "Udine", "REGIONE": "Friuli Venezia Giulia", "DATI": "156", "NOTE": "", "SETTORE": "G"}, {"P": "186", "ANNO": "42", "ID": "00186", "DATA": "30/03/2025", "VITTIMA": "OMCI S.P.A.", "GRUPPO": "nightspire", "LINK": "omci.it", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "187", "ANNO": "43", "ID": "00187", "DATA": "02/04/2025", "VITTIMA": "Grandi Molini Italiani S.P.A.", "GRUPPO": "akira", "LINK": "grandimolini.it", "PROVINCIA": "Rovigo", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "188", "ANNO": "44", "ID": "00188", "DATA": "02/04/2025", "VITTIMA": "Prima Power (Prima Industrie) S.P.A.", "GRUPPO": "akira", "LINK": "primapower.com", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "189", "ANNO": "45", "ID": "00189", "DATA": "04/04/2025", "VITTIMA": "Sistel S.R.L.", "GRUPPO": "nightspire", "LINK": "sistel-connections.com", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "190", "ANNO": "46", "ID": "00190", "DATA": "07/04/2025", "VITTIMA": "TIME S.R.L.", "GRUPPO": "akira", "LINK": "timegroup.it", "PROVINCIA": "Lucca", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "191", "ANNO": "47", "ID": "00191", "DATA": "07/04/2025", "VITTIMA": "Asolo Dolce S.P.A.", "GRUPPO": "akira", "LINK": "asolodolce.it", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "192", "ANNO": "48", "ID": "00192", "DATA": "07/04/2025", "VITTIMA": "Telecontrol Vigilanza S.R.L.", "GRUPPO": "ransomhouse", "LINK": "telecontrol.it", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "193", "ANNO": "49", "ID": "00193", "DATA": "07/04/2025", "VITTIMA": "Baucenter S.N.C.", "GRUPPO": "qilin", "LINK": "baucenter.it", "PROVINCIA": "Bolzano", "REGIONE": "Trentino Alto Adige", "DATI": "4", "NOTE": "", "SETTORE": "F"}, {"P": "194", "ANNO": "50", "ID": "00194", "DATA": "08/04/2025", "VITTIMA": "Gruppo C.R S.P.A.", "GRUPPO": "sarcoma", "LINK": "gruppocr.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "255", "NOTE": "", "SETTORE": "G"}, {"P": "195", "ANNO": "51", "ID": "00195", "DATA": "13/04/2025", "VITTIMA": "Service Trade S.P.A.", "GRUPPO": "dragonforce", "LINK": "stitaly.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "89.87", "NOTE": "", "SETTORE": "N"}, {"P": "196", "ANNO": "52", "ID": "00196", "DATA": "16/04/2025", "VITTIMA": "Lamberti S.P.A.", "GRUPPO": "akira", "LINK": "lamberti.com", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "197", "ANNO": "53", "ID": "00197", "DATA": "16/04/2025", "VITTIMA": "Govoni Giuseppe e Daniele S.A.S.", "GRUPPO": "qilin", "LINK": "govonisabbiatrici.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "55", "NOTE": "", "SETTORE": "C"}, {"P": "198", "ANNO": "54", "ID": "00198", "DATA": "17/04/2025", "VITTIMA": "TRALFO S.R.L.Trasporti e Spedizioni", "GRUPPO": "sarcoma", "LINK": "tralfo.com", "PROVINCIA": "Perugia", "REGIONE": "Umbria", "DATI": "34", "NOTE": "", "SETTORE": "H"}, {"P": "199", "ANNO": "55", "ID": "00199", "DATA": "21/04/2025", "VITTIMA": "Bindi S.P.A.", "GRUPPO": "akira", "LINK": "bindistrade.it", "PROVINCIA": "Arezzo", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "F"}, {"P": "200", "ANNO": "56", "ID": "00200", "DATA": "21/04/2025", "VITTIMA": "Tutto Per L’Ufficio S.R.L.", "GRUPPO": "lockbit3", "LINK": "tuttoperlufficio.eu", "PROVINCIA": "Massa", "REGIONE": "Toscana", "DATI": "107.6", "NOTE": "", "SETTORE": "G"}, {"P": "201", "ANNO": "57", "ID": "00201", "DATA": "23/04/2025", "VITTIMA": "Farmo Res S.R.L.", "GRUPPO": "lynx", "LINK": "farmores.com", "PROVINCIA": "Ravenna", "REGIONE": "Emilia Romagna", "DATI": "300", "NOTE": "", "SETTORE": "C"}, {"P": "202", "ANNO": "58", "ID": "00202", "DATA": "23/04/2025", "VITTIMA": "Lemi Group S.R.L.", "GRUPPO": "incransom", "LINK": "lemigroup.it", "PROVINCIA": "Cremona", "REGIONE": "Lombardia", "DATI": "80", "NOTE": "", "SETTORE": "C"}, {"P": "203", "ANNO": "59", "ID": "00203", "DATA": "26/04/2025", "VITTIMA": "MDB S.R.L.", "GRUPPO": "rhysida", "LINK": "mdbsrl.com", "PROVINCIA": "Chieti", "REGIONE": "Abruzzo", "DATI": "1260", "NOTE": "", "SETTORE": "C"}, {"P": "204", "ANNO": "60", "ID": "00204", "DATA": "27/04/2025", "VITTIMA": "**********li.com", "GRUPPO": "cloak", "LINK": "", "PROVINCIA": "Sconosciuta", "REGIONE": "Sconosciuta", "DATI": "0", "NOTE": ""}, {"P": "205", "ANNO": "61", "ID": "00205", "DATA": "27/04/2025", "VITTIMA": "KLINGER Italy S.R.L.", "GRUPPO": "gunra", "LINK": "klinger.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "206", "ANNO": "62", "ID": "00206", "DATA": "30/04/2025", "VITTIMA": "DFL S.R.L. (Distribuzione Ferramenta Lamura)", "GRUPPO": "qilin", "LINK": "nuovadfl.it", "PROVINCIA": "Salerno", "REGIONE": "Campania", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "207", "ANNO": "63", "ID": "00207", "DATA": "01/05/2025", "VITTIMA": "Studio Vaiani Commercialisti", "GRUPPO": "incransom", "LINK": "studiovaiani.it", "PROVINCIA": "Cremona", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "208", "ANNO": "64", "ID": "00208", "DATA": "04/05/2025", "VITTIMA": "LUBIAM Moda per L’Uomo S.P.A.", "GRUPPO": "sarcoma", "LINK": "lubiam.it", "PROVINCIA": "Mantova", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "209", "ANNO": "65", "ID": "00209", "DATA": "08/05/2025", "VITTIMA": "T.consulT", "GRUPPO": "nova", "LINK": "t-consult.it", "PROVINCIA": "Mantova", "REGIONE": "Lombardia", "DATI": "10", "NOTE": "", "SETTORE": "N"}, {"P": "210", "ANNO": "66", "ID": "00210", "DATA": "10/05/2025", "VITTIMA": "Comune di Pisa", "GRUPPO": "nova", "LINK": "comune.pisa.it", "PROVINCIA": "Pisa", "REGIONE": "Toscana", "DATI": "100", "NOTE": "", "SETTORE": "P"}, {"P": "211", "ANNO": "67", "ID": "00211", "DATA": "20/05/2025", "VITTIMA": "STIGA S.P.A.", "GRUPPO": "imncrew", "LINK": "stiga.com", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "180", "NOTE": "", "SETTORE": "C"}, {"P": "212", "ANNO": "68", "ID": "00212", "DATA": "26/05/2025", "VITTIMA": "D.M. Barone S.P.A.", "GRUPPO": "devman", "LINK": "dmbarone.com", "PROVINCIA": "Ragusa", "REGIONE": "Sicilia", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "213", "ANNO": "69", "ID": "00213", "DATA": "26/05/2025", "VITTIMA": "Antea Luce S.R.L.", "GRUPPO": "arcus", "LINK": "antealuce.com", "PROVINCIA": "Forlì-Cesena", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "214", "ANNO": "70", "ID": "00214", "DATA": "26/05/2025", "VITTIMA": "Novaria S.R.L.", "GRUPPO": "killsec", "LINK": "novaria.eu", "PROVINCIA": "Como", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "L"}, {"P": "215", "ANNO": "71", "ID": "00215", "DATA": "26/05/2025", "VITTIMA": "Sama S.R.L.", "GRUPPO": "killsec", "LINK": "sama.bs.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "E"}, {"P": "216", "ANNO": "72", "ID": "00216", "DATA": "27/05/2025", "VITTIMA": "Promosfera S.R.L.", "GRUPPO": "blacknevas", "LINK": "promosfera.com", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "217", "ANNO": "73", "ID": "00217", "DATA": "27/05/2025", "VITTIMA": "Qualitas Commercialisti Associati", "GRUPPO": "direwolf", "LINK": "qualitas.pro", "PROVINCIA": "Lecco", "REGIONE": "Lombardia", "DATI": "350", "NOTE": "", "SETTORE": "N"}, {"P": "218", "ANNO": "74", "ID": "00218", "DATA": "29/05/2025", "VITTIMA": "Termignoni S.P.A.", "GRUPPO": "akira", "LINK": "termignoni.it", "PROVINCIA": "Alessandria", "REGIONE": "Piemonte", "DATI": "1.5", "NOTE": "", "SETTORE": "C"}, {"P": "219", "ANNO": "75", "ID": "00219", "DATA": "29/05/2025", "VITTIMA": "Alliance Healthcare Italia S.P.A.", "GRUPPO": "datacarry", "LINK": "alliance-healthcare.it", "PROVINCIA": "Genova", "REGIONE": "Liguria", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "220", "ANNO": "76", "ID": "00220", "DATA": "01/06/2025", "VITTIMA": "PPM Industries S.P.A.", "GRUPPO": "sarcoma", "LINK": "ppmindustries.com", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "228", "NOTE": "", "SETTORE": "C"}, {"P": "221", "ANNO": "77", "ID": "00221", "DATA": "05/06/2025", "VITTIMA": "RECYCLA S.P.A.", "GRUPPO": "akira", "LINK": "recycla.it", "PROVINCIA": "Pordedone", "REGIONE": "Friuli Venezia Giulia", "DATI": "0", "NOTE": "", "SETTORE": "E"}, {"P": "222", "ANNO": "78", "ID": "00222", "DATA": "06/06/2025", "VITTIMA": "Farmacisti Più Rinaldi S.P.A.", "GRUPPO": "akira", "LINK": "farmacistipiurinaldi.it", "PROVINCIA": "Udine", "REGIONE": "Friuli Venezia Giulia", "DATI": "15", "NOTE": "", "SETTORE": "G"}, {"P": "223", "ANNO": "79", "ID": "00223", "DATA": "09/06/2025", "VITTIMA": "Girva International Broker S.R.L.", "GRUPPO": "qilin", "LINK": "girva.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "L"}, {"P": "224", "ANNO": "80", "ID": "00224", "DATA": "09/06/2025", "VITTIMA": "Dugoni Facility Management S.C.R.L. ", "GRUPPO": "qilin", "LINK": "dugoni.com", "PROVINCIA": "Mantova", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "225", "ANNO": "81", "ID": "00225", "DATA": "11/06/2025", "VITTIMA": "BioAlleva S.R.L.", "GRUPPO": "qilin", "LINK": "bioalleva.it", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "226", "ANNO": "82", "ID": "00226", "DATA": "19/06/2025", "VITTIMA": "Susta S.R.L.", "GRUPPO": "qilin", "LINK": "susta-stampi.com", "PROVINCIA": "Teramo", "REGIONE": "Abruzzo", "DATI": "300", "NOTE": "Vedi anche 00448 del 18/11/2024, di dragonforce", "SETTORE": "C"}, {"P": "227", "ANNO": "83", "ID": "00227", "DATA": "23/06/2025", "VITTIMA": "Fratellanza Popolare Valle del Mugnone Caldine", "GRUPPO": "qilin", "LINK": "caldinesoccorso.it", "PROVINCIA": "Firenze", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "R"}, {"P": "228", "ANNO": "84", "ID": "00228", "DATA": "26/06/2025", "VITTIMA": "Studio Verna Società Professionale", "GRUPPO": "akira", "LINK": "studioverna.it ", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "6.5", "NOTE": "", "SETTORE": "N"}, {"P": "229", "ANNO": "85", "ID": "00229", "DATA": "29/06/2025", "VITTIMA": "Giovanni Montagna", "GRUPPO": "worldleaks", "LINK": "", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "58.4", "NOTE": "Sul DLS: Tiscali"}, {"P": "230", "ANNO": "86", "ID": "00230", "DATA": "30/06/2025", "VITTIMA": "Meleam (Medicina Lavoro e Ambiente) S.P.A.", "GRUPPO": "akira", "LINK": "meleamspa.com", "PROVINCIA": "Bari", "REGIONE": "Puglia", "DATI": "12", "NOTE": "", "SETTORE": "R"}, {"P": "231", "ANNO": "87", "ID": "00231", "DATA": "04/07/2025", "VITTIMA": "Studio Associato Notai Viggiani Bullone Girardi", "GRUPPO": "satanlockv2", "LINK": "studionotarile.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "232", "ANNO": "88", "ID": "00232", "DATA": "07/07/2025", "VITTIMA": "Silent Gliss Italia S.R.L.", "GRUPPO": "payoutsking", "LINK": "silentgliss.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "414", "NOTE": "", "SETTORE": "C"}, {"P": "233", "ANNO": "89", "ID": "00233", "DATA": "07/07/2025", "VITTIMA": "Rhea Vendors Group S.P.A.", "GRUPPO": "payoutsking", "LINK": "rheavendors.com", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "1700", "NOTE": "", "SETTORE": "C"}, {"P": "234", "ANNO": "90", "ID": "00234", "DATA": "07/07/2025", "VITTIMA": "Ridewill S.R.L.", "GRUPPO": "qilin", "LINK": "ridewill.it", "PROVINCIA": "Como", "REGIONE": "Lombardia", "DATI": "48", "NOTE": "", "SETTORE": "G"}, {"P": "235", "ANNO": "91", "ID": "00235", "DATA": "08/07/2025", "VITTIMA": "Volpato Industrie S.P.A.", "GRUPPO": "qilin", "LINK": "volpatoindustrie.it", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "110", "NOTE": "", "SETTORE": "C"}, {"P": "236", "ANNO": "92", "ID": "00236", "DATA": "09/07/2025", "VITTIMA": "Confartigianato Imprese Cuneo", "GRUPPO": "lynx", "LINK": "cuneo.confartigianato.it", "PROVINCIA": "Cuneo", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "237", "ANNO": "93", "ID": "00237", "DATA": "10/07/2025", "VITTIMA": "Nactarome S.P.A.", "GRUPPO": "lynx", "LINK": "nactarome.eu", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "238", "ANNO": "94", "ID": "00238", "DATA": "10/07/2025", "VITTIMA": "WispOne S.R.L.", "GRUPPO": "akira", "LINK": "wispone.it", "PROVINCIA": "Ancona", "REGIONE": "Marche", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "239", "ANNO": "95", "ID": "00239", "DATA": "10/07/2025", "VITTIMA": "Consorzio di Bonifica Adige Po", "GRUPPO": "qilin", "LINK": "adigepo.it", "PROVINCIA": "Rovigo", "REGIONE": "Veneto", "DATI": "101", "NOTE": "", "SETTORE": "P"}, {"P": "240", "ANNO": "96", "ID": "00240", "DATA": "10/07/2025", "VITTIMA": "STE Energy S.R.L.", "GRUPPO": "qilin", "LINK": "ste-energy.com", "PROVINCIA": "Padova", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "241", "ANNO": "97", "ID": "00241", "DATA": "15/07/2025", "VITTIMA": "STUDIO_C - Consulenza e servizi informatici", "GRUPPO": "akira", "LINK": "studio-c.it", "PROVINCIA": "Terni", "REGIONE": "Umbria", "DATI": "0", "NOTE": "", "SETTORE": "K"}, {"P": "242", "ANNO": "98", "ID": "00242", "DATA": "15/07/2025", "VITTIMA": "Mazzoleni Trafilerie Bergamasche S.P.A.", "GRUPPO": "akira", "LINK": "mazzoleni.it", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "2.6", "NOTE": "", "SETTORE": "C"}, {"P": "243", "ANNO": "99", "ID": "00243", "DATA": "15/07/2025", "VITTIMA": "VM Racing di Valdo Matteo", "GRUPPO": "qilin", "LINK": "vmracing.it", "PROVINCIA": "Verona", "REGIONE": "Veneto", "DATI": "83", "NOTE": "", "SETTORE": "G"}, {"P": "244", "ANNO": "100", "ID": "00244", "DATA": "16/07/2025", "VITTIMA": "Accademia S.R.L.", "GRUPPO": "safepay", "LINK": "accademia-srl.com", "PROVINCIA": "Macerata", "REGIONE": "Marche", "DATI": "40.8", "NOTE": "", "SETTORE": "N"}, {"P": "245", "ANNO": "101", "ID": "00245", "DATA": "16/07/2025", "VITTIMA": "Larimart S.P.A.", "GRUPPO": "crypto24", "LINK": "larimart.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "2000", "NOTE": "", "SETTORE": "C"}, {"P": "246", "ANNO": "102", "ID": "00246", "DATA": "16/07/2025", "VITTIMA": "Acetificio Andrea Milano S.R.L.", "GRUPPO": "akira", "LINK": "acetomilano.it", "PROVINCIA": "Napoli", "REGIONE": "Campania", "DATI": "47", "NOTE": "", "SETTORE": "C"}, {"P": "247", "ANNO": "103", "ID": "00247", "DATA": "21/07/2025", "VITTIMA": "Studio Associato Callatroni Bianchi", "GRUPPO": "akira", "LINK": "studiocallatronibianchi.com", "PROVINCIA": "Piacenza", "REGIONE": "Emilia Romagna", "DATI": "1", "NOTE": "", "SETTORE": "N"}, {"P": "248", "ANNO": "104", "ID": "00248", "DATA": "24/07/2025", "VITTIMA": "Fondazione La Biennale di Venezia", "GRUPPO": "incransom", "LINK": "labiennale.org", "PROVINCIA": "Venezia", "REGIONE": "Veneto", "DATI": "800", "NOTE": "", "SETTORE": "S"}, {"P": "249", "ANNO": "105", "ID": "00249", "DATA": "25/07/2025", "VITTIMA": "La Favorita S.R.L.", "GRUPPO": "global", "LINK": "lafavoritaservice.it", "PROVINCIA": "Napoli", "REGIONE": "Campania", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "250", "ANNO": "106", "ID": "00250", "DATA": "26/07/2025", "VITTIMA": "RTC Rete Toscana Classica", "GRUPPO": "global", "LINK": "retetoscanaclassica.it", "PROVINCIA": "Prato", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "J"}, {"P": "251", "ANNO": "107", "ID": "00251", "DATA": "28/07/2025", "VITTIMA": "ACEA S.P.A.", "GRUPPO": "worldleaks", "LINK": "gruppo.acea.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "2900", "NOTE": "", "SETTORE": "D"}, {"P": "252", "ANNO": "108", "ID": "00252", "DATA": "30/07/2025", "VITTIMA": "Restiani S.P.A.", "GRUPPO": "j group", "LINK": "restiani.com", "PROVINCIA": "Alessandria", "REGIONE": "Piemonte", "DATI": "32.3", "NOTE": "", "SETTORE": "D"}, {"P": "253", "ANNO": "109", "ID": "00253", "DATA": "31/07/2025", "VITTIMA": "Framon S.p.A.", "GRUPPO": "dragonforce", "LINK": "framon.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "105", "NOTE": "", "SETTORE": "C"}, {"P": "254", "ANNO": "110", "ID": "00254", "DATA": "02/08/2025", "VITTIMA": "One Gold S.R.L.", "GRUPPO": "imncrew", "LINK": "onegolditalia.it", "PROVINCIA": "Arezzo", "REGIONE": "Toscana", "DATI": "12.9", "NOTE": "", "SETTORE": "C"}, {"P": "255", "ANNO": "111", "ID": "00255", "DATA": "07/08/2025", "VITTIMA": "Triveneta Vetro", "GRUPPO": "spacebears", "LINK": "trivenetavetro.it", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "16.2", "NOTE": "", "SETTORE": "C"}, {"P": "256", "ANNO": "112", "ID": "00256", "DATA": "08/08/2025", "VITTIMA": "Admiral Gaming Network", "GRUPPO": "lynx", "LINK": "admiralgn.it", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "S"}, {"P": "257", "ANNO": "113", "ID": "00257", "DATA": "09/08/2025", "VITTIMA": "Viking Automation", "GRUPPO": "everest", "LINK": "vikingsrl.it", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "258", "ANNO": "114", "ID": "00258", "DATA": "10/08/2025", "VITTIMA": "Alascom S.R.L.", "GRUPPO": "rhysida", "LINK": "alascom.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "993", "NOTE": "", "SETTORE": "K"}, {"P": "259", "ANNO": "115", "ID": "00259", "DATA": "11/08/2025", "VITTIMA": "Speedlogistik", "GRUPPO": "akira", "LINK": "speedlogistik.com", "PROVINCIA": "Venezia", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "H"}, {"P": "260", "ANNO": "116", "ID": "00260", "DATA": "14/08/2025", "VITTIMA": "LIA Liberi Imprenditori Associati", "GRUPPO": "qilin", "LINK": "liabergamo.it", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "14", "NOTE": "", "SETTORE": "N"}, {"P": "261", "ANNO": "117", "ID": "00261", "DATA": "14/08/2025", "VITTIMA": "Studio Legale Casali Angeleri Gentilini Avvocati Associati", "GRUPPO": "direwolf", "LINK": "avvocatocasali.it", "PROVINCIA": "Pavia", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "262", "ANNO": "118", "ID": "00262", "DATA": "15/08/2025", "VITTIMA": "Maselli Misure S.P.A.", "GRUPPO": "sarcoma", "LINK": "maselli.com", "PROVINCIA": "Parma", "REGIONE": "Emilia Romagna", "DATI": "49.5", "NOTE": "", "SETTORE": "C"}, {"P": "263", "ANNO": "119", "ID": "00263", "DATA": "20/08/2025", "VITTIMA": "IDS Ingegneria Dei Sistemi S.P.A.", "GRUPPO": "qilin", "LINK": "idscorporation.com", "PROVINCIA": "Pisa", "REGIONE": "Toscana", "DATI": "161", "NOTE": "", "SETTORE": "C"}, {"P": "264", "ANNO": "120", "ID": "00264", "DATA": "23/08/2025", "VITTIMA": "PPI & Partners", "GRUPPO": "dragonforce", "LINK": "ppidottoricommercialisti.it", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "211", "NOTE": "", "SETTORE": "N"}, {"P": "265", "ANNO": "121", "ID": "00265", "DATA": "23/08/2025", "VITTIMA": "Eco Demolizioni S.R.L.", "GRUPPO": "qilin", "LINK": "ecodemolizionisrl.com", "PROVINCIA": "Rimini", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "F"}, {"P": "266", "ANNO": "122", "ID": "00266", "DATA": "27/08/2025", "VITTIMA": "Inox Laghi S.R.L.", "GRUPPO": "sarcoma", "LINK": "inoxlaghi.com", "PROVINCIA": "Varese", "REGIONE": "Lombardia", "DATI": "384", "NOTE": "", "SETTORE": "C"}, {"P": "267", "ANNO": "123", "ID": "00267", "DATA": "29/08/2025", "VITTIMA": "Zanetti S.R.L.", "GRUPPO": "safepay", "LINK": "zanettisrl.it", "PROVINCIA": "Trento", "REGIONE": "Trentino Alto Adige", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "268", "ANNO": "124", "ID": "00268", "DATA": "02/09/2025", "VITTIMA": "Cordeiro Guerra & Associati", "GRUPPO": "everest", "LINK": "cordeiroguerra.it", "PROVINCIA": "Firenze", "REGIONE": "Toscana", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "269", "ANNO": "125", "ID": "00269", "DATA": "15/09/2025", "VITTIMA": "CBR S.R.L.", "GRUPPO": "incransom", "LINK": "cbl-srl.it", "PROVINCIA": "Vicenza", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "D"}, {"P": "270", "ANNO": "126", "ID": "00270", "DATA": "15/09/2025", "VITTIMA": "Studio Legale MFO Italia", "GRUPPO": "everest", "LINK": "mfoitalia.eu", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "271", "ANNO": "127", "ID": "00271", "DATA": "15/09/2025", "VITTIMA": "Key 4 Energy S.R.L", "GRUPPO": "everest", "LINK": "key4energy.eu", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "D"}, {"P": "272", "ANNO": "128", "ID": "00272", "DATA": "15/09/2025", "VITTIMA": "Studio Legale Tisot Iuris", "GRUPPO": "everest", "LINK": "tisotiuris.com", "PROVINCIA": "Bolzano", "REGIONE": "Trentino Alto Adige", "DATI": "0", "NOTE": "", "SETTORE": "N"}, {"P": "273", "ANNO": "129", "ID": "00273", "DATA": "15/09/2025", "VITTIMA": "Professional Trust Company S.P.A.", "GRUPPO": "everest", "LINK": "professionaltrustcompany.com", "PROVINCIA": "Bolzano", "REGIONE": "Trentino Alto Adige", "DATI": "0", "NOTE": "", "SETTORE": "L"}, {"P": "274", "ANNO": "130", "ID": "00274", "DATA": "17/09/2025", "VITTIMA": "Pieffe Auto Prezioso Group S.R.L.", "GRUPPO": "qilin", "LINK": "pieffeautogroup.it", "PROVINCIA": "Teramo", "REGIONE": "Abruzzo", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "275", "ANNO": "131", "ID": "00275", "DATA": "18/09/2025", "VITTIMA": "Generali Assicurazioni ", "GRUPPO": "crypto24", "LINK": "generali.com", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "1", "NOTE": "", "SETTORE": "L"}, {"P": "276", "ANNO": "132", "ID": "00276", "DATA": "25/09/2025", "VITTIMA": "Speri S.P.A.", "GRUPPO": "qilin", "LINK": "sperispa.com", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "690", "NOTE": "", "SETTORE": "M"}, {"P": "277", "ANNO": "133", "ID": "00277", "DATA": "08/10/2025", "VITTIMA": "Tecnomarket", "GRUPPO": "sinobi", "LINK": "tecnomarketrubiera.it", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "7.5", "NOTE": "", "SETTORE": "G"}, {"P": "278", "ANNO": "134", "ID": "00278", "DATA": "12/10/2025", "VITTIMA": "Valtorta - Raising S.R.L.", "GRUPPO": "qilin", "LINK": "valtortagru.com", "PROVINCIA": "Monza e della Brianza", "REGIONE": "Lombardia", "DATI": "83", "NOTE": "", "SETTORE": "C"}, {"P": "279", "ANNO": "135", "ID": "00279", "DATA": "14/10/2025", "VITTIMA": "ICET Studios S.R.L.", "GRUPPO": "thegentlemen", "LINK": "icetstudios.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "J"}, {"P": "280", "ANNO": "136", "ID": "00280", "DATA": "14/10/2025", "VITTIMA": "Autorotor S.R.L.", "GRUPPO": "dragonforce", "LINK": "autorotorgroup.com", "PROVINCIA": "Cremona", "REGIONE": "Lombardia", "DATI": "124.64", "NOTE": "", "SETTORE": "C"}, {"P": "281", "ANNO": "137", "ID": "00281", "DATA": "20/10/2025", "VITTIMA": "Imagicle S.P.A.", "GRUPPO": "medusa", "LINK": "imagicle.com", "PROVINCIA": "Lucca", "REGIONE": "Toscana", "DATI": "78.17", "NOTE": "", "SETTORE": "K"}, {"P": "282", "ANNO": "138", "ID": "00282", "DATA": "21/10/2025", "VITTIMA": "Microdevice S.R.L.", "GRUPPO": "beast", "LINK": "microdevice.com", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "283", "ANNO": "139", "ID": "00283", "DATA": "25/10/2025", "VITTIMA": "CEF Cooperativa Esercenti Farmacia S.C.R.L.", "GRUPPO": "medusa", "LINK": "cef-farma.it", "PROVINCIA": "Brescia", "REGIONE": "Lombardia", "DATI": "85.86", "NOTE": "", "SETTORE": "G"}, {"P": "284", "ANNO": "140", "ID": "00284", "DATA": "05/11/2025", "VITTIMA": "Francehopital", "GRUPPO": "qilin", "LINK": "francehopital.com", "PROVINCIA": "Bolzano", "REGIONE": "Trentino Alto Adige", "DATI": "279", "NOTE": "", "SETTORE": "C"}, {"P": "285", "ANNO": "141", "ID": "00285", "DATA": "07/11/2025", "VITTIMA": "Studio Corvo Parma", "GRUPPO": "qilin", "LINK": "studiocorvo.com", "PROVINCIA": "Parma", "REGIONE": "Emilia Romagna", "DATI": "42", "NOTE": "", "SETTORE": "N"}, {"P": "286", "ANNO": "142", "ID": "00286", "DATA": "08/11/2025", "VITTIMA": "Ponzini S.P.A.", "GRUPPO": "dragonforce", "LINK": "ponzini.com", "PROVINCIA": "Monza e della Brianza", "REGIONE": "Lombardia", "DATI": "314", "NOTE": "", "SETTORE": "C"}, {"P": "287", "ANNO": "143", "ID": "00287", "DATA": "10/11/2025", "VITTIMA": "SIAD S.P.A.", "GRUPPO": "everest", "LINK": "siad.com", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "191", "NOTE": "", "SETTORE": "C"}, {"P": "288", "ANNO": "144", "ID": "00288", "DATA": "12/11/2025", "VITTIMA": "Fulgar S.P.A.", "GRUPPO": "ransomhouse", "LINK": "fulgar.com", "PROVINCIA": "Mantova", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "289", "ANNO": "145", "ID": "00289", "DATA": "12/11/2025", "VITTIMA": "Galileo S.R.L.", "GRUPPO": "incransom", "LINK": "classtile.it", "PROVINCIA": "Modena", "REGIONE": "Emilia Romagna", "DATI": "286", "NOTE": "", "SETTORE": "C"}, {"P": "290", "ANNO": "146", "ID": "00290", "DATA": "13/11/2025", "VITTIMA": "Viabizzuno S.P.A.", "GRUPPO": "qilin", "LINK": "viabizzuno.com", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "291", "ANNO": "147", "ID": "00291", "DATA": "15/11/2025", "VITTIMA": "FREEDL Group S.R.L.", "GRUPPO": "qilin", "LINK": "freedlgroup.it", "PROVINCIA": "Mantova", "REGIONE": "Lombardia", "DATI": "100", "NOTE": "", "SETTORE": "N"}, {"P": "292", "ANNO": "148", "ID": "00292", "DATA": "18/11/2025", "VITTIMA": "Istituto Comprensivo di Cavaglià", "GRUPPO": "safepay", "LINK": "istitutocomprensivo-cavaglia.edu.it", "PROVINCIA": "Biella", "REGIONE": "Piemonte", "DATI": "0", "NOTE": "", "SETTORE": "Q"}, {"P": "293", "ANNO": "149", "ID": "00293", "DATA": "24/11/2025", "VITTIMA": "Talarico S.R.L.", "GRUPPO": "thegentlemen", "LINK": "talaricosrl.it", "PROVINCIA": "Crotone", "REGIONE": "Calabria", "DATI": "0", "NOTE": "", "SETTORE": "F"}, {"P": "294", "ANNO": "150", "ID": "00294", "DATA": "30/11/2025", "VITTIMA": "ILCA Targhe S.R.L.", "GRUPPO": "qilin", "LINK": "ilcatarghe.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "295", "ANNO": "151", "ID": "00295", "DATA": "30/11/2025", "VITTIMA": "Battaglioli SR.L.", "GRUPPO": "qilin", "LINK": "battaglioli.it", "PROVINCIA": "Bologna", "REGIONE": "Emilia Romagna", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "296", "ANNO": "152", "ID": "00296", "DATA": "01/12/2025", "VITTIMA": "m*tt**ca**r**.**.it", "GRUPPO": "devman", "LINK": "", "PROVINCIA": "Sconosciuta", "REGIONE": "Sconosciuta", "DATI": "0", "NOTE": ""}, {"P": "297", "ANNO": "153", "ID": "00297", "DATA": "02/12/2025", "VITTIMA": "Saca Industrie S.P.A.", "GRUPPO": "qilin", "LINK": "sacaspa.it", "PROVINCIA": "Treviso", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "298", "ANNO": "154", "ID": "00298", "DATA": "06/12/2025", "VITTIMA": "Camomilla", "GRUPPO": "datacarry", "LINK": "camomillaitalia.com", "PROVINCIA": "Napoli", "REGIONE": "Campania", "DATI": "0", "NOTE": "", "SETTORE": "G"}, {"P": "299", "ANNO": "155", "ID": "00299", "DATA": "07/12/2025", "VITTIMA": "Milano Ristorazione S.P.A. ", "GRUPPO": "lockbit5", "LINK": "milanoristorazione.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "171.6", "NOTE": "", "SETTORE": "I"}, {"P": "300", "ANNO": "156", "ID": "00300", "DATA": "07/12/2025", "VITTIMA": "Iscot Italia S.P.A.", "GRUPPO": "lockbit5", "LINK": "iscot.it", "PROVINCIA": "Torino", "REGIONE": "Piemonte", "DATI": "12.7", "NOTE": "", "SETTORE": "N"}, {"P": "301", "ANNO": "157", "ID": "00301", "DATA": "07/12/2025", "VITTIMA": "Comune di Balmuccia", "GRUPPO": "lockbit5", "LINK": "comune.balmuccia.vc.it", "PROVINCIA": "Vercelli", "REGIONE": "Piemonte", "DATI": "86", "NOTE": "", "SETTORE": "P"}, {"P": "302", "ANNO": "158", "ID": "00302", "DATA": "10/12/2025", "VITTIMA": "CDF Capuano Distribuzione Fresco", "GRUPPO": "qilin", "LINK": "capuanodistribuzione.com", "PROVINCIA": "Lodi", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "H"}, {"P": "303", "ANNO": "159", "ID": "00303", "DATA": "15/12/2025", "VITTIMA": "Studio DGP Dottori Commercialisti ", "GRUPPO": "ms13-089", "LINK": "dgpcommercialisti.it", "PROVINCIA": "Reggio Emilia", "REGIONE": "Emilia Romagna", "DATI": "5.7", "NOTE": "", "SETTORE": "N"}, {"P": "304", "ANNO": "160", "ID": "00304", "DATA": "16/12/2025", "VITTIMA": "ELC Electroconsult S.P.A.", "GRUPPO": "everest", "LINK": "elc-electroconsult.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "93.39", "NOTE": "", "SETTORE": "N"}, {"P": "305", "ANNO": "161", "ID": "00305", "DATA": "16/12/2025", "VITTIMA": "Aircond S.R.L.", "GRUPPO": "sinobi", "LINK": "", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "0", "NOTE": "", "SETTORE": "F"}, {"P": "306", "ANNO": "162", "ID": "00306", "DATA": "18/12/2025", "VITTIMA": "Fhiaba S.R.L.", "GRUPPO": "sinobi", "LINK": "fhiaba.com", "PROVINCIA": "Pordedone", "REGIONE": "Friuli Venezia Giulia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "307", "ANNO": "163", "ID": "00307", "DATA": "19/12/2025", "VITTIMA": "Callipo Group S.R.L.", "GRUPPO": "medusa", "LINK": "callipogroup.com", "PROVINCIA": "Vibo Valentia", "REGIONE": "Calabria", "DATI": "66.62", "NOTE": "", "SETTORE": "C"}, {"P": "308", "ANNO": "164", "ID": "00308", "DATA": "21/12/2025", "VITTIMA": "Talarico S.R.L.", "GRUPPO": "incransom", "LINK": "talaricosrl.it", "PROVINCIA": "Crotone", "REGIONE": "Calabria", "DATI": "0", "NOTE": "Vedi anche 00618 del 24/11/2025, di thegentlemen", "SETTORE": "F"}, {"P": "309", "ANNO": "165", "ID": "00309", "DATA": "22/12/2025", "VITTIMA": "Callipo Group S.R.L.", "GRUPPO": "qilin", "LINK": "callipogroup.com", "PROVINCIA": "Vibo Valentia", "REGIONE": "Calabria", "DATI": "0", "NOTE": "Vedi anche 00632 del 19/12/2025, di medusa", "SETTORE": "C"}, {"P": "310", "ANNO": "166", "ID": "00310", "DATA": "22/12/2025", "VITTIMA": "GIV S.R.L.", "GRUPPO": "qilin", "LINK": "givsrl.com", "PROVINCIA": "Roma", "REGIONE": "Lazio", "DATI": "63", "NOTE": "", "SETTORE": "C"}, {"P": "311", "ANNO": "167", "ID": "00311", "DATA": "23/12/2025", "VITTIMA": "DAI Distributori Automatici S.P.N.Q.", "GRUPPO": "qilin", "LINK": "daispa.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "I"}, {"P": "312", "ANNO": "168", "ID": "00312", "DATA": "26/12/2025", "VITTIMA": "SAV Antivibranti S.R.L.", "GRUPPO": "lockbit5", "LINK": "savantivibranti.com", "PROVINCIA": "Bergamo", "REGIONE": "Lombardia", "DATI": "22.1", "NOTE": "", "SETTORE": "C"}, {"P": "313", "ANNO": "169", "ID": "00313", "DATA": "26/12/2025", "VITTIMA": "Veplastic S.P.A.", "GRUPPO": "chaos", "LINK": "veplastic.com", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "314", "ANNO": "170", "ID": "00314", "DATA": "27/12/2025", "VITTIMA": "Elad S.R.L.", "GRUPPO": "safepay", "LINK": "studioelad.it", "PROVINCIA": "Vicenza", "REGIONE": "Veneto", "DATI": "0", "NOTE": "", "SETTORE": "M"}, {"P": "315", "ANNO": "171", "ID": "00315", "DATA": "28/12/2025", "VITTIMA": "Silanos S.R.L.", "GRUPPO": "warlock", "LINK": "silanos.it", "PROVINCIA": "Milano", "REGIONE": "Lombardia", "DATI": "0", "NOTE": "", "SETTORE": "C"}, {"P": "316", "ANNO": "172", "ID": "00316", "DATA": "29/12/2025", "VITTIMA": "SeacSub S.P.A.", "GRUPPO": "qilin", "LINK": "seacsub.com", "PROVINCIA": "Genova", "REGIONE": "Liguria", "DATI": "0", "NOTE": "", "SETTORE": "C"}];
@@ -5096,7 +4593,7 @@ document.getElementById('settoreFilter').addEventListener('change', checkToolbar
 document.getElementById('settoreFilter').addEventListener('change', () => { currentPage = 1; updateURL(); render(); });
 
 populate();
-initFromURL();
+// DS_STABILE_672: initFromURL() spostata in fondo a questo script (prima groupsMode non esisteva ancora: con ?anno=… la pagina si bloccava)
 updateToolbarTotalGroups();
 const fv = document.getElementById('footerVersion'); if (fv) fv.textContent = VERSION_LABEL;
 buildStats();
@@ -6556,6 +6053,9 @@ function exportJSON() {
   document.body.appendChild(a); a.click();
   document.body.removeChild(a); URL.revokeObjectURL(url);
 }
+
+// DS_STABILE_672: ripristino dei filtri dall'indirizzo, ora che tutte le variabili esistono
+initFromURL();
 </script>
 
 <footer class="site-footer">
@@ -7610,7 +7110,7 @@ window.lvGo = function(id, tab){
 
 // ── TEST_GRAFICA_38 · CHANGELOG: novità e guida alle funzioni (finestra aperta dalla voce rossa nel menu) ──
 (function(){
-  const HTML = "<div class=\"lv-cl-head\"><span class=\"lv-eyebrow\">Guida</span><h2>Guida alla piattaforma e novità</h2></div>\n<div class=\"lv-cl-tabs\" role=\"tablist\"><button type=\"button\" class=\"on\" data-t=\"guida\" role=\"tab\">Funzioni</button><button type=\"button\" data-t=\"novita\" role=\"tab\">Novità</button><button type=\"button\" data-t=\"wb\" role=\"tab\">Servizio whistleblowing</button><span class=\"lv-cl-log\"><i>Storico completo delle versioni:</i> <a href=\"https://github.com/ransomNews/RedACT/blob/main/changelog.md\" target=\"_blank\" rel=\"noopener\">Changelog ufficiale ↗</a></span></div>\n\n<div class=\"lv-cl-pan on\" data-p=\"guida\">\n<p class=\"lv-cl-intro\">ransomNews raccoglie le rivendicazioni ransomware contro organizzazioni italiane pubblicate sui siti dei gruppi criminali (DLS), dall'8 ottobre 2020. Ogni rivendicazione è verificata manualmente. Questa guida descrive tutto ciò che si può fare sulla piattaforma, sezione per sezione, nell'ordine in cui compare nella pagina.</p>\n\n<h3>1 · Barra superiore</h3>\n<ul>\n<li><b>Sezioni</b>: Ultime, Archivio, Cestino, Gruppi, Trend, Statistiche, Heatmap, Semestrali e Guida portano direttamente alla parte della pagina; la barra resta sempre visibile. Sugli schermi più stretti le stesse voci sono nel menu <b>☰ Sezioni</b>.</li>\n<li><b>PRESS</b>: pagina dedicata agli incidenti informatici documentati da fonti giornalistiche e istituzionali, senza rivendicazione ufficiale da parte di gruppi ransomware.</li>\n<li><b>API</b>: documentazione per scaricare i dati in modo automatico. <b>RSS</b>: feed delle ultime rivendicazioni, da seguire con qualsiasi lettore di feed.</li>\n<li><b>Tema chiaro / scuro</b>: interruttore in alto a destra.</li>\n<li><b>Sul telefono</b>: in alto ci sono il pulsante <b>Guida</b> e l'icona <b>PRESS</b>; sopra l'archivio un riepilogo con totali, rivendicazioni dell'anno, ultimi 30 giorni e gruppi attivi. Statistiche, mappa e tabelle sono disponibili dal computer o dal tablet.</li>\n</ul>\n\n<h3>2 · Trend mensile</h3>\n<ul>\n<li>Confronta mese per mese il numero di rivendicazioni di due anni; sotto ogni coppia di colonne c'è la variazione percentuale.</li>\n<li>Dal menu a tendina si sceglie la coppia di anni da confrontare.</li>\n</ul>\n\n<h3>3 · Riepilogo e contatori</h3>\n<ul>\n<li><b>Riga di riepilogo</b>: totale delle rivendicazioni, gruppi coinvolti, dati pubblicati in TB e data dell'ultima rivendicazione.</li>\n<li><b>Contatori principali</b>: gruppi a catalogo, gruppi attivi nell'anno, rivendicazioni del mese, rivendicazioni totali e dati pubblicati. Il mini-grafico mostra l'andamento degli ultimi 12 mesi. I dati pubblicati sono in TB (1 TB = 1.000 GB), con sotto il valore esatto in GB.</li>\n<li><b>Attività recente</b>: rivendicazioni degli ultimi 7, 30 e 90 giorni con la variazione rispetto al periodo precedente; gruppi attivi e regioni colpite negli ultimi 30 giorni.</li>\n</ul>\n\n<h3>4 · Ultime rivendicazioni e mappa</h3>\n<ul>\n<li><b>Ultime rivendicazioni</b>: elenco delle più recenti con data, vittima, gruppo e sagoma della regione colpita. Clic sulla riga: si apre la scheda della rivendicazione. Clic sul gruppo: si apre la scheda del gruppo.</li>\n<li>Passando il mouse sulla sagoma compare il nome della regione, che si illumina sulla mappa; un clic sulla sagoma fissa l'evidenziazione.</li>\n<li><b>Mappa dell'Italia</b>: regioni colorate in base al numero di rivendicazioni negli ultimi 30 giorni, nell'anno in corso o dal 2020 (pulsanti sopra la mappa); sotto c'è la classifica delle regioni. Clic su una regione della mappa: l'archivio si apre filtrato su quella regione e sul periodo scelto (ultimi 30 giorni, anno o dal 2020), quindi le card coincidono con il numero mostrato.</li>\n<li><b>Gruppi più attivi</b> e <b>Settori ATECO</b> degli ultimi 30 giorni, con la variazione rispetto ai 30 giorni precedenti.</li>\n<li>Clic sul nome di una regione nella classifica sotto la mappa o di un settore: si apre la scheda della regione o del settore. Clic sul nome di un gruppo: si apre la scheda del gruppo.</li>\n</ul>\n\n<h3>5 · Statistiche</h3>\n<ul>\n<li><b>Box degli anni</b>: rivendicazioni e dati pubblicati (in GB) anno per anno; l'anno in corso è evidenziato in verde.</li>\n<li><b>Dal 2020 a oggi</b> e <b>Anno in corso</b>: Top 5 di gruppi, regioni e settori ATECO e ripartizione per aree NUTS 1 (Nord-Ovest, Nord-Est, Centro, Sud, Isole e Sconosciuta), con percentuali a due decimali calcolate sul totale delle rivendicazioni.</li>\n<li><b>Top 5 dati pubblicati</b>: i gruppi che hanno pubblicato più dati, in totale e nell'anno in corso.</li>\n<li><b>Mostra tutte (N)</b>: apre la classifica completa, con un campo per filtrarla. Le regioni sono sempre tutte e 20, anche quelle senza rivendicazioni.</li>\n<li><b>Clic sui nomi</b>: passando il mouse il nome si sottolinea. Un gruppo apre la scheda del gruppo; una regione, un'area NUTS 1 o un settore aprono la relativa scheda. Vale anche nelle finestre “Mostra tutte”.</li>\n</ul>\n\n<h3>6 · Archivio delle rivendicazioni</h3>\n<ul>\n<li><b>Linguette</b>: Tutti, un anno alla volta e Cestino, ognuna con il proprio conteggio. Il pulsante <b>Catalogo Gruppi</b>, con il numero dei gruppi, è il primo a sinistra nella barra di ricerca.</li>\n<li><b>Card della rivendicazione</b>: numero, data, gruppo, vittima, sito, settore ATECO, provincia, regione, area NUTS 1, eventuali note e dati pubblicati. Il colore dei dati pubblicati indica la quantità: <b>Critico</b> oltre 500 GB, <b>Alto</b> 100–500 GB, <b>Medio</b> 1–100 GB, <b>Basso</b> sotto 1 GB. L'etichetta <b>NEW</b> contrassegna le rivendicazioni dell'ultima data registrata.</li>\n<li><b>Filtri a tendina</b>: regione, gruppo e settore ATECO, più l'intervallo di date. Si possono usare insieme tra loro e con la ricerca. Il filtro per area NUTS 1, impostato dal pulsante “Apri nell'archivio” della scheda dell'area, compare come etichetta sopra l'archivio e si toglie con la sua ✕. <b>✕ reset ricerca</b> azzera tutto.</li>\n<li><b>Esportazione</b>: ↓ CSV e ↓ JSON scaricano le rivendicazioni visualizzate in quel momento, con ricerca e filtri applicati.</li>\n<li><b>Indirizzo condivisibile</b>: ricerca, filtri, linguetta e pagina restano nell'indirizzo del browser; copiandolo si condivide esattamente la stessa vista.</li>\n<li><b>Cestino</b>: conserva la versione provvisoria (anonima o parziale) delle rivendicazioni identificate in seguito, con lo stesso numero della card definitiva. Non altera conteggi, statistiche ed esportazioni.</li>\n<li><b>Catalogo Gruppi</b>: una card per ogni gruppo registrato, con nazionalità presunta, anno della prima rivendicazione, totale delle rivendicazioni, dati pubblicati e numero di link DLS. Il pallino verde indica i gruppi attivi nell'anno in corso, quello rosso i gruppi senza rivendicazioni nell'anno. I pulsanti <b>Attivi</b> (con l'anno in corso) e <b>Tutti</b> mostrano solo i gruppi con rivendicazioni nell'anno oppure l'intero catalogo; dal 1° gennaio il primo pulsante passa da solo al nuovo anno. Un clic sulla card o su <b>Apri la scheda →</b> apre la scheda completa del gruppo.</li>\n</ul>\n\n<h3>7 · Motore di ricerca</h3>\n<p>Il campo di ricerca dell'archivio cerca in tutte le informazioni di ogni rivendicazione:</p>\n<ul>\n<li><b>Vittima</b> (nome o parte del nome) e <b>sito</b> (es. <code>arrigoni.it</code>).</li>\n<li><b>Gruppo</b>, anche solo una parte del nome: <code>lockbit</code> trova tutte le versioni del gruppo.</li>\n<li><b>Nazionalità del gruppo</b> (es. <code>russia</code>).</li>\n<li><b>Regione</b>, <b>provincia</b> e <b>area NUTS 1</b> (es. <code>lombardia</code>, <code>como</code>, <code>nord-ovest</code>, <code>isole</code>).</li>\n<li><b>Settore ATECO</b>: la lettera (<code>settore C</code>), il nome breve o quello completo (es. <code>manifatturiero</code>).</li>\n<li><b>Data</b>: <code>16/11/2026</code>, <code>11/2026</code>, <code>novembre 2026</code> oppure solo l'anno <code>2026</code>.</li>\n<li><b>Numero della card</b>: <code>#00912</code> oppure <code>912</code>.</li>\n<li><b>Note</b> (es. <code>vedi anche</code>).</li>\n</ul>\n<p><b>Più parole insieme</b>: si possono combinare liberamente e devono comparire tutte. Esempio: <code>qilin lombardia 2026</code> mostra le rivendicazioni di Qilin in Lombardia nel 2026.</p>\n<p><b>Accenti e maiuscole non contano</b>: <code>societa</code> trova anche “Società”.</p>\n<p><b>Suggerimenti mentre si scrive</b>: dalla seconda lettera compaiono gruppi, regioni e settori ATECO che corrispondono, con accanto il numero di risultati che si otterranno. Si sceglie con il mouse oppure con le frecce ↑ ↓ e Invio; Esc chiude l'elenco. La scelta completa solo l'ultima parola scritta: <code>lombardia qi</code> diventa <code>lombardia qilin</code>.</p>\n<p><b>Parole evidenziate</b>: nelle card dei risultati le parole cercate sono evidenziate in giallo, così si vede subito perché la card è uscita.</p>\n<p><b>Forse cercavi</b>: se una ricerca non dà risultati per un errore di battitura (es. <code>lombadia</code>, <code>quilin</code>), sotto la barra compare la ricerca corretta con il numero di risultati; un clic la applica.</p>\n<p>La ricerca vale nella linguetta aperta e si combina con i filtri. Nel Catalogo Gruppi cerca nel nome del gruppo.</p>\n\n<h3>8 · Schede</h3>\n<ul>\n<li><b>Scheda della rivendicazione</b>: si apre con un clic su una rivendicazione (ultime rivendicazioni o ⤢ nelle card dell'archivio). Mostra tutti i dati e il pulsante <b>🔗 Copia link</b>: il link (indirizzo della dashboard seguito da <code>#</code> e dal numero, es. <code>#00912</code>) apre direttamente quella scheda.</li>\n<li><b>Scheda del gruppo</b>: si apre con un clic sul nome di un gruppo (Catalogo Gruppi, card dell'archivio, ultime rivendicazioni, Gruppi più attivi, classifiche). Mostra nazionalità presunta, se il gruppo è attivo, totale delle rivendicazioni, rivendicazioni dell'anno, dati pubblicati, prima e ultima rivendicazione, andamento degli ultimi 24 mesi, regioni e settori colpiti ed elenco completo delle rivendicazioni. Per i gruppi del catalogo mostra anche i <b>link DLS</b>, cioè gli indirizzi dei siti di pubblicazione del gruppo, con il pulsante per copiarli; i link .onion si aprono solo con Tor Browser.</li>\n<li><b>Scheda della regione, dell'area NUTS 1 e del settore</b>: si apre con un clic sul nome nei box delle statistiche, nella classifica sotto la mappa, nelle finestre “Mostra tutte” e nelle altre schede. Mostra totale delle rivendicazioni, rivendicazioni dell'anno, dati pubblicati, prima e ultima rivendicazione, andamento degli ultimi 24 mesi, due classifiche (gruppi e settori per una regione; gruppi e regioni per un settore; regioni e gruppi per un'area) ed elenco completo delle rivendicazioni. Il pulsante <b>Apri nell'archivio</b> mostra le stesse rivendicazioni nell'archivio, filtrate sul periodo del box di partenza (tutte, anno in corso o ultimi 30 giorni). Lo stesso pulsante è presente nella scheda del gruppo.</li>\n<li>Dentro le schede i nomi di gruppi, regioni e settori sono cliccabili e aprono la loro scheda; un clic su una rivendicazione ne apre la scheda.</li>\n<li>Le schede si chiudono con ✕, con Esc o con un clic fuori.</li>\n</ul>\n\n<h3>9 · Heatmap e statistiche semestrali</h3>\n<ul>\n<li><b>Heatmap</b>: rivendicazioni mese per mese per gruppo, regione, area NUTS 1, settore o dati pubblicati, anno per anno. Più il rosso della cella è intenso, più rivendicazioni (o dati) ci sono in quel mese; il mese in corso è evidenziato. Un clic su una cella o su un totale filtra l'archivio; <b>✕ reset heatmap</b> rimuove il filtro. Un clic sul nome (gruppo, regione, area o settore) apre la sua scheda.</li>\n<li><b>Statistiche semestrali ed annuali</b>: le stesse voci per 1° semestre, 2° semestre o anno intero, anno per anno.</li>\n</ul>\n\n<h3>10 · Aggiornamento dei dati</h3>\n<ul>\n<li>Le nuove rivendicazioni vengono inserite dopo la verifica; tutti i numeri, i grafici e le classifiche si aggiornano di conseguenza.</li>\n<li>Il 1° gennaio la dashboard crea da sola il nuovo anno: box degli anni, linguette, contatori, trend, heatmap, semestrali, statistiche dell'anno in corso e filtro Attivi del Catalogo Gruppi.</li>\n</ul>\n</div>\n\n<div class=\"lv-cl-pan\" data-p=\"novita\">\n<h3>Dicembre 2026 · Link DLS nel Catalogo Gruppi e barra di ricerca</h3>\n<ul>\n<li>La scheda del gruppo mostra i link DLS (siti di pubblicazione) di ogni gruppo del catalogo, con il pulsante per copiare l'indirizzo.</li>\n<li>Le card del Catalogo Gruppi indicano il numero di link DLS e hanno la voce “Apri la scheda →”.</li>\n<li>Nel Catalogo Gruppi i pulsanti Attivi (anno in corso) e Tutti.</li>\n<li>Il pulsante Catalogo Gruppi è nella barra di ricerca, come prima voce a sinistra: un clic apre il catalogo, un secondo clic lo chiude e torna alla vista di prima.</li>\n<li>Linguette degli anni allineate a destra, con spazio per i prossimi anni.</li>\n<li>Menu Regioni e Settori più compatti e campi data leggibili anche sugli schermi da 14\".</li>\n</ul>\n\n<h3>Novembre 2026 · Nuova dashboard</h3>\n<p>Nuova grafica completa. Dati, numerazione delle card e funzioni di prima restano invariati: cambia l'aspetto e si aggiungono nuovi strumenti.</p>\n<ul>\n<li>Barra superiore fissa con le sezioni e menu ☰ Sezioni sugli schermi più stretti.</li>\n<li>Trend mensile in apertura.</li>\n<li>Contatori con mini-grafico degli ultimi 12 mesi; dati pubblicati totali in TB.</li>\n<li>Contatori dell'attività recente (7, 30, 90 giorni).</li>\n<li>Ultime rivendicazioni con la sagoma della regione colpita.</li>\n<li>Mappa dell'Italia per regione, con filtro dell'archivio al clic.</li>\n<li>Classifiche complete con “Mostra tutte”; percentuali a due decimali; voce “Sconosciuta” nelle aree NUTS 1 anche per l'anno in corso.</li>\n<li>Scheda del gruppo e card del Catalogo Gruppi con le statistiche di ogni gruppo.</li>\n<li>Scheda della regione, dell'area NUTS 1 e del settore, nello stile della scheda del gruppo, con il pulsante “Apri nell'archivio”.</li>\n<li>Link diretto e pulsante “Copia link” per ogni rivendicazione.</li>\n<li>Motore di ricerca potenziato: più parole insieme, più campi, accenti ignorati, suggerimenti, parole evidenziate e “Forse cercavi”.</li>\n<li>Passaggio d'anno automatico.</li>\n<li>Pagina PRESS rinnovata con la stessa grafica della dashboard.</li>\n<li>Questa guida (voce Guida nel menu).</li>\n<li>Migliorati contrasto dei colori e uso da tastiera.</li>\n</ul>\n</div>\n<div class=\"lv-cl-pan\" data-p=\"wb\">\n<p class=\"lv-cl-intro\">Il servizio whistleblowing permette a chiunque di segnalare a ransomNews un attacco informatico contro un'organizzazione italiana, anche quando l'attacco non \u00e8 stato rivendicato da un gruppo ransomware e non \u00e8 ancora noto pubblicamente.</p>\n\n<h3>1 \u00b7 A cosa serve</h3>\n<ul>\n<li>Far emergere incidenti che altrimenti resterebbero sconosciuti: attacchi taciuti, disservizi non spiegati, comunicazioni interne, notizie locali poco diffuse.</li>\n<li>Dare un quadro pi\u00f9 completo della minaccia ransomware in Italia, oltre a ci\u00f2 che i gruppi criminali pubblicano sui loro siti.</li>\n</ul>\n\n<h3>2 \u00b7 Cosa si pu\u00f2 segnalare</h3>\n<ul>\n<li>Solo <b>attacchi contro organizzazioni italiane</b>: aziende, enti pubblici, ospedali, scuole, associazioni. Le segnalazioni su organizzazioni estere non vengono prese in considerazione.</li>\n<li>Informazioni utili: nome dell'organizzazione, citt\u00e0 o regione, data (anche approssimativa), cosa \u00e8 successo e da dove proviene la notizia (comunicato, articolo, avviso agli utenti, esperienza diretta).</li>\n<li>Non inviare dati personali di terzi n\u00e9 file sottratti nell'attacco: bastano la descrizione dei fatti ed eventuali riferimenti pubblici.</li>\n</ul>\n\n<h3>3 \u00b7 Cosa succede dopo l'invio</h3>\n<ul>\n<li>Ogni segnalazione viene <b>esaminata preventivamente</b> e verificata prima di qualsiasi pubblicazione.</li>\n<li>Se l'attacco risulta confermato e <b>non \u00e8 rivendicato</b> da un gruppo ransomware, viene inserito inizialmente nella sezione <b>PRESS</b> della piattaforma.</li>\n<li>Le segnalazioni che non trovano riscontro non vengono pubblicate.</li>\n</ul>\n\n<h3>4 \u00b7 Anonimato</h3>\n<ul>\n<li>L'<b>anonimato delle fonti \u00e8 garantito</b>: il nome, l'indirizzo email e qualsiasi dato di chi segnala non vengono mai pubblicati n\u00e9 comunicati a terzi.</li>\n<li>Sulla piattaforma compaiono solo le informazioni sull'attacco, mai il riferimento a chi lo ha segnalato.</li>\n<li>Per una maggiore riservatezza si pu\u00f2 scrivere da un indirizzo email non riconducibile alla propria identit\u00e0.</li>\n</ul>\n\n<h3>5 \u00b7 Come inviare una segnalazione</h3>\n<p class=\"lv-wb-mail\">Scrivi a <a href=\"mailto:desk@ransomnews.online?subject=Segnalazione%20whistleblowing\">desk@ransomnews.online</a></p>\n<p class=\"lv-wb-nota\">Il servizio non sostituisce la denuncia alle autorit\u00e0 competenti.</p>\n</div>\n";
+  const HTML = "<div class=\"lv-cl-head\"><span class=\"lv-eyebrow\">Guida</span><h2>Guida alla piattaforma e novità</h2></div>\n<div class=\"lv-cl-tabs\" role=\"tablist\"><button type=\"button\" class=\"on\" data-t=\"guida\" role=\"tab\">Funzioni</button><button type=\"button\" data-t=\"novita\" role=\"tab\">Novità</button><button type=\"button\" data-t=\"wb\" role=\"tab\">Servizio whistleblowing</button><span class=\"lv-cl-log\"><i>Storico completo delle versioni:</i> <a href=\"https://github.com/ransomNews/RedACT/blob/main/changelog.md\" target=\"_blank\" rel=\"noopener\">Changelog ufficiale ↗</a></span></div>\n\n<div class=\"lv-cl-pan on\" data-p=\"guida\">\n<p class=\"lv-cl-intro\">ransomNews raccoglie le rivendicazioni ransomware contro organizzazioni italiane pubblicate sui siti dei gruppi criminali (DLS), dall'8 ottobre 2020. Ogni rivendicazione è verificata manualmente. Questa guida descrive tutto ciò che si può fare sulla piattaforma, sezione per sezione, nell'ordine in cui compare nella pagina.</p>\n<p class=\"lv-cl-intro\"><b>Mini dashboard</b>: ogni gruppo, regione, provincia, area NUTS 1 e settore ATECO ha una propria mini dashboard, con totali, andamento degli ultimi 24 mesi, classifiche ed elenco completo delle rivendicazioni. È lo strumento statistico principale della piattaforma: si apre con un clic sul nome, ovunque compaia (sezione 8).</p>\n\n<h3>1 · Barra superiore</h3>\n<ul>\n<li><b>Sezioni</b>: Ultime, Archivio, Cestino, Gruppi, Trend, Statistiche, Heatmap, Semestrali e Guida portano direttamente alla parte della pagina; la barra resta sempre visibile. Sugli schermi più stretti le stesse voci sono nel menu <b>☰ Sezioni</b>.</li>\n<li><b>PRESS</b>: pagina dedicata agli incidenti informatici documentati da fonti giornalistiche e istituzionali, senza rivendicazione ufficiale da parte di gruppi ransomware.</li>\n<li><b>API</b>: documentazione per scaricare i dati in modo automatico. <b>RSS</b>: feed delle ultime rivendicazioni, da seguire con qualsiasi lettore di feed.</li>\n<li><b>Tema chiaro / scuro</b>: interruttore in alto a destra.</li>\n<li><b>Sul telefono</b>: in alto ci sono il pulsante <b>Guida</b> e l'icona <b>PRESS</b>; sopra l'archivio un riepilogo con totali, rivendicazioni dell'anno, ultimi 30 giorni e gruppi attivi. Statistiche, mappa e tabelle sono disponibili dal computer o dal tablet.</li>\n</ul>\n\n<h3>2 · Trend mensile</h3>\n<ul>\n<li>Confronta mese per mese il numero di rivendicazioni di due anni; sotto ogni coppia di colonne c'è la variazione percentuale.</li>\n<li>Dal menu a tendina si sceglie la coppia di anni da confrontare.</li>\n</ul>\n\n<h3>3 · Riepilogo e contatori</h3>\n<ul>\n<li><b>Riga di riepilogo</b>: totale delle rivendicazioni, gruppi coinvolti, dati pubblicati in TB e data dell'ultima rivendicazione.</li>\n<li><b>Contatori principali</b>: gruppi a catalogo, gruppi attivi nell'anno, rivendicazioni del mese, rivendicazioni totali e dati pubblicati. Il mini-grafico mostra l'andamento degli ultimi 12 mesi. I dati pubblicati sono in TB (1 TB = 1.000 GB), con sotto il valore esatto in GB.</li>\n<li><b>Attività recente</b>: rivendicazioni degli ultimi 7, 30 e 90 giorni con la variazione rispetto al periodo precedente; gruppi attivi e regioni colpite negli ultimi 30 giorni.</li>\n</ul>\n\n<h3>4 · Ultime rivendicazioni, mappa e classifiche</h3>\n<ul>\n<li><b>Ultime rivendicazioni</b>: elenco delle più recenti con data, vittima, gruppo e sagoma della regione colpita. Clic sulla riga: si apre la scheda della rivendicazione. Clic sul gruppo: si apre la scheda del gruppo.</li>\n<li>Passando il mouse sulla sagoma compare il nome della regione, che si illumina sulla mappa; un clic sulla sagoma fissa l'evidenziazione.</li>\n<li><b>Mappa dell'Italia</b>: regioni colorate in base al numero di rivendicazioni nel mese precedente, negli ultimi 30 giorni, nell'anno in corso o dal 2020 (pulsanti sopra la mappa); sotto c'è la classifica delle prime 7 regioni. Clic su una regione della mappa: l'archivio si apre filtrato su quella regione e sul periodo scelto, quindi le card coincidono con il numero mostrato.</li>\n<li><b>Province colpite</b>, <b>Gruppi più attivi</b> e <b>Settori ATECO</b>: le prime 7 voci, ognuna con i propri pulsanti del periodo (<b>Mese precedente</b>, <b>30 giorni</b>, <b>Anno</b>, <b>Dal 2020</b>); all'apertura è selezionato 30 giorni. Accanto al numero c'è la variazione rispetto al periodo precedente (mese prima, 30 giorni prima, stesso periodo dell'anno scorso); per “Dal 2020” la variazione non c'è. Il periodo scelto compare accanto al titolo del box.</li>\n<li><b>Mostra tutte → / Mostra tutti →</b> (in alto a destra in ogni box): apre la classifica completa del periodo scelto, con quota sul totale, variazione e un campo per filtrarla. Le regioni sono sempre tutte e 20, anche quelle senza rivendicazioni.</li>\n<li><b>Clic sul nome</b> di una regione, provincia, gruppo o settore (nei box e nelle finestre “Mostra tutte”): si apre la sua <b>mini dashboard</b> (sezione 8); per regioni, province e settori il pulsante “Apri nell'archivio” della mini dashboard usa lo stesso periodo del box di partenza.</li>\n</ul>\n\n<h3>5 · Statistiche</h3>\n<ul>\n<li><b>Box degli anni</b>: rivendicazioni e dati pubblicati (in GB) anno per anno; l'anno in corso è evidenziato in verde.</li>\n<li><b>Aree NUTS 1</b>, dal 2020 e anno in corso: ripartizione per Nord-Ovest, Nord-Est, Centro, Sud, Isole e Sconosciuta, con percentuali a due decimali calcolate sul totale delle rivendicazioni.</li>\n<li><b>Top 5 dati pubblicati</b>, dal 2020 e anno in corso: i gruppi che hanno pubblicato più dati. <b>Mostra tutte (N)</b> apre la classifica completa, con un campo per filtrarla.</li>\n<li><b>Clic sui nomi</b>: un'area NUTS 1 apre la sua mini dashboard, un gruppo la mini dashboard del gruppo. Vale anche nelle finestre “Mostra tutte”.</li>\n<li>Le classifiche di gruppi, regioni, province e settori ATECO, per tutti i periodi, sono nei box accanto alla mappa (sezione 4).</li>\n</ul>\n\n<h3>6 · Archivio delle rivendicazioni</h3>\n<ul>\n<li><b>Linguette</b>: Tutti, un anno alla volta e Cestino, ognuna con il proprio conteggio. Il pulsante <b>Catalogo Gruppi</b>, con il numero dei gruppi, è il primo a sinistra nella barra di ricerca.</li>\n<li><b>Card della rivendicazione</b>: numero, data, gruppo, vittima, sito, settore ATECO, provincia, regione, area NUTS 1, eventuali note e dati pubblicati. Il colore dei dati pubblicati indica la quantità: <b>Critico</b> oltre 500 GB, <b>Alto</b> 100–500 GB, <b>Medio</b> 1–100 GB, <b>Basso</b> sotto 1 GB. L'etichetta <b>NEW</b> contrassegna le rivendicazioni dell'ultima data registrata.</li>\n<li><b>Filtri a tendina</b>: regione, gruppo e settore ATECO, più l'intervallo di date. Si possono usare insieme tra loro e con la ricerca. I filtri per <b>area NUTS 1</b> e per <b>provincia</b>, impostati dal pulsante “Apri nell'archivio” della mini dashboard, compaiono come etichetta sopra l'archivio e si tolgono con la loro ✕; il filtro per provincia resta anche nell'indirizzo condivisibile. <b>✕ reset ricerca</b> azzera tutto.</li>\n<li><b>Esportazione</b>: ↓ CSV e ↓ JSON scaricano le rivendicazioni visualizzate in quel momento, con ricerca e filtri applicati.</li>\n<li><b>Indirizzo condivisibile</b>: ricerca, filtri, linguetta e pagina restano nell'indirizzo del browser; copiandolo si condivide esattamente la stessa vista.</li>\n<li><b>Cestino</b>: conserva la versione provvisoria (anonima o parziale) delle rivendicazioni identificate in seguito, con lo stesso numero della card definitiva. Non altera conteggi, statistiche ed esportazioni.</li>\n<li><b>Catalogo Gruppi</b>: una card per ogni gruppo registrato, con nazionalità presunta, anno della prima rivendicazione, totale delle rivendicazioni, dati pubblicati e numero di link DLS. Il pallino verde indica i gruppi attivi nell'anno in corso, quello rosso i gruppi senza rivendicazioni nell'anno. I pulsanti <b>Attivi</b> (con l'anno in corso) e <b>Tutti</b> mostrano solo i gruppi con rivendicazioni nell'anno oppure l'intero catalogo; dal 1° gennaio il primo pulsante passa da solo al nuovo anno. Un clic sulla card o su <b>Apri la scheda →</b> apre la scheda completa del gruppo.</li>\n</ul>\n\n<h3>7 · Motore di ricerca</h3>\n<p>Il campo di ricerca dell'archivio cerca in tutte le informazioni di ogni rivendicazione:</p>\n<ul>\n<li><b>Vittima</b> (nome o parte del nome) e <b>sito</b> (es. <code>arrigoni.it</code>).</li>\n<li><b>Gruppo</b>, anche solo una parte del nome: <code>lockbit</code> trova tutte le versioni del gruppo.</li>\n<li><b>Nazionalità del gruppo</b> (es. <code>russia</code>).</li>\n<li><b>Regione</b>, <b>provincia</b> e <b>area NUTS 1</b> (es. <code>lombardia</code>, <code>como</code>, <code>nord-ovest</code>, <code>isole</code>).</li>\n<li><b>Settore ATECO</b>: la lettera (<code>settore C</code>), il nome breve o quello completo (es. <code>manifatturiero</code>).</li>\n<li><b>Data</b>: <code>16/11/2026</code>, <code>11/2026</code>, <code>novembre 2026</code> oppure solo l'anno <code>2026</code>.</li>\n<li><b>Numero della card</b>: <code>#00912</code> oppure <code>912</code>.</li>\n<li><b>Note</b> (es. <code>vedi anche</code>).</li>\n</ul>\n<p><b>Più parole insieme</b>: si possono combinare liberamente e devono comparire tutte. Esempio: <code>qilin lombardia 2026</code> mostra le rivendicazioni di Qilin in Lombardia nel 2026.</p>\n<p><b>Accenti e maiuscole non contano</b>: <code>societa</code> trova anche “Società”.</p>\n<p><b>Suggerimenti mentre si scrive</b>: dalla seconda lettera compaiono gruppi, regioni e settori ATECO che corrispondono, con accanto il numero di risultati che si otterranno. Si sceglie con il mouse oppure con le frecce ↑ ↓ e Invio; Esc chiude l'elenco. La scelta completa solo l'ultima parola scritta: <code>lombardia qi</code> diventa <code>lombardia qilin</code>.</p>\n<p><b>Parole evidenziate</b>: nelle card dei risultati le parole cercate sono evidenziate in giallo, così si vede subito perché la card è uscita.</p>\n<p><b>Forse cercavi</b>: se una ricerca non dà risultati per un errore di battitura (es. <code>lombadia</code>, <code>quilin</code>), sotto la barra compare la ricerca corretta con il numero di risultati; un clic la applica.</p>\n<p>La ricerca vale nella linguetta aperta e si combina con i filtri. Nel Catalogo Gruppi cerca nel nome del gruppo.</p>\n\n<h3>8 · Mini dashboard e schede</h3>\n<p>Le mini dashboard sono il cuore statistico della piattaforma: per ogni gruppo, regione, provincia, area NUTS 1 e settore ATECO raccolgono in un'unica finestra tutti i numeri, l'andamento e l'elenco delle rivendicazioni, aggiornati automaticamente a ogni nuovo inserimento.</p>\n<ul>\n<li><b>Scheda della rivendicazione</b>: si apre con un clic su una rivendicazione (ultime rivendicazioni o ⤢ nelle card dell'archivio). Mostra tutti i dati e il pulsante <b>🔗 Copia link</b>: il link (indirizzo della dashboard seguito da <code>#</code> e dal numero, es. <code>#00912</code>) apre direttamente quella scheda.</li>\n<li><b>Mini dashboard del gruppo</b>: si apre con un clic sul nome di un gruppo (Catalogo Gruppi, card dell'archivio, ultime rivendicazioni, Gruppi più attivi, classifiche). Mostra nazionalità presunta, se il gruppo è attivo, totale delle rivendicazioni, rivendicazioni dell'anno, dati pubblicati, prima e ultima rivendicazione, andamento degli ultimi 24 mesi, regioni e settori colpiti ed elenco completo delle rivendicazioni. Per i gruppi del catalogo mostra anche i <b>link DLS</b>, cioè gli indirizzi dei siti di pubblicazione del gruppo, con il pulsante per copiarli; i link .onion si aprono solo con Tor Browser.</li>\n<li><b>Mini dashboard della regione, della provincia, dell'area NUTS 1 e del settore</b>: si apre con un clic sul nome nei box accanto alla mappa, nelle finestre “Mostra tutte”, nei box delle statistiche, nella heatmap e nelle altre mini dashboard. Mostra totale delle rivendicazioni, rivendicazioni dell'anno, dati pubblicati, prima e ultima rivendicazione, andamento degli ultimi 24 mesi, due classifiche (gruppi e settori per una regione o una provincia; gruppi e regioni per un settore; regioni e gruppi per un'area) ed elenco completo delle rivendicazioni. Nella mini dashboard della provincia, un clic sul nome della regione apre quella della regione.</li>\n<li><b>Apri nell'archivio</b>: mostra le stesse rivendicazioni nell'archivio, filtrate sul periodo del box di partenza (tutte, anno in corso, ultimi 30 giorni o mese precedente); per i gruppi mostra tutte le rivendicazioni del gruppo. È presente in tutte le mini dashboard.</li>\n<li>Dentro le mini dashboard i nomi di gruppi, regioni e settori sono cliccabili e aprono la loro mini dashboard; un clic su una rivendicazione ne apre la scheda.</li>\n<li>Mini dashboard e schede si chiudono con ✕, con Esc o con un clic fuori.</li>\n</ul>\n\n<h3>9 · Heatmap e statistiche semestrali</h3>\n<ul>\n<li><b>Heatmap</b>: rivendicazioni mese per mese per gruppo, regione, area NUTS 1, settore o dati pubblicati, anno per anno. Più il rosso della cella è intenso, più rivendicazioni (o dati) ci sono in quel mese; il mese in corso è evidenziato. Un clic su una cella o su un totale filtra l'archivio; <b>✕ reset heatmap</b> rimuove il filtro. Un clic sul nome (gruppo, regione, area o settore) apre la sua scheda.</li>\n<li><b>Statistiche semestrali ed annuali</b>: le stesse voci per 1° semestre, 2° semestre o anno intero, anno per anno.</li>\n</ul>\n\n<h3>10 · Aggiornamento dei dati</h3>\n<ul>\n<li>Le nuove rivendicazioni vengono inserite dopo la verifica; tutti i numeri, i grafici e le classifiche si aggiornano di conseguenza.</li>\n<li>Il 1° gennaio la dashboard crea da sola il nuovo anno: box degli anni, linguette, contatori, trend, heatmap, semestrali, statistiche dell'anno in corso e filtro Attivi del Catalogo Gruppi.</li>\n</ul>\n</div>\n\n<div class=\"lv-cl-pan\" data-p=\"novita\">\n<h3>Dicembre 2026 · Mini dashboard per provincia e classifiche con periodo a scelta</h3>\n<ul>\n<li><b>Mini dashboard della provincia</b>: per ogni provincia totali, anno, dati pubblicati, prima e ultima rivendicazione, andamento degli ultimi 24 mesi, gruppi e settori colpiti ed elenco completo delle rivendicazioni, con “Apri nell'archivio”. Si aggiunge alle mini dashboard di gruppi, regioni, aree NUTS 1 e settori ATECO.</li>\n<li>Nuovo box <b>Province colpite</b> accanto alla mappa.</li>\n<li>Pulsanti del periodo (Mese precedente, 30 giorni, Anno, Dal 2020) anche in Province colpite, Gruppi più attivi e Settori ATECO.</li>\n<li><b>Mostra tutte / Mostra tutti</b> in alto a destra in ogni box, con classifica completa, quota sul totale e variazione.</li>\n<li>Statistiche più ordinate: le classifiche di gruppi, regioni e settori sono ora solo nei box accanto alla mappa; nelle Statistiche restano anni, aree NUTS 1 e dati pubblicati.</li>\n<li>Filtro per provincia nell'archivio, mantenuto anche nell'indirizzo condivisibile.</li>\n<li>Indirizzo condivisibile dell'archivio corretto: i link con un anno, i filtri e la pagina delle card si riaprono esattamente sulla stessa vista.</li>\n</ul>\n\n<h3>Dicembre 2026 · Link DLS nel Catalogo Gruppi e barra di ricerca</h3>\n<ul>\n<li>La scheda del gruppo mostra i link DLS (siti di pubblicazione) di ogni gruppo del catalogo, con il pulsante per copiare l'indirizzo.</li>\n<li>Le card del Catalogo Gruppi indicano il numero di link DLS e hanno la voce “Apri la scheda →”.</li>\n<li>Nel Catalogo Gruppi i pulsanti Attivi (anno in corso) e Tutti.</li>\n<li>Il pulsante Catalogo Gruppi è nella barra di ricerca, come prima voce a sinistra: un clic apre il catalogo, un secondo clic lo chiude e torna alla vista di prima.</li>\n<li>Linguette degli anni allineate a destra, con spazio per i prossimi anni.</li>\n<li>Menu Regioni e Settori più compatti e campi data leggibili anche sugli schermi da 14\".</li>\n</ul>\n\n<h3>Novembre 2026 · Nuova dashboard</h3>\n<p>Nuova grafica completa. Dati, numerazione delle card e funzioni di prima restano invariati: cambia l'aspetto e si aggiungono nuovi strumenti.</p>\n<ul>\n<li>Barra superiore fissa con le sezioni e menu ☰ Sezioni sugli schermi più stretti.</li>\n<li>Trend mensile in apertura.</li>\n<li>Contatori con mini-grafico degli ultimi 12 mesi; dati pubblicati totali in TB.</li>\n<li>Contatori dell'attività recente (7, 30, 90 giorni).</li>\n<li>Ultime rivendicazioni con la sagoma della regione colpita.</li>\n<li>Mappa dell'Italia per regione, con filtro dell'archivio al clic.</li>\n<li>Classifiche complete con “Mostra tutte”; percentuali a due decimali; voce “Sconosciuta” nelle aree NUTS 1 anche per l'anno in corso.</li>\n<li>Scheda del gruppo e card del Catalogo Gruppi con le statistiche di ogni gruppo.</li>\n<li>Scheda della regione, dell'area NUTS 1 e del settore, nello stile della scheda del gruppo, con il pulsante “Apri nell'archivio”.</li>\n<li>Link diretto e pulsante “Copia link” per ogni rivendicazione.</li>\n<li>Motore di ricerca potenziato: più parole insieme, più campi, accenti ignorati, suggerimenti, parole evidenziate e “Forse cercavi”.</li>\n<li>Passaggio d'anno automatico.</li>\n<li>Pagina PRESS rinnovata con la stessa grafica della dashboard.</li>\n<li>Questa guida (voce Guida nel menu).</li>\n<li>Migliorati contrasto dei colori e uso da tastiera.</li>\n</ul>\n</div>\n<div class=\"lv-cl-pan\" data-p=\"wb\">\n<p class=\"lv-cl-intro\">Il servizio whistleblowing permette a chiunque di segnalare a ransomNews un attacco informatico contro un'organizzazione italiana, anche quando l'attacco non è stato rivendicato da un gruppo ransomware e non è ancora noto pubblicamente.</p>\n\n<h3>1 · A cosa serve</h3>\n<ul>\n<li>Far emergere incidenti che altrimenti resterebbero sconosciuti: attacchi taciuti, disservizi non spiegati, comunicazioni interne, notizie locali poco diffuse.</li>\n<li>Dare un quadro più completo della minaccia ransomware in Italia, oltre a ciò che i gruppi criminali pubblicano sui loro siti.</li>\n</ul>\n\n<h3>2 · Cosa si può segnalare</h3>\n<ul>\n<li>Solo <b>attacchi contro organizzazioni italiane</b>: aziende, enti pubblici, ospedali, scuole, associazioni. Le segnalazioni su organizzazioni estere non vengono prese in considerazione.</li>\n<li>Informazioni utili: nome dell'organizzazione, città o regione, data (anche approssimativa), cosa è successo e da dove proviene la notizia (comunicato, articolo, avviso agli utenti, esperienza diretta).</li>\n<li>Non inviare dati personali di terzi né file sottratti nell'attacco: bastano la descrizione dei fatti ed eventuali riferimenti pubblici.</li>\n</ul>\n\n<h3>3 · Cosa succede dopo l'invio</h3>\n<ul>\n<li>Ogni segnalazione viene <b>esaminata preventivamente</b> e verificata prima di qualsiasi pubblicazione.</li>\n<li>Se l'attacco risulta confermato e <b>non è rivendicato</b> da un gruppo ransomware, viene inserito inizialmente nella sezione <b>PRESS</b> della piattaforma.</li>\n<li>Le segnalazioni che non trovano riscontro non vengono pubblicate.</li>\n</ul>\n\n<h3>4 · Anonimato</h3>\n<ul>\n<li>L'<b>anonimato delle fonti è garantito</b>: il nome, l'indirizzo email e qualsiasi dato di chi segnala non vengono mai pubblicati né comunicati a terzi.</li>\n<li>Sulla piattaforma compaiono solo le informazioni sull'attacco, mai il riferimento a chi lo ha segnalato.</li>\n<li>Per una maggiore riservatezza si può scrivere da un indirizzo email non riconducibile alla propria identità.</li>\n</ul>\n\n<h3>5 · Come inviare una segnalazione</h3>\n<p class=\"lv-wb-mail\">Scrivi a <a href=\"mailto:desk@ransomnews.online?subject=Segnalazione%20whistleblowing\">desk@ransomnews.online</a></p>\n<p class=\"lv-wb-nota\">Il servizio non sostituisce la denuncia alle autorità competenti.</p>\n</div>\n";
   const ov = document.createElement('div'); ov.id = 'lvClOv';
   ov.innerHTML = '<div id="lvCl" role="dialog" aria-modal="true" aria-label="Guida"><button type="button" id="lvClX" aria-label="Chiudi" title="Chiudi (ESC)">✕</button>' + HTML + '</div>';
   document.body.appendChild(ov);
@@ -8009,6 +7509,281 @@ const GROUP_DLS = {"8base":[["http://92.118.36.204",""],["http://xb6q2aggycmlcrj
     fit(s); });
   window.addEventListener('resize', () => setTimeout(() => ['regioneFilter', 'settoreFilter'].forEach(id => fit(document.getElementById(id))), 0));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => ['regioneFilter', 'settoreFilter'].forEach(id => fit(document.getElementById(id))));
+})();
+</script>
+<script>
+// ── DS_STABILE_672 (TEST_GRAFICA_67) · PROVINCE COLPITE ──────────────────────────────────────────────
+// Box sotto la mappa: prime 7 province, con selettori propri (mese precedente / 30 giorni / anno / dal 2020)
+// e la stessa variazione della classifica delle regioni. Regioni, Gruppi più attivi e Settori ATECO passano a 7 righe.
+// Clic su una provincia: scheda della provincia; dalla scheda "Apri nell'archivio" filtra l'archivio (etichetta "Provincia: X ✕").
+(function(){
+  const mapBox = document.querySelector('.lv-map-box'); if (!mapBox || typeof all === 'undefined') return;
+  const N = 7;
+  const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // 1) tre classifiche a 7 righe
+  ['lvReg','lvGrp','lvSet'].forEach(id => {
+    const ol = document.getElementById(id); if (!ol) return;
+    const taglia = () => { const li = ol.querySelectorAll(':scope > li'); for (let i = N; i < li.length; i++) li[i].remove(); };
+    taglia(); new MutationObserver(taglia).observe(ol, { childList:true });
+  });
+  // 2) box Province colpite
+  const box = document.createElement('div'); box.className = 'lv-box'; box.id = 'lvProvBox';
+  box.innerHTML = '<div class="lv-bh"><h2>Province colpite</h2><span id="lvProvPer"></span></div>'
+    + '<div class="lv-map-tg" id="lvProvTg"><button data-p="mp">Mese precedente</button><button data-p="30" class="on">30 giorni</button><button data-p="anno">Anno ' + new Date().getFullYear() + '</button><button data-p="tot">Dal 2020</button></div>'
+    + '<ol class="lv-rk" id="lvProv"></ol>';
+  mapBox.after(box);
+  const ok = p => p && p !== 'Sconosciuta';
+  const pd = s => { const p = String(s||'').split('/'); return p.length === 3 ? new Date(+p[2], +p[1]-1, +p[0]) : null; };
+  const DAY = 864e5, now = new Date(); now.setHours(0,0,0,0);
+  const REG = {}; all.forEach(r => { if (ok(r.PROVINCIA) && r.REGIONE && !REG[r.PROVINCIA]) REG[r.PROVINCIA] = r.REGIONE; });
+  const chg = (a,b) => { if (!b) return a ? '<span class="lv-chg up" title="nessuna rivendicazione nel periodo precedente">da 0</span>' : '';
+    const p = Math.round((a-b)/b*100); return `<span class="lv-chg ${p>0?'up':p<0?'dn':'eq'}">${p>0?'+':''}${p}%</span>`; };
+  const count = test => { const c = {}; all.forEach(r => { const d = pd(r.DATA); if (!d || !test(d) || !ok(r.PROVINCIA)) return; c[r.PROVINCIA] = (c[r.PROVINCIA]||0) + 1; }); return c; };
+  const periodo = () => { const b = box.querySelector('#lvProvTg button.on'); return b ? b.dataset.p : '30'; };
+  const LBL = () => { const m = lvMesePrec(); return { mp:'mese precedente · ' + m.nome.toLowerCase(), '30':'ultimi 30 giorni', anno:'anno ' + now.getFullYear(), tot:'dal 2020' }; };
+  function dentro(per){
+    if (per === 'mp') { const m = lvMesePrec(); return d => d >= m.da && d <= m.a; }
+    if (per === '30') return d => d > new Date(now - 30*DAY) && d <= now;
+    if (per === 'anno') return d => d.getFullYear() === now.getFullYear() && d <= now;
+    return () => true;
+  }
+  function draw(){
+    const per = periodo(); const c = count(dentro(per)); let prev = null;
+    if (per === 'mp') { const m = lvMesePrec(), da = new Date(m.da.getFullYear(), m.da.getMonth()-1, 1), a = new Date(m.da.getFullYear(), m.da.getMonth(), 0); prev = count(d => d >= da && d <= a); }
+    else if (per === '30') prev = count(d => d > new Date(now - 60*DAY) && d <= new Date(now - 30*DAY));
+    else if (per === 'anno') { const y = now.getFullYear(); prev = count(d => d.getFullYear() === y-1 && d <= new Date(y-1, now.getMonth(), now.getDate())); }
+    const rows = Object.entries(c).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],'it')).slice(0, N);
+    const max = rows.length ? rows[0][1] : 1;
+    box.querySelector('#lvProv').innerHTML = rows.map(([n,v],i) =>
+      `<li data-p="${esc(n)}"><span class="i">${String(i+1).padStart(2,'0')}</span><span class="nm" title="${esc(n)} · ${esc(REG[n]||'')}">${esc(n)}</span><span class="bar"><b style="width:${v/max*100}%"></b></span>${prev?`<span class="t">${chg(v,prev[n]||0)}</span>`:''}<span class="c">${v}</span></li>`).join('')
+      || '<li><span class="nm" style="color:var(--text-muted)">Nessuna rivendicazione nel periodo</span></li>';
+    box.querySelector('#lvProvPer').textContent = LBL()[per];
+  }
+  draw();
+  box.querySelector('#lvProvTg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    box.querySelectorAll('#lvProvTg button').forEach(x => x.classList.toggle('on', x === b)); draw(); setTimeout(window.lvFitFeed, 0); });
+  // 3) filtro provincia nell'archivio
+  let prov = '';
+  const nb = document.getElementById('lvNutsBadge');
+  const badge = document.createElement('div'); badge.id = 'lvProvBadge';
+  badge.innerHTML = '<span>Provincia: <b id="lvProvLbl"></b><button type="button" title="Rimuovi filtro provincia" aria-label="Rimuovi filtro provincia">✕</button></span>';
+  if (nb) nb.after(badge);
+  const setProv = v => { prov = v || ''; document.getElementById('lvProvLbl').textContent = prov; badge.classList.toggle('on', !!prov); };
+  const _base = base; base = function(){ const r = _base.apply(this, arguments); return prov ? r.filter(x => x.PROVINCIA === prov) : r; };
+  const pagina1 = () => { currentPage = 1; if (typeof currentPageCards !== 'undefined') currentPageCards = 1; };
+  badge.querySelector('button').addEventListener('click', () => { setProv(''); pagina1(); render(); updateURL(); });
+  const _reset = resetToolbar; resetToolbar = function(){ setProv(''); return _reset.apply(this, arguments); };
+  const _sw = switchTab; switchTab = function(y){ if (y === 'gruppi' && prov) setProv(''); return _sw.apply(this, arguments); };
+  let tengo = false;
+  const _apri = window.lvApriArchivio;
+  if (_apri) window.lvApriArchivio = function(){ if (!tengo) setProv(''); return _apri.apply(this, arguments); };
+  const regSel = document.getElementById('regioneFilter');
+  if (regSel) regSel.addEventListener('change', () => { if (prov && regSel.value !== REG[prov]) setProv(''); }, true);
+  const apriArch = (p, per) => { setProv(p); tengo = true;
+    try { window.lvApriArchivio('regione', REG[p], ['anno','tot','mp'].includes(per) ? per : '30'); } finally { tengo = false; } };
+  // 4) scheda della provincia (stesso stile della scheda di regione / settore)
+  const ov = document.getElementById('lvGpOv'), T = document.getElementById('lvGpT'), S = document.getElementById('lvGpS'), B = document.getElementById('lvGpB');
+  const it2 = n => { const [i,f] = n.toFixed(2).split('.'); return i.replace(/\B(?=(\d{3})+(?!\d))/g,'.') + ',' + f; };
+  const MESI = ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
+  const atShort = c => { const f = ATECO_CATALOG.find(x => x.code === c); return f ? c + ' — ' + f.short : c; };
+  function rank(obj, tipo, label){
+    const rows = Object.entries(obj).sort((a,b) => b[1]-a[1]); const max = rows.length ? rows[0][1] : 1; const tot = rows.reduce((s,r) => s+r[1], 0) || 1;
+    return rows.map(([k,v],i) => `<li class="lv-sc-lnk" data-tipo="${tipo}" data-k="${esc(k)}"><span class="i">${String(i+1).padStart(2,'0')}</span><span class="nm">${esc(label ? label(k) : k)}</span><span class="bar"><b style="width:${Math.max(3, v/max*100)}%"></b></span><span class="t lv-pct">${(v/tot*100).toFixed(2)}%</span><span class="c">${v}</span></li>`).join('')
+      || '<li><span class="nm" style="color:var(--text-muted)">Nessun dato</span></li>';
+  }
+  let pvCorr = null;
+  window.lvProvincia = function(p, per){
+    if (!ov || !p) return;
+    const recs = all.filter(r => r.PROVINCIA === p).map(r => ({ r, d: pd(r.DATA) })).sort((a,b) => (b.d||0)-(a.d||0) || (+b.r.SEQ)-(+a.r.SEQ));
+    if (!recs.length) return;
+    pvCorr = { p, per: per || 'tot' };
+    const anno = now.getFullYear(), dated = recs.filter(x => x.d);
+    const gb = recs.reduce((s,x) => s + ((parseFloat(x.r.DATI)||0) > 0 ? parseFloat(x.r.DATI) : 0), 0);
+    const prima = dated.length ? dated[dated.length-1].r.DATA : '—', ultima = dated.length ? dated[0].r.DATA : '—';
+    const nAnno = dated.filter(x => x.d.getFullYear() === anno).length;
+    const oggi = new Date(), mesi = []; for (let k = 23; k >= 0; k--) { const d = new Date(oggi.getFullYear(), oggi.getMonth()-k, 1); mesi.push([d.getFullYear(), d.getMonth()]); }
+    const perMese = mesi.map(([y,m]) => dated.filter(x => x.d.getFullYear() === y && x.d.getMonth() === m).length), mx = Math.max(...perMese, 1);
+    const barre = perMese.map((v,i) => `<div class="lv-gp-col" title="${MESI[mesi[i][1]]} ${mesi[i][0]}: ${v}"><span class="lv-gp-n">${v||''}</span><b style="height:${v ? Math.max(6, v/mx*100) : 0}%"></b><span class="lv-gp-m">${mesi[i][1]===0||i===0 ? MESI[mesi[i][1]]+' '+String(mesi[i][0]).slice(2) : MESI[mesi[i][1]]}</span></div>`).join('');
+    const grp = {}, set = {};
+    recs.forEach(({r}) => { const g = String(r.GRUPPO||'').toLowerCase().trim(); if (g) grp[g] = (grp[g]||0)+1; const st = (r.SETTORE||'').trim(); if (st) set[st] = (set[st]||0)+1; });
+    const lista = recs.map(({r}) => { const v = parseFloat(r.DATI)||0;
+      return `<li class="lv-gp-r" data-seq="${esc(r.SEQ)}"><span class="i">#${esc(r.SEQ)}</span><span class="nm">${esc(r.VITTIMA)}</span><span class="lv-gp-loc">${esc(r.DATA)} · ${esc(String(r.GRUPPO||'').toLowerCase())} · ${esc(r.PROVINCIA||'')}${r.REGIONE && r.REGIONE !== r.PROVINCIA ? ' · '+esc(r.REGIONE) : ''}</span><span class="c">${v>0 ? it2(v)+' GB' : 'GB 0'}</span></li>`; }).join('');
+    const reg = REG[p] || '';
+    T.textContent = p;
+    S.innerHTML = `Provincia · Regione: <b class="lv-sc-lnk" data-tipo="regione" data-k="${esc(reg)}"><span class="nm">${esc(reg)}</span></b> · <span class="${nAnno?'lv-gp-on':'lv-gp-off'}">● ${nAnno ? 'colpita nel '+anno : 'nessuna rivendicazione nel '+anno}</span>`;
+    B.innerHTML = `
+      <div class="lv-gp-k">
+        <div><span>RIVENDICAZIONI</span><b>${recs.length}</b></div>
+        <div><span>ANNO ${anno}</span><b>${nAnno}</b></div>
+        <div><span>DATI PUBBLICATI</span><b>${it2(gb)} GB</b></div>
+        <div><span>PRIMA</span><b>${esc(prima)}</b></div>
+        <div><span>ULTIMA</span><b>${esc(ultima)}</b></div>
+      </div>
+      <button type="button" class="lv-sc-arch" id="lvPvArch">Apri nell'archivio · ${esc(LBL()[pvCorr.per] === 'dal 2020' ? 'tutte le rivendicazioni' : LBL()[pvCorr.per])} →</button>
+      <h4>Andamento · ultimi 24 mesi</h4><div class="lv-gp-ch">${barre}</div>
+      <div class="lv-gp-2"><div><h4>Gruppi</h4><ol class="lv-rk lv-top">${rank(grp,'gruppo')}</ol></div>
+                           <div><h4>Settori ATECO</h4><ol class="lv-rk lv-top">${rank(set,'settore',atShort)}</ol></div></div>
+      <h4>Rivendicazioni (${recs.length})</h4><ol class="lv-rk lv-gp-l">${lista}</ol>`;
+    const mt = document.getElementById('lvMtOv'); if (mt) mt.classList.remove('on');
+    ov.classList.add('on'); document.body.style.overflow = 'hidden'; B.scrollTop = 0;
+  };
+  if (B) B.addEventListener('click', e => { if (e.target.closest('#lvPvArch') && pvCorr) { ov.classList.remove('on'); document.body.style.overflow = ''; apriArch(pvCorr.p, pvCorr.per); } });
+  // il nome della regione nel sottotitolo apre la scheda della regione
+  if (S) S.addEventListener('click', e => { const l = e.target.closest('.lv-sc-lnk'); if (l && window.lvScheda) window.lvScheda('regione', l.dataset.k, 'tot'); });
+  box.querySelector('#lvProv').addEventListener('click', e => {
+    const li = e.target.closest('li[data-p]'); if (!li || !e.target.closest('.nm')) return;
+    window.lvProvincia(li.dataset.p, periodo());
+  });
+  // indirizzo condivisibile: il filtro provincia resta nell'indirizzo (?provincia=…)
+  const _upd = updateURL;
+  updateURL = function(){ _upd.apply(this, arguments); if (!prov) return;
+    const u = new URL(location.href); u.searchParams.set('provincia', prov);
+    history.replaceState(Object.assign({}, history.state, { pv: prov }), '', u.pathname + u.search); };
+  window.addEventListener('popstate', e => { const v = (e.state && e.state.pv) || ''; if (v !== prov) { setProv(v); render(); } });
+  const pv0 = new URLSearchParams(location.search).get('provincia');
+  if (pv0 && REG[pv0]) { setProv(pv0); render(); }
+  if (window.lvFitFeed) { window.lvFitFeed(); setTimeout(window.lvFitFeed, 0); }
+})();
+</script>
+<script>
+// ── DS_STABILE_672 (TEST_GRAFICA_67) · BOX A DESTRA: periodo accanto al titolo e "Mostra tutte/i →" con la classifica completa ──
+(function(){
+  if (typeof all === 'undefined') return;
+  const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const pd = s => { const p = String(s||'').split('/'); return p.length === 3 ? new Date(+p[2], +p[1]-1, +p[0]) : null; };
+  const DAY = 864e5, now = new Date(); now.setHours(0,0,0,0);
+  const ok = v => v && v !== 'Sconosciuta';
+  const AT = c => { const a = ATECO_CATALOG.find(x => x.code === c); return a ? c + ' — ' + a.short : c; };
+  const chg = (a,b) => { if (!b) return a ? '<span class="lv-chg up" title="nessuna rivendicazione nel periodo precedente">da 0</span>' : '';
+    const p = Math.round((a-b)/b*100); return `<span class="lv-chg ${p>0?'up':p<0?'dn':'eq'}">${p>0?'+':''}${p}%</span>`; };
+  function finestre(per){
+    if (per === 'mp') { const m = lvMesePrec(), da = new Date(m.da.getFullYear(), m.da.getMonth()-1, 1), a = new Date(m.da.getFullYear(), m.da.getMonth(), 0);
+      return [d => d >= m.da && d <= m.a, d => d >= da && d <= a]; }
+    if (per === '30') return [d => d > new Date(now - 30*DAY) && d <= now, d => d > new Date(now - 60*DAY) && d <= new Date(now - 30*DAY)];
+    if (per === 'anno') { const y = now.getFullYear(); return [d => d.getFullYear() === y && d <= now, d => d.getFullYear() === y-1 && d <= new Date(y-1, now.getMonth(), now.getDate())]; }
+    return [() => true, null];
+  }
+  const conta = (key, test) => { const c = {}; all.forEach(r => { const d = pd(r.DATA); if (!d || !test(d) || !ok(r[key])) return; c[r[key]] = (c[r[key]]||0) + 1; }); return c; };
+  const perDi = sel => { const b = document.querySelector(sel + ' button.on'); return b ? b.dataset.p : '30'; };
+  const testoPer = { mp:() => 'mese precedente · ' + lvMesePrec().nome.toLowerCase(), '30':() => 'ultimi 30 giorni', anno:() => 'anno ' + now.getFullYear(), tot:() => 'dal 2020' };
+  const BOX = {
+    reg:  { list:'lvReg',  titolo:'Regioni colpite',    key:'REGIONE',   per:() => perDi('#lvMapTg'),  tutte:true,  lbl:k => k,  link:'Mostra tutte →' },
+    prov: { list:'lvProv', titolo:'Province colpite',   key:'PROVINCIA', per:() => perDi('#lvProvTg'), lbl:k => k, link:'Mostra tutte →' },
+    grp:  { list:'lvGrp',  titolo:'Gruppi più attivi',  key:'GRUPPO',    per:() => '30', lbl:k => k, link:'Mostra tutti →' },
+    set:  { list:'lvSet',  titolo:'Settori ATECO',      key:'SETTORE',   per:() => '30', lbl:AT,     link:'Mostra tutti →' },
+  };
+  // intestazioni: periodo accanto al titolo, link a destra
+  Object.entries(BOX).forEach(([id, b]) => {
+    const ol = document.getElementById(b.list); if (!ol) return;
+    const bh = ol.closest('.lv-box') && ol.closest('.lv-box').querySelector('.lv-bh'); if (!bh) return;
+    const h2 = bh.querySelector('h2'), sp = bh.querySelector(':scope > span');
+    if (sp) { sp.classList.add('lv-bh-per'); h2.appendChild(sp); }
+    const a = document.createElement('a'); a.href = '#'; a.className = 'lv-bh-all'; a.setAttribute('role','button'); a.textContent = b.link;
+    a.addEventListener('click', e => { e.preventDefault(); apri(id); });
+    bh.appendChild(a);
+  });
+  // selettori anche per Gruppi più attivi e Settori ATECO (all'apertura "30 giorni", come prima)
+  const TGHTML = '<div class="lv-map-tg lv-tg2"><button data-p="mp">Mese precedente</button><button data-p="30" class="on">30 giorni</button><button data-p="anno">Anno ' + now.getFullYear() + '</button><button data-p="tot">Dal 2020</button></div>';
+  const LBLH = { mp:() => lvMesePrec().nome.toLowerCase(), '30':() => 'ultimi 30 giorni', anno:() => 'anno ' + now.getFullYear(), tot:() => 'dal 2020' };
+  ['grp','set'].forEach(id => {
+    const b = BOX[id], ol = document.getElementById(b.list); if (!ol) return;
+    const lb = ol.closest('.lv-box'), bh = lb.querySelector('.lv-bh');
+    bh.insertAdjacentHTML('afterend', TGHTML); const tg = bh.nextElementSibling; tg.id = id === 'grp' ? 'lvGrpTg' : 'lvSetTg';
+    b.per = () => perDi('#' + tg.id);
+    const draw = () => {
+      const per = b.per(), [ora, prima] = finestre(per), c = conta(b.key, ora), prev = prima ? conta(b.key, prima) : null;
+      const rows = Object.entries(c).sort((x,y) => y[1]-x[1] || String(b.lbl(x[0])).localeCompare(String(b.lbl(y[0])),'it')).slice(0,7);
+      const max = rows.length ? rows[0][1] : 1;
+      ol.innerHTML = rows.map(([k,v],i) => `<li><span class="i">${String(i+1).padStart(2,'0')}</span><span class="nm">${esc(b.lbl(k))}</span><span class="bar"><b style="width:${v/max*100}%"></b></span>${prev ? `<span class="t">${chg(v, prev[k]||0)}</span>` : ''}<span class="c">${v}</span></li>`).join('')
+        || '<li><span class="nm" style="color:var(--text-muted)">Nessuna rivendicazione nel periodo</span></li>';
+      const sp = bh.querySelector('.lv-bh-per'); if (sp) sp.textContent = LBLH[per]();
+    };
+    draw();
+    tg.addEventListener('click', e => { const x = e.target.closest('button'); if (!x) return;
+      tg.querySelectorAll('button').forEach(y => y.classList.toggle('on', y === x)); draw(); setTimeout(window.lvFitFeed, 0); });
+  });
+  // clic su un settore del box: la scheda segue il periodo scelto (prima era sempre "ultimi 30 giorni")
+  let perSet = null;
+  const setOl = document.getElementById('lvSet');
+  if (setOl) setOl.addEventListener('pointerdown', e => { if (e.target.closest('li .nm')) perSet = BOX.set.per(); }, true);
+  if (window.lvScheda) { const _sc = window.lvScheda;
+    window.lvScheda = function(tipo, valore, periodo){ if (tipo === 'settore' && perSet) { periodo = perSet; perSet = null; } return _sc.call(this, tipo, valore, periodo); }; }
+  if (window.lvFitFeed) setTimeout(window.lvFitFeed, 0);
+  // nell'intestazione il mese precedente si legge già dal pulsante selezionato: resta solo "novembre 2026" (niente testo tagliato)
+  ['lvMapPer','lvProvPer'].forEach(id => { const el = document.getElementById(id); if (!el) return;
+    const corto = () => { const t = el.textContent; if (/^mese precedente · /.test(t)) el.textContent = t.replace(/^mese precedente · /, ''); };
+    corto(); new MutationObserver(corto).observe(el, { childList:true, characterData:true, subtree:true }); });
+  // finestra con la classifica completa (stesso stile di "Mostra tutte" delle Statistiche)
+  const ov = document.createElement('div'); ov.className = 'lv-mt-ov'; ov.id = 'lvMt2Ov';
+  ov.innerHTML = `<div class="lv-mt" role="dialog" aria-modal="true"><div class="lv-mt-h"><div><h3 id="lvMt2T"></h3><span id="lvMt2S"></span></div>
+     <button class="lv-mt-x" id="lvMt2X" aria-label="Chiudi">✕</button></div>
+     <div class="lv-mt-f"><input id="lvMt2Q" type="text" placeholder="Filtra l'elenco…"></div><ol class="lv-rk lv-top lv-mt-l" id="lvMt2L"></ol></div>`;
+  document.body.appendChild(ov);
+  let cur = null, curPer = '30';
+  function disegna(){
+    const b = BOX[cur], per = curPer, [ora, prima] = finestre(per);
+    const c = conta(b.key, ora), prev = prima ? conta(b.key, prima) : null;
+    if (b.tutte && typeof LV_MAPPA !== 'undefined') Object.keys(LV_MAPPA.p).forEach(k => { if (!(k in c)) c[k] = 0; });
+    const rows = Object.entries(c).sort((x,y) => y[1]-x[1] || String(b.lbl(x[0])).localeCompare(String(b.lbl(y[0])),'it'));
+    const max = Math.max(1, ...rows.map(r => r[1]));
+    const totP = all.filter(r => { const d = pd(r.DATA); return d && ora(d); }).length || 1;
+    const q = document.getElementById('lvMt2Q').value.toLowerCase().trim();
+    document.getElementById('lvMt2T').textContent = b.titolo + ' · ' + testoPer[per]();
+    const nz = rows.filter(r => r[1]).length; document.getElementById('lvMt2S').textContent = b.tutte ? nz + ' regioni colpite su 20' : nz + ' voci';
+    document.getElementById('lvMt2L').innerHTML = rows.map((r,i) => [r[0], r[1], i]).filter(([k]) => !q || String(b.lbl(k)).toLowerCase().includes(q)).map(([k,v,i]) =>
+      `<li data-k="${esc(k)}"${v ? '' : ' class="zero"'}><span class="i">${String(i+1).padStart(2,'0')}</span><span class="nm" title="${esc(b.lbl(k))}">${esc(b.lbl(k))}</span>` +
+      `<span class="bar"><b style="width:${v ? Math.max(2, v/max*100) : 0}%"></b></span><span class="t lv-pct">${(v/totP*100).toFixed(2)}%</span>${prev ? `<span class="t">${chg(v, prev[k]||0)}</span>` : ''}<span class="c">${v}</span></li>`).join('')
+      || '<li><span class="nm" style="color:var(--text-muted)">Nessuna voce</span></li>';
+  }
+  function apri(id){ cur = id; curPer = BOX[id].per(); document.getElementById('lvMt2Q').value = ''; disegna(); ov.classList.add('on'); document.body.style.overflow = 'hidden'; setTimeout(() => document.getElementById('lvMt2Q').focus(), 50); }
+  function chiudi(){ ov.classList.remove('on'); document.body.style.overflow = ''; }
+  document.getElementById('lvMt2X').addEventListener('click', chiudi);
+  ov.addEventListener('click', e => { if (e.target === ov) chiudi(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && ov.classList.contains('on')) chiudi(); });
+  document.getElementById('lvMt2Q').addEventListener('input', disegna);
+  // clic su un nome: apre la scheda (regione / provincia / gruppo / settore) con lo stesso periodo
+  document.getElementById('lvMt2L').addEventListener('click', e => {
+    const li = e.target.closest('li[data-k]'); if (!li || li.classList.contains('zero') || !e.target.closest('.nm')) return;
+    const k = li.dataset.k, per = ['anno','tot','mp'].includes(curPer) ? curPer : '30';
+    chiudi();
+    if (cur === 'reg' && window.lvScheda) window.lvScheda('regione', k, per);
+    else if (cur === 'prov' && window.lvProvincia) window.lvProvincia(k, curPer);
+    else if (cur === 'grp' && window.lvGruppo) window.lvGruppo(k);
+    else if (cur === 'set' && window.lvScheda) window.lvScheda('settore', k, '30');
+  });
+})();
+</script>
+<script>
+// ── DS_STABILE_672 (TEST_TEST) · STATISTICHE SENZA DOPPIONI ──────────────────────────────────────
+// Tolte le Top 5 di Gruppi, Regioni e Settori (dal 2020 e anno): sono già nei box a destra con i selettori.
+// Restano, su una riga: Aree NUTS 1 dal 2020 · Aree NUTS 1 anno · Top 5 dati pubblicati dal 2020 · anno.
+(function(){
+  const box = id => { const el = document.getElementById(id); return el ? el.closest('.chart-box-v2') : null; };
+  const grid = (document.getElementById('geoDivisionBox') || {}).closest ? document.getElementById('geoDivisionBox').closest('.top-grid') : null;
+  if (!grid) return;
+  const anno = new Date().getFullYear();
+  ['top5chart','top5regioni','top5settori','cy-top5gruppi','cy-top5regioni','cy-top5settori'].forEach(id => { const b = box(id); if (b) b.style.display = 'none'; });
+  const titolo = (id, t) => { const b = box(id); if (b) { const x = b.querySelector('.cbv2-title'); if (x) x.textContent = t; } return b; };
+  titolo('geoDivisionBox', 'Aree NUTS 1 · dal 2020');
+  [['cy-geodiv','Aree NUTS 1 · anno ' + anno], ['top5gbchart','Top 5 dati pubblicati · dal 2020'], ['cy-top5gb','Top 5 dati pubblicati · anno ' + anno]]
+    .forEach(([id,t]) => { const b = titolo(id, t); if (b) grid.appendChild(b); });
+  // sezioni rimaste vuote
+  const cy = document.getElementById('lvCyTitle'); if (cy) { const h = cy.closest('.lv-sec-h'); h.style.display = 'none'; let n = h.nextElementSibling; while (n && !n.classList.contains('top-section')) n = n.nextElementSibling; if (n) n.style.display = 'none'; }
+  const gbs = [...document.querySelectorAll('.lv-sec-h')].find(h => /Dati pubblicati/.test(h.textContent) && /Top 5 generale/.test(h.textContent));
+  if (gbs) { gbs.style.display = 'none'; let n = gbs.nextElementSibling; while (n && !n.classList.contains('top-section')) n = n.nextElementSibling; if (n) n.style.display = 'none'; }
+})();
+</script>
+<script>
+// ── DS_STABILE_672 · PAGINA DELLE CARD NELL'INDIRIZZO ─────────────────────────────
+// L'indirizzo condivisibile conteneva la pagina della vecchia tabella (?pag=), non quella delle card:
+// ora cambiare pagina aggiorna ?pag= e aprendo il link si torna alla stessa pagina di card.
+(function(){
+  if (typeof goCardsPage !== 'function') return;
+  const _g = goCardsPage;
+  goCardsPage = function(p){ currentPage = p; const r = _g.apply(this, arguments); updateURL(); return r; };
+  window.addEventListener('popstate', e => { const p = (e.state && e.state.pag) || 1; if (p !== currentPageCards) { currentPageCards = p; render(); } });
+  const pg = parseInt(new URLSearchParams(location.search).get('pag') || '1', 10);
+  if (pg > 1) { currentPage = pg; currentPageCards = pg; render(); }
 })();
 </script>
 </body>
