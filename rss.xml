@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 10:38:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:24:22 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -20,6 +20,46 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00624</guid>
       <category>nightspire</category>
+    </item>
+    <item>
+      <title>EcorNaturaSì S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00625 | Gruppo: akira | Data: 14/12/2026 | Provincia: Treviso | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00625</guid>
+      <category>akira</category>
+    </item>
+    <item>
+      <title>Healtion S.R.L.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00626 | Gruppo: akira | Data: 14/12/2026 | Provincia: Firenze | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00626</guid>
+      <category>akira</category>
+    </item>
+    <item>
+      <title>La Finestra sul Cielo (marchio di Healtion S.R.L.)</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00627 | Gruppo: akira | Data: 14/12/2026 | Provincia: Torino | Regione: Piemonte | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00627</guid>
+      <category>akira</category>
+    </item>
+    <item>
+      <title>Scorziello Sasa S.R.L.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00628 | Gruppo: akira | Data: 14/12/2026 | Provincia: Salerno | Regione: Campania | Zona: Sud | Dati pubblicati: GB 0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00628</guid>
+      <category>akira</category>
+    </item>
+    <item>
+      <title>Guain Costruzioni e Restauri di Damiano Guain &amp; C. S.A.S.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00629 | Gruppo: akira | Data: 14/12/2026 | Provincia: Treviso | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00629</guid>
+      <category>akira</category>
     </item>
     <item>
       <title>Provincia autonoma di Bolzano</title>
@@ -131,46 +171,6 @@
       <description>ID: 00609 | Gruppo: thegentlemen | Data: 02/12/2026 | Provincia: Vicenza | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00609</guid>
-      <category>thegentlemen</category>
-    </item>
-    <item>
-      <title>Sareni S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00610 | Gruppo: thegentlemen | Data: 02/12/2026 | Provincia: Padova | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00610</guid>
-      <category>thegentlemen</category>
-    </item>
-    <item>
-      <title>Tessival S.R.L.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00611 | Gruppo: qilin | Data: 02/12/2026 | Provincia: Bergamo | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00611</guid>
-      <category>qilin</category>
-    </item>
-    <item>
-      <title>Granzotto S.R.L.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00612 | Gruppo: akira | Data: 02/12/2026 | Provincia: Treviso | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00612</guid>
-      <category>akira</category>
-    </item>
-    <item>
-      <title>S.I.CO.MA. S.R.L.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00608 | Gruppo: akira | Data: 01/12/2026 | Provincia: Perugia | Regione: Umbria | Zona: Centro | Dati pubblicati: GB 0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00608</guid>
-      <category>akira</category>
-    </item>
-    <item>
-      <title>Serena S.R.L.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00606 | Gruppo: thegentlemen | Data: 30/11/2026 | Provincia: Caserta | Regione: Campania | Zona: Sud | Dati pubblicati: GB 0</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00606</guid>
       <category>thegentlemen</category>
     </item>
   </channel>

@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-14T10:38:19.170451+00:00",
-  "total": 945,
+  "generated": "2026-12-14T14:24:21.872691+00:00",
+  "total": 950,
   "records": [
     {
       "id": "00001",
@@ -12285,6 +12285,71 @@
       "link": "furla.com",
       "provincia": "Bologna",
       "regione": "Emilia Romagna",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00625",
+      "uid": "2026-00625",
+      "data": "14/12/2026",
+      "anno": 2026,
+      "vittima": "EcorNaturaSì S.P.A.",
+      "gruppo": "akira",
+      "link": "naturasi.it",
+      "provincia": "Treviso",
+      "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00626",
+      "uid": "2026-00626",
+      "data": "14/12/2026",
+      "anno": 2026,
+      "vittima": "Healtion S.R.L.",
+      "gruppo": "akira",
+      "link": "healtiongroup.com",
+      "provincia": "Firenze",
+      "regione": "Toscana",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00627",
+      "uid": "2026-00627",
+      "data": "14/12/2026",
+      "anno": 2026,
+      "vittima": "La Finestra sul Cielo (marchio di Healtion S.R.L.)",
+      "gruppo": "akira",
+      "link": "healtiongroup.com",
+      "provincia": "Torino",
+      "regione": "Piemonte",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00628",
+      "uid": "2026-00628",
+      "data": "14/12/2026",
+      "anno": 2026,
+      "vittima": "Scorziello Sasa S.R.L.",
+      "gruppo": "akira",
+      "link": "sasafishing.com",
+      "provincia": "Salerno",
+      "regione": "Campania",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00629",
+      "uid": "2026-00629",
+      "data": "14/12/2026",
+      "anno": 2026,
+      "vittima": "Guain Costruzioni e Restauri di Damiano Guain & C. S.A.S.",
+      "gruppo": "akira",
+      "link": "guaincostruzioni.it",
+      "provincia": "Treviso",
+      "regione": "Veneto",
       "dati_gb": 0.0,
       "note": ""
     }
