@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 21:29:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:04:52 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -46,7 +46,7 @@
       <category>qilin</category>
     </item>
     <item>
-      <title>ASL 2 Area sociosanitaria locale n. 2</title>
+      <title>Fondazione Livio Sciutto Ricerca Biomedica in Ortopedia ETS</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
       <description>ID: 00621 | Gruppo: rhysida | Data: 09/12/2026 | Provincia: Savona | Regione: Liguria | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
