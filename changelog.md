@@ -6,6 +6,59 @@ Il formato è ispirato allo standard "Keep a Changelog" e mantiene un tracciamen
 ---
 
 
+## [2.2.0] - 2026-12-13
+
+### Aggiunto
+- Mini dashboard della provincia: totali, rivendicazioni dell'anno, dati pubblicati, prima e ultima rivendicazione, andamento degli ultimi 24 mesi, gruppi e settori colpiti, elenco completo delle rivendicazioni e pulsante "Apri nell'archivio"
+- Box "Province colpite" accanto alla mappa, con le prime 7 province
+- Pulsanti del periodo (Mese precedente, 30 giorni, Anno, Dal 2020) nei box Province colpite, Gruppi più attivi e Settori ATECO
+- Link "Mostra tutte" / "Mostra tutti" nell'intestazione dei box accanto alla mappa, con classifica completa del periodo, quota sul totale e variazione
+- Filtro per provincia nell'archivio, con etichetta "Provincia: X ✕", mantenuto nell'indirizzo condivisibile
+
+### Modificato
+- Classifiche accanto alla mappa (Regioni, Province, Gruppi più attivi, Settori ATECO) a 7 voci, con il periodo scelto indicato accanto al titolo
+- Il clic su regioni, province, gruppi e settori apre la loro mini dashboard con il periodo del box di partenza
+- Statistiche riorganizzate senza dati duplicati: le classifiche di gruppi, regioni e settori sono ora solo nei box accanto alla mappa; restano box degli anni, aree NUTS 1 e Top 5 dati pubblicati (dal 2020 e anno in corso), sotto il titolo "Anni, aree e dati pubblicati"
+- Guida aggiornata (Funzioni e Novità), con le mini dashboard in evidenza
+- Rimosso codice obsoleto della grafica precedente, senza alcun cambiamento visibile
+
+### Corretto
+- Indirizzo condivisibile dell'archivio: i link con un anno selezionato si aprivano con l'archivio vuoto; ora anno, filtri e pagina delle card vengono ripristinati correttamente
+
+---
+
+## [2.1.0] - 2026-12-12
+
+### Aggiunto
+- Link DLS (siti di pubblicazione) di ogni gruppo del catalogo nella scheda del gruppo, con pulsante per copiare l'indirizzo
+- Numero di link DLS e voce "Apri la scheda" nelle card del Catalogo Gruppi
+- Pulsanti "Attivi" (anno in corso) e "Tutti" nel Catalogo Gruppi, aggiornati automaticamente al cambio d'anno
+- Linguetta "Servizio whistleblowing" nella Guida, per segnalare attacchi a desk@ransomnews.online
+- Icona mail nella barra superiore (desk@ransomnews.online)
+- Periodo "Mese precedente" nella mappa dell'Italia
+- Collegamento al changelog ufficiale nella Guida
+- Pagina di documentazione delle API (api.html) con endpoint, campi e feed RSS
+- Campo `uid` (anno-id) nelle API JSON delle rivendicazioni, univoco tra anni diversi
+- Pulsante "Catalogo Gruppi" nella barra di ricerca, che apre e chiude il catalogo con un clic
+
+### Modificato
+- Variazioni percentuali con indicazione "da 0" quando nel periodo precedente non c'erano rivendicazioni
+- Titolo e sottotitolo che vanno a capo sugli schermi più stretti
+- Unificati i gruppi duplicati: "clop" in "cl0p" e "arcusmedia" in "arcus" (catalogo: 137 gruppi)
+- Aggiunto al catalogo il gruppo "h4x0r laab"
+- Barra di ricerca riorganizzata: linguette degli anni allineate a destra, con spazio per i prossimi anni
+- Menu "Regioni" e "Settori" con nomi brevi e freccia vicina al testo; pulsanti Catalogo Gruppi, CSV e JSON uniformi
+
+### Corretto
+- Zona NUTS nel feed RSS per Emilia Romagna, Friuli Venezia Giulia e Trentino Alto Adige
+- Voce "Semestrali" del menu: la sezione si ferma correttamente sotto la barra di ricerca anche a fine pagina
+- Settore ATECO della rivendicazione ACLI (da N a T)
+- Campi data della barra di ricerca tagliati sugli schermi da 14"
+
+
+---
+
+
 ## [2.0.0] - 2026-11-21
 
 ### Aggiunto
