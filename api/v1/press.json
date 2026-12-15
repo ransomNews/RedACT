@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-15T10:03:41.997605+00:00",
-  "total": 40,
+  "generated": "2026-12-15T12:08:55.542882+00:00",
+  "total": 41,
   "records": [
     {
       "id": "#00001",
@@ -402,6 +402,16 @@
       "regione": "Trentino-Alto Adige",
       "fonte": "https://www.ansa.it/trentino/notizie/2026/12/12/attacco-informatico-alla-provincia-di-bolzano-alcuni-servizi-offline_f8b16f73-683d-4d77-9cec-b24e9038a2f0.html",
       "note": "Confermato: SI | Attribuito a: —"
+    },
+    {
+      "id": "#00041",
+      "data": "22/11/2026",
+      "vittima": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale",
+      "link": "portialtotirreno.it",
+      "provincia": "Livorno",
+      "regione": "Toscana",
+      "fonte": "https://www.iltirreno.it/livorno/cronaca/2026/12/12/news/livorno-attacco-hacker-ai-computer-dell-authority-sono-bloccati-da-tre-settimane-1.100953849",
+      "note": "Confermato: SI | Attribuito a: Booba"
     }
   ]
 }
