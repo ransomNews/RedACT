@@ -6,13 +6,45 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 14:24:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:32:58 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
       <title>ransomNews</title>
       <link>https://ransomnews.github.io/RedACT/</link>
     </image>
+    <item>
+      <title>Brunello Cucinelli S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00630 | Gruppo: emperador | Data: 15/12/2026 | Provincia: Perugia | Regione: Umbria | Zona: Centro | Dati pubblicati: GB 0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00630</guid>
+      <category>emperador</category>
+    </item>
+    <item>
+      <title>Loro Piana S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00631 | Gruppo: emperador | Data: 15/12/2026 | Provincia: Vercelli | Regione: Piemonte | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00631</guid>
+      <category>emperador</category>
+    </item>
+    <item>
+      <title>Prada S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00632 | Gruppo: emperador | Data: 15/12/2026 | Provincia: Milano | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00632</guid>
+      <category>emperador</category>
+    </item>
+    <item>
+      <title>Guccio Gucci S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00633 | Gruppo: emperador | Data: 15/12/2026 | Provincia: Firenze | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00633</guid>
+      <category>emperador</category>
+    </item>
     <item>
       <title>Furla S.P.A.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
@@ -140,38 +172,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00614</guid>
       <category>m3rx</category>
-    </item>
-    <item>
-      <title>Mooney S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00615 | Gruppo: h4x0r laab | Data: 04/12/2026 | Provincia: Milano | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00615</guid>
-      <category>h4x0r laab</category>
-    </item>
-    <item>
-      <title>Cobo Group S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00613 | Gruppo: everest | Data: 03/12/2026 | Provincia: Brescia | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00613</guid>
-      <category>everest</category>
-    </item>
-    <item>
-      <title>Comune di Rosignano Marittimo</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00601 | Gruppo: n0n | Data: 02/12/2026 | Provincia: Livorno | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 0 | Nota: Completa di Company #282 | del 25/11/2026</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00601</guid>
-      <category>n0n</category>
-    </item>
-    <item>
-      <title>Proteko S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00609 | Gruppo: thegentlemen | Data: 02/12/2026 | Provincia: Vicenza | Regione: Veneto | Zona: Nord-Est | Dati pubblicati: GB 0</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00609</guid>
-      <category>thegentlemen</category>
     </item>
   </channel>
 </rss>

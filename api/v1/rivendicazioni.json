@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-14T14:24:21.872691+00:00",
-  "total": 950,
+  "generated": "2026-12-15T09:32:57.994943+00:00",
+  "total": 954,
   "records": [
     {
       "id": "00001",
@@ -12350,6 +12350,58 @@
       "link": "guaincostruzioni.it",
       "provincia": "Treviso",
       "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00630",
+      "uid": "2026-00630",
+      "data": "15/12/2026",
+      "anno": 2026,
+      "vittima": "Brunello Cucinelli S.P.A.",
+      "gruppo": "emperador",
+      "link": "brunellocucinelli.com",
+      "provincia": "Perugia",
+      "regione": "Umbria",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00631",
+      "uid": "2026-00631",
+      "data": "15/12/2026",
+      "anno": 2026,
+      "vittima": "Loro Piana S.P.A.",
+      "gruppo": "emperador",
+      "link": "loropiana.com",
+      "provincia": "Vercelli",
+      "regione": "Piemonte",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00632",
+      "uid": "2026-00632",
+      "data": "15/12/2026",
+      "anno": 2026,
+      "vittima": "Prada S.P.A.",
+      "gruppo": "emperador",
+      "link": "pradagroup.com",
+      "provincia": "Milano",
+      "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00633",
+      "uid": "2026-00633",
+      "data": "15/12/2026",
+      "anno": 2026,
+      "vittima": "Guccio Gucci S.P.A.",
+      "gruppo": "emperador",
+      "link": "gucci.com",
+      "provincia": "Firenze",
+      "regione": "Toscana",
       "dati_gb": 0.0,
       "note": ""
     }
