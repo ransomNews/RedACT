@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-15T09:32:57.994943+00:00",
+  "generated": "2026-12-15T10:03:41.997605+00:00",
   "total": 954,
   "records": [
     {
@@ -10842,7 +10842,7 @@
       "link": "coface.it",
       "provincia": "Milano",
       "regione": "Lombardia",
-      "dati_gb": 0.0,
+      "dati_gb": 5.92,
       "note": ""
     },
     {
@@ -11856,7 +11856,7 @@
       "link": "arrigoni.it",
       "provincia": "Como",
       "regione": "Lombardia",
-      "dati_gb": 0.0,
+      "dati_gb": 128.0,
       "note": ""
     },
     {
@@ -12116,7 +12116,7 @@
       "link": "tessival.com",
       "provincia": "Bergamo",
       "regione": "Lombardia",
-      "dati_gb": 0.0,
+      "dati_gb": 2.13,
       "note": ""
     },
     {
