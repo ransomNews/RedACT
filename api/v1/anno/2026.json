@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-16T16:30:22.645731+00:00",
+  "generated": "2026-12-16T19:19:14.566192+00:00",
   "anno": 2026,
-  "total": 314,
+  "total": 315,
   "records": [
     {
       "id": "00317",
@@ -3767,6 +3767,18 @@
       "vittima": "SDG Consulting Italia S.P.A.",
       "gruppo": "thegentlemen",
       "link": "sdggroup.com",
+      "provincia": "Milano",
+      "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00635",
+      "uid": "2026-00635",
+      "data": "16/12/2026",
+      "vittima": "IRCCS Ospedale San Raffaele S.R.L.",
+      "gruppo": "anubis",
+      "link": "hsr.it",
       "provincia": "Milano",
       "regione": "Lombardia",
       "dati_gb": 0.0,
