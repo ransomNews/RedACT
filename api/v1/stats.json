@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-15T12:08:55.542882+00:00",
+  "generated": "2026-12-16T12:10:44.243464+00:00",
   "totali": {
-    "rivendicazioni": 954,
+    "rivendicazioni": 955,
     "gruppi_a_catalogo": 137,
     "dati_gb": 88652.92
   },
@@ -38,7 +38,7 @@
       "gruppi_attivi": 50
     },
     "2026": {
-      "rivendicazioni": 313,
+      "rivendicazioni": 314,
       "dati_gb": 31770.6,
       "gruppi_attivi": 53
     }
@@ -62,7 +62,7 @@
     },
     {
       "gruppo": "thegentlemen",
-      "rivendicazioni": 45
+      "rivendicazioni": 46
     }
   ],
   "top5_gruppi_per_gb": [
@@ -90,7 +90,7 @@
   "top5_regioni": [
     {
       "regione": "Lombardia",
-      "rivendicazioni": 280
+      "rivendicazioni": 281
     },
     {
       "regione": "Emilia Romagna",

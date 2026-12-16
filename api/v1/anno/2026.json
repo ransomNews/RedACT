@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-15T12:08:55.542882+00:00",
+  "generated": "2026-12-16T12:10:44.243464+00:00",
   "anno": 2026,
-  "total": 313,
+  "total": 314,
   "records": [
     {
       "id": "00317",
@@ -3757,6 +3757,18 @@
       "link": "gucci.com",
       "provincia": "Firenze",
       "regione": "Toscana",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00634",
+      "uid": "2026-00634",
+      "data": "16/12/2026",
+      "vittima": "SDG Consulting Italia S.p.A. (SDG Group)",
+      "gruppo": "thegentlemen",
+      "link": "sdggroup.com",
+      "provincia": "Milano",
+      "regione": "Lombardia",
       "dati_gb": 0.0,
       "note": ""
     }
