@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-16T19:19:14.566192+00:00",
+  "generated": "2026-12-16T20:02:54.254927+00:00",
   "total": 956,
   "records": [
     {
@@ -12428,7 +12428,7 @@
       "link": "hsr.it",
       "provincia": "Milano",
       "regione": "Lombardia",
-      "dati_gb": 0.0,
+      "dati_gb": 1.68,
       "note": ""
     }
   ]
