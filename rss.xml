@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 12:10:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:19:05 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -14,7 +14,7 @@
       <link>https://ransomnews.github.io/RedACT/</link>
     </image>
     <item>
-      <title>SDG Consulting Italia S.p.A. (SDG Group)</title>
+      <title>SDG Consulting Italia S.P.A.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
       <description>ID: 00634 | Gruppo: thegentlemen | Data: 16/12/2026 | Provincia: Milano | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
