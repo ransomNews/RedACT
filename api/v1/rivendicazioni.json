@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-16T20:02:54.254927+00:00",
-  "total": 956,
+  "generated": "2026-12-17T15:58:03.116990+00:00",
+  "total": 957,
   "records": [
     {
       "id": "00001",
@@ -12429,6 +12429,19 @@
       "provincia": "Milano",
       "regione": "Lombardia",
       "dati_gb": 1.68,
+      "note": ""
+    },
+    {
+      "id": "00636",
+      "uid": "2026-00636",
+      "data": "17/12/2026",
+      "anno": 2026,
+      "vittima": "Prima Assicurazioni S.P.A.",
+      "gruppo": "n0n",
+      "link": "prima.it",
+      "provincia": "Milano",
+      "regione": "Lombardia",
+      "dati_gb": 0.0,
       "note": ""
     }
   ]
