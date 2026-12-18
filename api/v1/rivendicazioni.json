@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-18T19:14:26.073626+00:00",
-  "total": 958,
+  "generated": "2026-12-18T20:46:45.566975+00:00",
+  "total": 959,
   "records": [
     {
       "id": "00001",
@@ -12454,6 +12454,19 @@
       "link": "mcgimpiantifumari.it",
       "provincia": "Milano",
       "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00638",
+      "uid": "2026-00638",
+      "data": "18/12/2026",
+      "anno": 2026,
+      "vittima": "Chiomenti Studio Legale",
+      "gruppo": "2027dataleaks",
+      "link": "chiomenti.net",
+      "provincia": "Roma",
+      "regione": "Lazio",
       "dati_gb": 0.0,
       "note": ""
     }

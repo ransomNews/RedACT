@@ -1,8 +1,16 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-18T19:14:26.073626+00:00",
-  "total": 137,
+  "generated": "2026-12-18T20:46:45.566975+00:00",
+  "total": 138,
   "gruppi": [
+    {
+      "nome": "2027dataleaks",
+      "rivendicazioni": 1,
+      "dati_gb": 0.0,
+      "anni_attivi": [
+        2026
+      ]
+    },
     {
       "nome": "8base",
       "rivendicazioni": 18,
