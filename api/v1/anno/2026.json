@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-17T17:28:39.869547+00:00",
+  "generated": "2026-12-18T07:56:59.639310+00:00",
   "anno": 2026,
   "total": 316,
   "records": [
@@ -1245,7 +1245,7 @@
       "uid": "2026-00420",
       "data": "05/05/2026",
       "vittima": "SIT S.P.A.",
-      "gruppo": "medusalocker",
+      "gruppo": "meduzalocker",
       "link": "sitcorporate.it",
       "provincia": "Padova",
       "regione": "Veneto",
@@ -3381,7 +3381,7 @@
       "uid": "2026-00602",
       "data": "25/11/2026",
       "vittima": "Tessil Opera S.R.L.",
-      "gruppo": "medusalocker",
+      "gruppo": "meduzalocker",
       "link": "tessilopera.com",
       "provincia": "Firenze",
       "regione": "Toscana",
