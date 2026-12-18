@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-18T07:56:59.639310+00:00",
-  "total": 957,
+  "generated": "2026-12-18T19:14:26.073626+00:00",
+  "total": 958,
   "records": [
     {
       "id": "00001",
@@ -12439,6 +12439,19 @@
       "vittima": "Prima Assicurazioni S.P.A.",
       "gruppo": "n0n",
       "link": "prima.it",
+      "provincia": "Milano",
+      "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00637",
+      "uid": "2026-00637",
+      "data": "18/12/2026",
+      "anno": 2026,
+      "vittima": "MCG Impianti Fumari S.R.L.S.",
+      "gruppo": "meduzalocker",
+      "link": "mcgimpiantifumari.it",
       "provincia": "Milano",
       "regione": "Lombardia",
       "dati_gb": 0.0,
