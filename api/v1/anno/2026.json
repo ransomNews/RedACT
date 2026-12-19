@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-19T08:39:55.938952+00:00",
+  "generated": "2026-12-19T08:50:25.875588+00:00",
   "anno": 2026,
-  "total": 319,
+  "total": 320,
   "records": [
     {
       "id": "00317",
@@ -3829,6 +3829,18 @@
       "link": "ao-pisa.toscana.it",
       "provincia": "Pisa",
       "regione": "Toscana",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00640",
+      "uid": "2026-00640",
+      "data": "19/12/2026",
+      "vittima": "Studio Dentistico Dott. Stefano Salaris",
+      "gruppo": "meduzalocker",
+      "link": "studiodentisticoroma.com",
+      "provincia": "Roma",
+      "regione": "Lazio",
       "dati_gb": 0.0,
       "note": ""
     }
