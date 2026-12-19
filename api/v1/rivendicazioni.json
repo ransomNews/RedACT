@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-18T20:46:45.566975+00:00",
-  "total": 959,
+  "generated": "2026-12-19T08:39:55.938952+00:00",
+  "total": 960,
   "records": [
     {
       "id": "00001",
@@ -12467,6 +12467,19 @@
       "link": "chiomenti.net",
       "provincia": "Roma",
       "regione": "Lazio",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00639",
+      "uid": "2026-00639",
+      "data": "19/12/2026",
+      "anno": 2026,
+      "vittima": "Azienda Ospedaliero Universitaria Pisana",
+      "gruppo": "meduzalocker",
+      "link": "ao-pisa.toscana.it",
+      "provincia": "Pisa",
+      "regione": "Toscana",
       "dati_gb": 0.0,
       "note": ""
     }
