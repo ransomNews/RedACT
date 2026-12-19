@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-19T09:20:05.611703+00:00",
+  "generated": "2026-12-19T09:25:51.467514+00:00",
   "anno": 2026,
   "total": 320,
   "records": [
@@ -250,7 +250,7 @@
       "data": "02/02/2026",
       "vittima": "Comune di Battipaglia",
       "gruppo": "medusa",
-      "link": "battipaglia.sa.it",
+      "link": "www.comune.battipaglia.sa.it",
       "provincia": "Salerno",
       "regione": "Campania",
       "dati_gb": 94.98,
@@ -1210,7 +1210,7 @@
       "data": "05/05/2026",
       "vittima": "Zona Ovest di Torino S.R.L.",
       "gruppo": "safepay",
-      "link": "zonaovest.to.it",
+      "link": "www.zonaovest.to.it",
       "provincia": "Torino",
       "regione": "Piemonte",
       "dati_gb": 38.44,

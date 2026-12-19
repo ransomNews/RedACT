@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-19T09:20:05.611703+00:00",
+  "generated": "2026-12-19T09:25:51.467514+00:00",
   "anno": 2025,
   "total": 172,
   "records": [
@@ -214,7 +214,7 @@
       "data": "13/02/2025",
       "vittima": "Rotorsim S.R.L. (CAE) - (Leonardo S.P.A.)",
       "gruppo": "threeam",
-      "link": "cae.com (leonardo.com)",
+      "link": "cae.com",
       "provincia": "Varese",
       "regione": "Lombardia",
       "dati_gb": 30.0,
