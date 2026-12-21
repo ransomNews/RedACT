@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-19T16:26:46.750455+00:00",
+  "generated": "2026-12-21T13:58:28.029690+00:00",
   "anno": 2026,
-  "total": 320,
+  "total": 321,
   "records": [
     {
       "id": "00317",
@@ -3841,6 +3841,18 @@
       "link": "studiodentisticoroma.com",
       "provincia": "Roma",
       "regione": "Lazio",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00641",
+      "uid": "2026-00641",
+      "data": "21/12/2026",
+      "vittima": "Studio Griffanti S.R.L.",
+      "gruppo": "memoryhole",
+      "link": "studiogriffanti.it",
+      "provincia": "Novara",
+      "regione": "Piemonte",
       "dati_gb": 0.0,
       "note": ""
     }

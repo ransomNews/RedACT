@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-19T16:26:46.750455+00:00",
-  "total": 138,
+  "generated": "2026-12-21T13:58:28.029690+00:00",
+  "total": 139,
   "gruppi": [
     {
       "nome": "2027dataleaks",
@@ -683,6 +683,14 @@
       "dati_gb": 2.8,
       "anni_attivi": [
         2022,
+        2026
+      ]
+    },
+    {
+      "nome": "memoryhole",
+      "rivendicazioni": 1,
+      "dati_gb": 0.0,
+      "anni_attivi": [
         2026
       ]
     },
