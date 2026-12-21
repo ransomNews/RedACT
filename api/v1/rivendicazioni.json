@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-21T17:08:52.220265+00:00",
-  "total": 963,
+  "generated": "2026-12-21T17:27:52.354003+00:00",
+  "total": 964,
   "records": [
     {
       "id": "00001",
@@ -12519,6 +12519,19 @@
       "link": "bureauplattner.com",
       "provincia": "Bolzano",
       "regione": "Trentino Alto Adige",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00643",
+      "uid": "2026-00643",
+      "data": "21/12/2026",
+      "anno": 2026,
+      "vittima": "Opis S.R.L.",
+      "gruppo": "2027dataleaks",
+      "link": "opisresearch.com",
+      "provincia": "Monza e della Brianza",
+      "regione": "Lombardia",
       "dati_gb": 0.0,
       "note": ""
     }

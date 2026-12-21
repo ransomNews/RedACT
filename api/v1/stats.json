@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-21T17:08:52.220265+00:00",
+  "generated": "2026-12-21T17:27:52.354003+00:00",
   "totali": {
-    "rivendicazioni": 963,
+    "rivendicazioni": 964,
     "gruppi_a_catalogo": 139,
     "dati_gb": 89867.74
   },
@@ -38,7 +38,7 @@
       "gruppi_attivi": 50
     },
     "2026": {
-      "rivendicazioni": 322,
+      "rivendicazioni": 323,
       "dati_gb": 32985.42,
       "gruppi_attivi": 55
     }
@@ -90,7 +90,7 @@
   "top5_regioni": [
     {
       "regione": "Lombardia",
-      "rivendicazioni": 284
+      "rivendicazioni": 285
     },
     {
       "regione": "Emilia Romagna",
