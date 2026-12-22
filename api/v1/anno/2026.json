@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-22T19:46:50.738369+00:00",
+  "generated": "2026-12-22T20:09:03.518506+00:00",
   "anno": 2026,
-  "total": 327,
+  "total": 328,
   "records": [
     {
       "id": "00317",
@@ -3925,6 +3925,18 @@
       "link": "alfagroup.ai",
       "provincia": "Roma",
       "regione": "Lazio",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00648",
+      "uid": "2026-00648",
+      "data": "22/12/2026",
+      "vittima": "Biodiffusione S.R.L.",
+      "gruppo": "memoryhole",
+      "link": "biodiffusione.net",
+      "provincia": "Torino",
+      "regione": "Piemonte",
       "dati_gb": 0.0,
       "note": ""
     }
