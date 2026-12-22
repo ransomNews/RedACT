@@ -6,13 +6,21 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 17:44:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:34:56 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
       <title>ransomNews</title>
       <link>https://ransomnews.github.io/RedACT/</link>
     </image>
+    <item>
+      <title>Reinova S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00646 | Gruppo: climax | Data: 22/12/2026 | Provincia: Modena | Regione: Emilia Romagna | Zona: Nord-Est | Dati pubblicati: GB 0</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00646</guid>
+      <category>climax</category>
+    </item>
     <item>
       <title>Studio Griffanti S.R.L.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
@@ -163,14 +171,6 @@
       <description>ID: 00626 | Gruppo: akira | Data: 14/12/2026 | Provincia: Firenze | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 0</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00626</guid>
-      <category>akira</category>
-    </item>
-    <item>
-      <title>La Finestra sul Cielo (marchio di Healtion S.R.L.)</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00627 | Gruppo: akira | Data: 14/12/2026 | Provincia: Torino | Regione: Piemonte | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00627</guid>
       <category>akira</category>
     </item>
   </channel>

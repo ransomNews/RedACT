@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-21T17:44:46.381549+00:00",
-  "total": 966,
+  "generated": "2026-12-22T18:34:56.052972+00:00",
+  "total": 967,
   "records": [
     {
       "id": "00001",
@@ -12558,6 +12558,19 @@
       "link": "zetaservice.com",
       "provincia": "Milano",
       "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00646",
+      "uid": "2026-00646",
+      "data": "22/12/2026",
+      "anno": 2026,
+      "vittima": "Reinova S.P.A.",
+      "gruppo": "climax",
+      "link": "reinova.tech",
+      "provincia": "Modena",
+      "regione": "Emilia Romagna",
       "dati_gb": 0.0,
       "note": ""
     }

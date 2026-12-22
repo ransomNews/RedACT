@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-21T17:44:46.381549+00:00",
-  "total": 139,
+  "generated": "2026-12-22T18:34:56.052972+00:00",
+  "total": 140,
   "gruppi": [
     {
       "nome": "2027dataleaks",
@@ -259,6 +259,14 @@
         2022,
         2023,
         2025,
+        2026
+      ]
+    },
+    {
+      "nome": "climax",
+      "rivendicazioni": 1,
+      "dati_gb": 0.0,
+      "anni_attivi": [
         2026
       ]
     },
