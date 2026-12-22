@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-22T18:34:56.052972+00:00",
+  "generated": "2026-12-22T19:46:50.738369+00:00",
   "anno": 2026,
-  "total": 326,
+  "total": 327,
   "records": [
     {
       "id": "00317",
@@ -3913,6 +3913,18 @@
       "link": "reinova.tech",
       "provincia": "Modena",
       "regione": "Emilia Romagna",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00647",
+      "uid": "2026-00647",
+      "data": "22/12/2026",
+      "vittima": "Alfa Group S.P.A.",
+      "gruppo": "safepay",
+      "link": "alfagroup.ai",
+      "provincia": "Roma",
+      "regione": "Lazio",
       "dati_gb": 0.0,
       "note": ""
     }
