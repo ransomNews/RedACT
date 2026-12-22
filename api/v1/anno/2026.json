@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-22T20:09:03.518506+00:00",
+  "generated": "2026-12-22T20:17:36.927414+00:00",
   "anno": 2026,
   "total": 328,
   "records": [
@@ -3937,7 +3937,7 @@
       "link": "biodiffusione.net",
       "provincia": "Torino",
       "regione": "Piemonte",
-      "dati_gb": 0.0,
+      "dati_gb": 27.15,
       "note": ""
     }
   ]
