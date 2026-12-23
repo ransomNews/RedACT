@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-22T20:17:36.927414+00:00",
-  "total": 969,
+  "generated": "2026-12-23T12:21:43.770021+00:00",
+  "total": 970,
   "records": [
     {
       "id": "00001",
@@ -12598,6 +12598,19 @@
       "provincia": "Torino",
       "regione": "Piemonte",
       "dati_gb": 27.15,
+      "note": ""
+    },
+    {
+      "id": "00649",
+      "uid": "2026-00649",
+      "data": "23/12/2026",
+      "anno": 2026,
+      "vittima": "Officina Meccanica Sestese S.P.A.",
+      "gruppo": "qilin",
+      "link": "oms-group.com",
+      "provincia": "Novara",
+      "regione": "Piemonte",
+      "dati_gb": 0.0,
       "note": ""
     }
   ]
