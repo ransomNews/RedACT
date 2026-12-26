@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-24T10:49:15.123424+00:00",
-  "total": 41,
+  "generated": "2026-12-26T07:21:10.708342+00:00",
+  "total": 42,
   "records": [
     {
       "id": "#00001",
@@ -412,6 +412,16 @@
       "regione": "Toscana",
       "fonte": "https://www.iltirreno.it/livorno/cronaca/2026/12/12/news/livorno-attacco-hacker-ai-computer-dell-authority-sono-bloccati-da-tre-settimane-1.100953849",
       "note": "Confermato: SI | Attribuito a: Booba"
+    },
+    {
+      "id": "#00042",
+      "data": "17/12/2026",
+      "vittima": "AIR Campania S.P.A.",
+      "link": "aircampania.it",
+      "provincia": "Napoli",
+      "regione": "Campania",
+      "fonte": "https://aircampania.it/temporanee-anomalie-nei-sistemi-aziendali-per-attacco-informatico/",
+      "note": "Confermato: SI | Attribuito a: —"
     }
   ]
 }
