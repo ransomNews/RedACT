@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-26T10:41:32.560357+00:00",
-  "total": 140,
+  "generated": "2026-12-27T22:18:37.092352+00:00",
+  "total": 141,
   "gruppi": [
     {
       "nome": "2027dataleaks",
@@ -1162,6 +1162,14 @@
       "dati_gb": 0.0,
       "anni_attivi": [
         2025
+      ]
+    },
+    {
+      "nome": "wasp",
+      "rivendicazioni": 1,
+      "dati_gb": 0.0,
+      "anni_attivi": [
+        2026
       ]
     },
     {

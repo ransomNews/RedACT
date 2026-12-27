@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-26T10:41:32.560357+00:00",
+  "generated": "2026-12-27T22:18:37.092352+00:00",
   "anno": 2026,
-  "total": 329,
+  "total": 330,
   "records": [
     {
       "id": "00317",
@@ -3949,6 +3949,18 @@
       "link": "oms-group.com",
       "provincia": "Novara",
       "regione": "Piemonte",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00650",
+      "uid": "2026-00650",
+      "data": "27/12/2026",
+      "vittima": "Il Sole 24 Ore S.P.A.",
+      "gruppo": "wasp",
+      "link": "ilsole24ore.com",
+      "provincia": "Milano",
+      "regione": "Lombardia",
       "dati_gb": 0.0,
       "note": ""
     }
