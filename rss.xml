@@ -6,13 +6,29 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 22:18:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:56:44 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
       <title>ransomNews</title>
       <link>https://ransomnews.github.io/RedACT/</link>
     </image>
+    <item>
+      <title>Nipal S.R.L.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00651 | Gruppo: payload | Data: 28/12/2026 | Provincia: Firenze | Regione: Toscana | Zona: Centro | Dati pubblicati: GB 0</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00651</guid>
+      <category>payload</category>
+    </item>
+    <item>
+      <title>QS Informatica S.R.L.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00652 | Gruppo: payload | Data: 28/12/2026 | Provincia: Parma | Regione: Emilia Romagna | Zona: Nord-Est | Dati pubblicati: GB 0</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00652</guid>
+      <category>payload</category>
+    </item>
     <item>
       <title>Il Sole 24 Ore S.P.A.</title>
       <link>https://ransomnews.github.io/RedACT#rss</link>
@@ -156,22 +172,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00635</guid>
       <category>anubis</category>
-    </item>
-    <item>
-      <title>Brunello Cucinelli S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00630 | Gruppo: emperador | Data: 15/12/2026 | Provincia: Perugia | Regione: Umbria | Zona: Centro | Dati pubblicati: GB 0</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00630</guid>
-      <category>emperador</category>
-    </item>
-    <item>
-      <title>Loro Piana S.P.A.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00631 | Gruppo: emperador | Data: 15/12/2026 | Provincia: Vercelli | Regione: Piemonte | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00631</guid>
-      <category>emperador</category>
     </item>
   </channel>
 </rss>

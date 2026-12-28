@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-27T22:18:37.092352+00:00",
+  "generated": "2026-12-28T11:56:44.659099+00:00",
   "anno": 2026,
-  "total": 330,
+  "total": 332,
   "records": [
     {
       "id": "00317",
@@ -3961,6 +3961,30 @@
       "link": "ilsole24ore.com",
       "provincia": "Milano",
       "regione": "Lombardia",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00651",
+      "uid": "2026-00651",
+      "data": "28/12/2026",
+      "vittima": "Nipal S.R.L.",
+      "gruppo": "payload",
+      "link": "nipal.eu",
+      "provincia": "Firenze",
+      "regione": "Toscana",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00652",
+      "uid": "2026-00652",
+      "data": "28/12/2026",
+      "vittima": "QS Informatica S.R.L.",
+      "gruppo": "payload",
+      "link": "qsinformatica.it",
+      "provincia": "Parma",
+      "regione": "Emilia Romagna",
       "dati_gb": 0.0,
       "note": ""
     }
