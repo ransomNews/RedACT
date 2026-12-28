@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-28T11:56:44.659099+00:00",
+  "generated": "2026-12-28T12:45:27.904750+00:00",
   "total": 973,
   "records": [
     {
@@ -9901,10 +9901,10 @@
       "uid": "2026-00536",
       "data": "08/06/2026",
       "anno": 2026,
-      "vittima": "ACIL S.R.L.",
+      "vittima": "ACLI Provinciali di Padova APS",
       "gruppo": "payload",
-      "link": "acil.it",
-      "provincia": "Belluno",
+      "link": "aclipadova.it",
+      "provincia": "Padova",
       "regione": "Veneto",
       "dati_gb": 22.8,
       "note": ""
