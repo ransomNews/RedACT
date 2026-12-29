@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-29T15:49:02.599826+00:00",
-  "total": 141,
+  "generated": "2026-12-29T23:32:03.650481+00:00",
+  "total": 142,
   "gruppi": [
     {
       "nome": "2027dataleaks",
@@ -946,6 +946,14 @@
       "dati_gb": 360.0,
       "anni_attivi": [
         2024
+      ]
+    },
+    {
+      "nome": "red john",
+      "rivendicazioni": 1,
+      "dati_gb": 0.0,
+      "anni_attivi": [
+        2026
       ]
     },
     {
