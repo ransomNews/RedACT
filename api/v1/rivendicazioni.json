@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-29T23:32:03.650481+00:00",
-  "total": 974,
+  "generated": "2026-12-29T23:51:36.201246+00:00",
+  "total": 975,
   "records": [
     {
       "id": "00001",
@@ -12664,6 +12664,19 @@
       "regione": "Emilia Romagna",
       "dati_gb": 0.0,
       "note": "Vedi anche 00911 del 16/11/2026, di n0n"
+    },
+    {
+      "id": "00654",
+      "uid": "2026-00654",
+      "data": "30/12/2026",
+      "anno": 2026,
+      "vittima": "Studio De Chiara",
+      "gruppo": "lockbit5",
+      "link": "studiodechiara.eu",
+      "provincia": "Salerno",
+      "regione": "Campania",
+      "dati_gb": 0.0,
+      "note": ""
     }
   ]
 }
