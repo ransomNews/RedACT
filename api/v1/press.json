@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-30T10:54:31.608943+00:00",
-  "total": 42,
+  "generated": "2026-12-30T23:28:58.525283+00:00",
+  "total": 43,
   "records": [
     {
       "id": "#00001",
@@ -421,6 +421,16 @@
       "provincia": "Napoli",
       "regione": "Campania",
       "fonte": "https://aircampania.it/temporanee-anomalie-nei-sistemi-aziendali-per-attacco-informatico/",
+      "note": "Confermato: SI | Attribuito a: —"
+    },
+    {
+      "id": "#00043",
+      "data": "18/12/2026",
+      "vittima": "Fondazione Torino Musei",
+      "link": "fondazionetorinomusei.it",
+      "provincia": "Torino",
+      "regione": "Piemonte",
+      "fonte": "https://www.ansa.it/piemonte/notizie/2026/12/30/attacco-hacker-alla-fondazione-torino-musei-verifiche-sui-dati_dfb5a835-21ab-4a45-aede-f9ea2454f814.html",
       "note": "Confermato: SI | Attribuito a: —"
     }
   ]
