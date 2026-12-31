@@ -3589,6 +3589,13 @@ html.light .lv-r .ps-fonte-mini { color:#1a5fb4; }
 @media (min-width:481px) {
   .nav-social a { background:var(--surface2) !important; border:1px solid var(--border2) !important; border-radius:8px !important; }
 }
+/* PRESS: pulsante CSV e menu Regioni/Settori come nella dashboard */
+@media (min-width:769px) { #exportCsvBtn { box-sizing:border-box !important; height:38px !important; display:inline-flex !important; align-items:center; justify-content:center; border-radius:6px !important; border-width:1.5px !important; border-style:solid !important; } }
+/* DS_STABILE_669 (TEST_GRAFICA_66) · menu Regioni e Settori della barra di ricerca con la freccia vicina al testo (come TEST_GRAFICA_47) */
+@media (min-width:601px) { #regioneFilter, #settoreFilter { -webkit-appearance:none !important; appearance:none !important; min-width:0 !important; width:auto !important; padding:8px 34px 8px 14px !important; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23909090' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important; background-repeat:no-repeat !important; background-position:right 13px center !important; background-size:12px 8px !important; text-overflow:ellipsis; }
+  #regioneFilter { max-width:160px !important; } #settoreFilter { max-width:140px !important; } }
+@media (min-width:601px) { #regioneFilter { max-width:130px !important; } #settoreFilter { max-width:115px !important; } }
+@media (max-width:600px) { #toolbarSep { display:none; } }
 </style>
 </head>
 <body>
@@ -3719,6 +3726,8 @@ html.light .lv-r .ps-fonte-mini { color:#1a5fb4; }
   </div>
   <select id="regioneFilter"><option value="">Tutte le regioni</option></select>
   <select id="settoreFilter"><option value="">Tutti i settori</option></select>
+  <div id="toolbarSep" style="width:1px;height:24px;background:var(--border2);"></div>
+  <button class="btn-export" id="exportCsvBtn" onclick="exportCSV()" title="Esporta i dati visualizzati in CSV">↓ CSV</button>
   <button id="toolbarResetBtn" onclick="psReset()" style="display:none;font-size:13px;color:var(--blue);background:rgba(77,159,255,0.1);border:1px solid rgba(77,159,255,0.35);border-radius:6px;padding:8px 14px;cursor:pointer;letter-spacing:0.04em;white-space:nowrap;" title="Azzera ricerca e filtri" onmouseover="this.style.background='rgba(77,159,255,0.2)'" onmouseout="this.style.background='rgba(77,159,255,0.1)'">✕ reset ricerca</button>
   <div class="count-info">Visualizzati <strong id="countNum">—</strong> incidenti</div>
 </div>
@@ -4104,6 +4113,20 @@ function render(){
   document.getElementById('lvNutsLbl').textContent = F.nuts;
   document.getElementById('lvNutsBadge').classList.toggle('on', !!F.nuts);
 }
+// ── Esporta CSV (righe filtrate, come nella dashboard) ──
+function exportCSV(){
+  var headers = ['ID','Data','Vittima','Link','Provincia','Regione','Settore','Fonte','Note'];
+  var rows = filtrati(F.anno).map(function(r){
+    return [r.ID, r.DATA, r.VITTIMA, r.LINK, r.PROVINCIA, r.REGIONE, settoreLabel(r.SETTORE), r.FONTE, r.NOTE].map(function(v){
+      var x = String(v == null ? '' : v).replace(/"/g,'""');
+      return (x.indexOf(',')>=0 || x.indexOf('"')>=0 || x.indexOf('\n')>=0) ? '"' + x + '"' : x;
+    }).join(',');
+  });
+  var blob = new Blob(['\uFEFF' + [headers.join(',')].concat(rows).join('\n')], { type:'text/csv;charset=utf-8;' });
+  var url = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = url; a.download = 'ransomnews_press_export.csv';
+  document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+}
 function lvNutsOff(){ F.nuts=''; PAGE=1; render(); }
 function psAnno(a){ F.anno = a; PAGE = 1; render(); }
 function psReset(){ F = { anno:'tutti', q:'', regione:'', settore:'', nuts:'' }; PAGE=1; document.getElementById('searchInput').value=''; render(); }
@@ -4201,7 +4224,7 @@ function toggleTheme(){ var l = document.documentElement.classList.toggle('light
   document.getElementById('footer-version').textContent = 'Versione 2.0';
 })();
 
-// ── Telefono: riepilogo sopra l'archivio + nomi brevi nei filtri (come nella dashboard) ──
+// ── Telefono: riepilogo sopra l'archivio ──
 (function(){
   var tb = document.querySelector('.toolbar'); if (!tb) return;
   var box = document.createElement('div'); box.id = 'lvMobSum';
@@ -4210,10 +4233,24 @@ function toggleTheme(){ var l = document.documentElement.classList.toggle('light
     + '<div><b>' + ALL.filter(confermato).length + '</b><span>confermati</span></div>'
     + '<div><b>' + ALL.filter(attribuito).length + '</b><span>attribuiti</span></div></div>';
   var ah = document.getElementById('ps-archivio'); ah.parentNode.insertBefore(box, ah);
-  var brevi = { regioneFilter:['Tutte le regioni','Regioni'], settoreFilter:['Tutti i settori','Settori'] };
-  var mq = window.matchMedia('(max-width:600px)');
-  function aggiorna(){ Object.keys(brevi).forEach(function(id){ var s=document.getElementById(id); if (s && s.options[0]) s.options[0].text = mq.matches ? brevi[id][1] : brevi[id][0]; }); }
-  aggiorna(); if (mq.addEventListener) mq.addEventListener('change', aggiorna); else mq.addListener(aggiorna);
+})();
+
+// Regioni e Settori: larghezza del menu pari al testo scelto, freccia vicina al testo (come nella dashboard)
+(function(){ const cv = document.createElement('canvas').getContext('2d');
+  const CORTI = { regioneFilter:'Regioni', settoreFilter:'Settori' };   /* DS_STABILE_670: prima voce breve anche su computer */
+  function fit(sel){ if (sel && sel.options[0] && CORTI[sel.id] && sel.options[0].text !== CORTI[sel.id]) sel.options[0].text = CORTI[sel.id];
+    if (!sel || window.innerWidth <= 600) { if (sel) sel.style.removeProperty('width'); return; }
+    const o = sel.options[sel.selectedIndex]; if (!o) return; const cs = getComputedStyle(sel);
+    cv.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    sel.style.setProperty('width', Math.ceil(cv.measureText(o.text).width + 50) + 'px', 'important'); }
+  ['regioneFilter', 'settoreFilter'].forEach(id => { const s = document.getElementById(id); if (!s) return;
+    s.addEventListener('change', () => fit(s));
+    new MutationObserver(() => fit(s)).observe(s, { childList: true });
+    const d = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value');
+    Object.defineProperty(s, 'value', { get(){ return d.get.call(this); }, set(v){ d.set.call(this, v); fit(this); } });
+    fit(s); });
+  window.addEventListener('resize', () => setTimeout(() => ['regioneFilter', 'settoreFilter'].forEach(id => fit(document.getElementById(id))), 0));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => ['regioneFilter', 'settoreFilter'].forEach(id => fit(document.getElementById(id))));
 })();
 
 render();
