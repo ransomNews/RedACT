@@ -1,0 +1,53 @@
+name: Genera anteprime social
+
+on:
+  push:
+    paths:
+      - 'index.html'
+      - 'og_tools/**'
+      - '.github/workflows/generate_og.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: anteprime-social
+  cancel-in-progress: false
+
+jobs:
+  anteprime:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Genera immagini e pagine
+        run: |
+          if [ ! -f og_tools/genera_og.py ]; then echo "Manca la cartella og_tools"; exit 1; fi
+          pip install pillow==13.0.0
+          python3 og_tools/genera_og.py
+
+      - name: Pubblica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A r og
+          if git diff --cached --quiet; then echo "Nessuna novita'"; exit 0; fi
+          git commit -m "Auto: aggiorna anteprime social"
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && break
+            sleep 15
+          done
+          test "$(git rev-parse HEAD)" = "$(git rev-parse @{u})"
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pubblicazione non richiesta"
