@@ -6,7 +6,7 @@
     <description>Monitoraggio e verifica degli attacchi ransomware contro organizzazioni italiane. Ogni evento è verificato manualmente e contestualizzato.</description>
     <language>it</language>
     <copyright>ransomNews · ransomnews.online</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 19:52:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:00:14 +0000</lastBuildDate>
     <atom:link href="https://ransomnews.github.io/RedACT/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ransomnews.github.io/RedACT/logo.png</url>
@@ -28,6 +28,14 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00656</guid>
       <category>redpipe</category>
+    </item>
+    <item>
+      <title>Sanlorenzo S.P.A.</title>
+      <link>https://ransomnews.github.io/RedACT#rss</link>
+      <description>ID: 00657 | Gruppo: h4x0r laab | Data: 01/01/2027 | Provincia: La Spezia | Regione: Liguria | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00657</guid>
+      <category>h4x0r laab</category>
     </item>
     <item>
       <title>Chiesi Farmaceutici S.P.A.</title>
@@ -163,14 +171,6 @@
       <description>ID: 00640 | Gruppo: meduzalocker | Data: 19/12/2026 | Provincia: Roma | Regione: Lazio | Zona: Centro | Dati pubblicati: GB 0</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00640</guid>
-      <category>meduzalocker</category>
-    </item>
-    <item>
-      <title>MCG Impianti Fumari S.R.L.S.</title>
-      <link>https://ransomnews.github.io/RedACT#rss</link>
-      <description>ID: 00637 | Gruppo: meduzalocker | Data: 18/12/2026 | Provincia: Milano | Regione: Lombardia | Zona: Nord-Ovest | Dati pubblicati: GB 0</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://ransomnews.github.io/RedACT/#00637</guid>
       <category>meduzalocker</category>
     </item>
   </channel>

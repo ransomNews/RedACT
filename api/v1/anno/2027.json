@@ -1,8 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2027-01-01T19:52:19.466845+00:00",
+  "generated": "2027-01-01T22:00:14.212886+00:00",
   "anno": 2027,
-  "total": 2,
+  "total": 3,
   "records": [
     {
       "id": "00655",
@@ -25,6 +25,18 @@
       "link": "seccosistemi.it",
       "provincia": "Treviso",
       "regione": "Veneto",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00657",
+      "uid": "2027-00657",
+      "data": "01/01/2027",
+      "vittima": "Sanlorenzo S.P.A.",
+      "gruppo": "h4x0r laab",
+      "link": "sanlorenzoyacht.com",
+      "provincia": "La Spezia",
+      "regione": "Liguria",
       "dati_gb": 0.0,
       "note": ""
     }
