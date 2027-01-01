@@ -1,0 +1,20 @@
+{
+  "source": "ransomnews.online",
+  "generated": "2027-01-01T15:47:17.394061+00:00",
+  "anno": 2027,
+  "total": 1,
+  "records": [
+    {
+      "id": "00655",
+      "uid": "2027-00655",
+      "data": "01/01/2027",
+      "vittima": "Poste Italiane S.P.A.",
+      "gruppo": "lockbit5",
+      "link": "posteitaliane.it",
+      "provincia": "Roma",
+      "regione": "Lazio",
+      "dati_gb": 0.0,
+      "note": ""
+    }
+  ]
+}

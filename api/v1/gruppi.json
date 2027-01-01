@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2026-12-31T08:45:41.865235+00:00",
+  "generated": "2027-01-01T15:47:17.394061+00:00",
   "total": 142,
   "gruppi": [
     {
@@ -594,11 +594,12 @@
     },
     {
       "nome": "lockbit5",
-      "rivendicazioni": 31,
+      "rivendicazioni": 32,
       "dati_gb": 1827.16,
       "anni_attivi": [
         2025,
-        2026
+        2026,
+        2027
       ]
     },
     {
