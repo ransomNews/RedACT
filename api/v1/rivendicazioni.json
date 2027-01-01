@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2027-01-01T15:57:44.191932+00:00",
-  "total": 976,
+  "generated": "2027-01-01T17:28:37.473053+00:00",
+  "total": 977,
   "records": [
     {
       "id": "00001",
@@ -12688,6 +12688,19 @@
       "link": "posteitaliane.it",
       "provincia": "Roma",
       "regione": "Lazio",
+      "dati_gb": 0.0,
+      "note": ""
+    },
+    {
+      "id": "00656",
+      "uid": "2027-00656",
+      "data": "01/01/2027",
+      "anno": 2027,
+      "vittima": "E4342E54E11C9AA7 (Target senza nome)",
+      "gruppo": "redpipe",
+      "link": "",
+      "provincia": "Sconosciuta",
+      "regione": "Sconosciuta",
       "dati_gb": 0.0,
       "note": ""
     }
