@@ -6653,7 +6653,7 @@ window.lvGo = function(id, tab){
 (function(){
   const trova = h => { const m = String(h || '').match(/^#?0*(\d{1,6})$/); if (!m) return null;
     const seq = String(parseInt(m[1], 10)).padStart(5, '0'); return all.find(r => r.SEQ === seq) || null; };
-  const linkDi = r => location.origin + location.pathname + location.search.replace(/[?&]anno=[^&]*/,'').replace(/^&/,'?') + '#' + r.SEQ;
+  const linkDi = r => (x => x && +x.DATA.slice(-4) >= 2027 ? 'https://ransomnews.github.io/RedACT/r/' + x.SEQ + '.html' : null)(all.find(a => a.SEQ === r.SEQ)) || location.origin + location.pathname + location.search.replace(/[?&]anno=[^&]*/,'').replace(/^&/,'?') + '#' + r.SEQ;
   const orig = window.openCardModal;
   if (typeof orig === 'function') {
     window.openCardModal = function(r){
@@ -6720,7 +6720,7 @@ window.lvGo = function(id, tab){
 // ── TEST_GRAFICA_30: "Copia link" in OGNI scheda (anche quelle aperte dall'archivio con ⤢), non solo da "Ultime rivendicazioni" ──
 (function(){
   const c = document.getElementById('card-modal-content'); if (!c) return;
-  const linkDi = seq => location.origin + location.pathname + '#' + seq;
+  const linkDi = seq => (x => x && +x.DATA.slice(-4) >= 2027 ? 'https://ransomnews.github.io/RedACT/r/' + x.SEQ + '.html' : null)(all.find(a => a.SEQ === seq)) || location.origin + location.pathname + '#' + seq;
   function aggiungi(){
     if (c.querySelector('.lv-copylink')) return;
     const m = (c.innerText || '').match(/#(\d{5})/); if (!m) return;
