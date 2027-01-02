@@ -1,7 +1,7 @@
 {
   "source": "ransomnews.online",
-  "generated": "2027-01-01T22:00:14.212886+00:00",
-  "total": 43,
+  "generated": "2027-01-02T06:24:31.093040+00:00",
+  "total": 33,
   "records": [
     {
       "id": "#00001",
@@ -12,16 +12,6 @@
       "regione": "Lombardia",
       "fonte": "https://www.comune.brescia.it/news/attacco-informatico-0",
       "note": "Confermato: SI | Attribuito a: DoppelPaymer"
-    },
-    {
-      "id": "#00002",
-      "data": "01/08/2021",
-      "vittima": "Regione Lazio / LazioCrea",
-      "link": "regione.lazio.it",
-      "provincia": "Roma",
-      "regione": "Lazio",
-      "fonte": "https://www.romatoday.it/attualita/attacco-hacker-lazio-archivio-dati-salvi.html",
-      "note": "Confermato: SI | Attribuito a: RansomEXX"
     },
     {
       "id": "#00003",
@@ -52,16 +42,6 @@
       "regione": "Campania",
       "fonte": "https://www.eavsrl.it/web/node/497079",
       "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
-      "id": "#00006",
-      "data": "19/08/2022",
-      "vittima": "ASL Città di Torino",
-      "link": "aslcittaditorino.it",
-      "provincia": "Torino",
-      "regione": "Piemonte",
-      "fonte": "https://www.aslcittaditorino.it/attacco-informatico-allasl-citta-di-torino/",
-      "note": "Confermato: SI | Attribuito a: HIVE"
     },
     {
       "id": "#00007",
@@ -264,16 +244,6 @@
       "note": "Confermato: SI | Attribuito a: BabLock/Rorschach"
     },
     {
-      "id": "#00027",
-      "data": "02/02/2026",
-      "vittima": "Università La Sapienza",
-      "link": "uniroma1.it",
-      "provincia": "Roma",
-      "regione": "Lazio",
-      "fonte": "https://www.ilfattoquotidiano.it/2026/02/04/attacco-hacker-sapienza-ransomware-darkweb-notizie/8279844/",
-      "note": "Confermato: SI | Attribuito a: Femwar02/BabLock"
-    },
-    {
       "id": "#00028",
       "data": "04/02/2026",
       "vittima": "SST Chioggia",
@@ -314,16 +284,6 @@
       "note": "Confermato: SI | Attribuito a: —"
     },
     {
-      "id": "#00032",
-      "data": "09/05/2026",
-      "vittima": "Unoaerre Industries S.P.A.",
-      "link": "unoaerre.it",
-      "provincia": "Arezzo",
-      "regione": "Toscana",
-      "fonte": "https://www.unoaerrecorporate.it/comunicazione-sulla-violazione-dei-dati-personali/",
-      "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
       "id": "#00033",
       "data": "25/07/2026",
       "vittima": "Primo Caredent Group S.P.A.",
@@ -331,16 +291,6 @@
       "provincia": "Torino",
       "regione": "Piemonte",
       "fonte": "https://www.mattinopadova.it/cronaca/attacco-hacker-caredent-trebaseleghe-dati-pazienti-sicurezza-bzxcdny5",
-      "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
-      "id": "#00034",
-      "data": "24/08/2026",
-      "vittima": "TeamSystem S.P.A.",
-      "link": "teamsystem.com",
-      "provincia": "Pesaro-Urbino",
-      "regione": "Marche",
-      "fonte": "https://www.teamsystem.com/ext-statements/",
       "note": "Confermato: SI | Attribuito a: —"
     },
     {
@@ -364,36 +314,6 @@
       "note": "Confermato: SI | Attribuito a: —"
     },
     {
-      "id": "#00037",
-      "data": "29/10/2026",
-      "vittima": "Casa di Riposo di Rovereto",
-      "link": "casadiriposo.rovereto.tn.it",
-      "provincia": "Trento",
-      "regione": "Trentino-Alto Adige",
-      "fonte": "https://www.trentotoday.it/cronaca/attacco-hacker-rsa-rovereto.html",
-      "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
-      "id": "#00038",
-      "data": "11/11/2026",
-      "vittima": "Yuxme S.R.L.",
-      "link": "yuxme.it",
-      "provincia": "Milano",
-      "regione": "Lombardia",
-      "fonte": "Comunicazione Yuxme S.r.l. ai sensi dell'art. 34 GDPR del 04/12/2026",
-      "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
-      "id": "#00039",
-      "data": "24/11/2026",
-      "vittima": "Ministero della Cultura",
-      "link": "cultura.gov.it",
-      "provincia": "Roma",
-      "regione": "Lazio",
-      "fonte": "https://cultura.gov.it/comunicato/avviso-agli-interessati-comunicazione-di-una-violazione-dei-dati-personali-data-breach-incidente-del-24-novembre-2026-ai-sensi-dellart-34-del-regolamento-ue-2016679-gdpr",
-      "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
       "id": "#00040",
       "data": "11/12/2026",
       "vittima": "Provincia autonoma di Bolzano",
@@ -412,26 +332,6 @@
       "regione": "Toscana",
       "fonte": "https://www.iltirreno.it/livorno/cronaca/2026/12/12/news/livorno-attacco-hacker-ai-computer-dell-authority-sono-bloccati-da-tre-settimane-1.100953849",
       "note": "Confermato: SI | Attribuito a: Booba"
-    },
-    {
-      "id": "#00042",
-      "data": "17/12/2026",
-      "vittima": "AIR Campania S.P.A.",
-      "link": "aircampania.it",
-      "provincia": "Napoli",
-      "regione": "Campania",
-      "fonte": "https://aircampania.it/temporanee-anomalie-nei-sistemi-aziendali-per-attacco-informatico/",
-      "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
-      "id": "#00043",
-      "data": "18/12/2026",
-      "vittima": "Fondazione Torino Musei",
-      "link": "fondazionetorinomusei.it",
-      "provincia": "Torino",
-      "regione": "Piemonte",
-      "fonte": "https://www.ansa.it/piemonte/notizie/2026/12/30/attacco-hacker-alla-fondazione-torino-musei-verifiche-sui-dati_dfb5a835-21ab-4a45-aede-f9ea2454f814.html",
-      "note": "Confermato: SI | Attribuito a: —"
     }
   ]
 }
