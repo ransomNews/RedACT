@@ -1,18 +1,8 @@
 {
   "source": "ransomnews.online",
-  "generated": "2027-01-02T07:21:11.614298+00:00",
-  "total": 33,
+  "generated": "2027-01-02T08:24:14.319411+00:00",
+  "total": 31,
   "records": [
-    {
-      "id": "#00001",
-      "data": "30/03/2021",
-      "vittima": "Comune di Brescia",
-      "link": "comune.brescia.it",
-      "provincia": "Brescia",
-      "regione": "Lombardia",
-      "fonte": "https://web.archive.org/web/20251205174201/https://www.comune.brescia.it/news/attacco-informatico-0",
-      "note": "Confermato: SI | Attribuito a: DoppelPaymer"
-    },
     {
       "id": "#00003",
       "data": "12/09/2021",
@@ -31,16 +21,6 @@
       "provincia": "Roma",
       "regione": "Lazio",
       "fonte": "https://www.romatoday.it/dossier/criminalita/roma-hacker.html",
-      "note": "Confermato: SI | Attribuito a: —"
-    },
-    {
-      "id": "#00005",
-      "data": "23/02/2022",
-      "vittima": "EAV S.r.l. (Ente Autonomo Volturno)",
-      "link": "eavsrl.it",
-      "provincia": "Napoli",
-      "regione": "Campania",
-      "fonte": "https://web.archive.org/web/20220224223922/https://www.eavsrl.it/web/node/497079",
       "note": "Confermato: SI | Attribuito a: —"
     },
     {
