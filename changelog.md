@@ -6,6 +6,24 @@ Il formato è ispirato allo standard "Keep a Changelog" e mantiene un tracciamen
 ---
 
 
+## [2.3.0] - 2027-01-02
+
+### Aggiunto
+- Voci "Databreach Tracker" (https://databreach.ransomnews.online/) e "Press" nel menu in alto, dopo "Guida"
+- Anteprima social del link di ogni rivendicazione, creata automaticamente: "Copia link" fornisce il nuovo indirizzo con immagine dedicata
+- Pulsante "CSV" nella barra di ricerca della pagina Press
+
+### Modificato
+- Dati pubblicati in TB calcolati con 1 TB = 1.024 GB
+- Barra superiore adattata agli schermi tra 1440 e 1639 px
+- Pagina Press: menu "Regioni" e "Settori" con freccia vicina al testo, come nella dashboard
+
+### Rimosso
+- Pulsante "PRESS" nella barra superiore, sostituito dalla voce di menu (sul telefono resta l'icona)
+
+---
+
+
 ## [2.2.0] - 2026-12-13
 
 ### Aggiunto
