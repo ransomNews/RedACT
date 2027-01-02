@@ -1,6 +1,6 @@
 {
   "source": "ransomnews.online",
-  "generated": "2027-01-02T06:24:31.093040+00:00",
+  "generated": "2027-01-02T06:44:52.056451+00:00",
   "total": 33,
   "records": [
     {
@@ -10,7 +10,7 @@
       "link": "comune.brescia.it",
       "provincia": "Brescia",
       "regione": "Lombardia",
-      "fonte": "https://www.comune.brescia.it/news/attacco-informatico-0",
+      "fonte": "https://web.archive.org/web/20251205174201/https://www.comune.brescia.it/news/attacco-informatico-0",
       "note": "Confermato: SI | Attribuito a: DoppelPaymer"
     },
     {
@@ -40,7 +40,7 @@
       "link": "eavsrl.it",
       "provincia": "Napoli",
       "regione": "Campania",
-      "fonte": "https://www.eavsrl.it/web/node/497079",
+      "fonte": "https://web.archive.org/web/20220224223922/https://www.eavsrl.it/web/node/497079",
       "note": "Confermato: SI | Attribuito a: —"
     },
     {
